@@ -6,7 +6,7 @@
   const say = (e) => { const A = window.Anthropic; if (e instanceof A.AuthenticationError || e instanceof A.PermissionDeniedError) return 'The key was turned down.'; if (e instanceof A.RateLimitError) return 'Too many people talking at once. Try again in a minute.'; if (/credit balance|usage limits/i.test(e.message)) return 'The key has run out of money for now.'; if (e instanceof A.APIConnectionError) return 'No connection.'; if (e instanceof A.APIError) return 'Claude is not answering right now.'; return e.message; };
   /** people + key -> talk, between, saw, as on the computer at home */
   window.LIVE = ({ key, people, base }, items, level) => {
-    const api = new window.Anthropic({ apiKey: key, dangerouslyAllowBrowser: true, ...(base && { baseURL: base }) }); const K = 'davai.mind:';
+    const api = new window.Anthropic({ apiKey: key, dangerouslyAllowBrowser: true, timeout: 45000, maxRetries: 1, ...(base && { baseURL: base }) }); const K = 'davai.mind:';
     const fs = { mkdirSync() {}, appendFileSync() {}, renameSync: (a, b) => { const v = localStorage.getItem(K + a); if (v !== null) { localStorage.setItem(K + b, v); localStorage.removeItem(K + a); } }, writeFileSync: (f, v) => { try { localStorage.setItem(K + f, v); } catch { /* storage is off or full */ } }, readFileSync: (f) => { if (f.endsWith('people.json')) return JSON.stringify({ people }); const v = localStorage.getItem(K + f); if (v === null) throw new Error('new'); return v; } };
     const ask = async (system, text, model, onText) => {
       const s = api.beta.messages.stream({ model, max_tokens: 8000, system, messages: [{ role: 'user', content: text }], output_config: { effort: 'low' }, betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' });
