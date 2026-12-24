@@ -8,6 +8,7 @@ window.WEB = true;
     if (p === '/api/modules') return real(new URL('modules.json', window.BASE || document.baseURI));
     if (p === '/api/sim') return real(new URL('sim.json', window.BASE || document.baseURI));
     if (p === '/api/progress') { if (o.method === 'POST') { try { localStorage[KEY] = o.body; } catch { /* storage is off */ } return reply({}); } let had = {}; try { had = JSON.parse(localStorage[KEY] || '{}'); } catch { /* start again */ } return reply(had); }
+    if (window.GAME && window.GAME[p.split('?')[0]]) return window.GAME[p.split('?')[0]](o, reply, real);
     return reply({}, p === '/api/heard' ? 200 : 503);
   };
 }
