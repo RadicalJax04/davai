@@ -1,0 +1,164 @@
+{
+ "T01": {
+  "file": "T01.glb",
+  "name": "Doris Keller",
+  "height_m": 1.6,
+  "sex": "F",
+  "age": 67,
+  "anims": [
+   "idle",
+   "walk",
+   "work",
+   "talk",
+   "sit"
+  ],
+  "anim_frames": {
+   "idle": 217,
+   "walk": 31,
+   "work": 151,
+   "talk": 151,
+   "sit": 121
+  },
+  "fps": 30,
+  "walk_speed_mps": 1.35,
+  "tris": 20886,
+  "bytes": 3094748,
+  "glasses": false,
+  "notes": "skin old_caucasian_female 100%; hair bob01 rgb(200, 196, 192); plum top, dark trousers (female_casualsuit02, shoes04)"
+ },
+ "T02": {
+  "file": "T02.glb",
+  "name": "Ray Lindquist",
+  "height_m": 1.83,
+  "sex": "M",
+  "age": 45,
+  "anims": [
+   "idle",
+   "walk",
+   "work",
+   "talk",
+   "sit"
+  ],
+  "anim_frames": {
+   "idle": 217,
+   "walk": 34,
+   "work": 151,
+   "talk": 151,
+   "sit": 121
+  },
+  "fps": 30,
+  "walk_speed_mps": 1.35,
+  "tris": 21380,
+  "bytes": 3239936,
+  "glasses": false,
+  "notes": "skin middleage_caucasian_male 100%; hair short01 rgb(90, 70, 50); navy top, jeans (male_casualsuit06, shoes03)"
+ },
+ "T03": {
+  "file": "T03.glb",
+  "name": "Marcus Bell",
+  "height_m": 1.8,
+  "sex": "M",
+  "age": 31,
+  "anims": [
+   "idle",
+   "walk",
+   "work",
+   "talk",
+   "sit"
+  ],
+  "anim_frames": {
+   "idle": 217,
+   "walk": 34,
+   "work": 151,
+   "talk": 151,
+   "sit": 121
+  },
+  "fps": 30,
+  "walk_speed_mps": 1.35,
+  "tris": 19440,
+  "bytes": 2653320,
+  "glasses": false,
+  "notes": "skin young_african_male 100%; hair short04 rgb(25, 22, 20); dark green top (male_casualsuit03, shoes06)"
+ },
+ "T04": {
+  "file": "T04.glb",
+  "name": "Kayla Brandt",
+  "height_m": 1.68,
+  "sex": "F",
+  "age": 24,
+  "anims": [
+   "idle",
+   "walk",
+   "work",
+   "talk",
+   "sit"
+  ],
+  "anim_frames": {
+   "idle": 217,
+   "walk": 32,
+   "work": 151,
+   "talk": 151,
+   "sit": 121
+  },
+  "fps": 30,
+  "walk_speed_mps": 1.35,
+  "tris": 20667,
+  "bytes": 2836472,
+  "glasses": false,
+  "notes": "skin young_caucasian_female 100%; hair ponytail01 rgb(120, 80, 45); red sport top (female_sportsuit01, shoes05)"
+ },
+ "T05": {
+  "file": "T05.glb",
+  "name": "Hank Pfeiffer",
+  "height_m": 1.74,
+  "sex": "M",
+  "age": 71,
+  "anims": [
+   "idle",
+   "walk",
+   "work",
+   "talk",
+   "sit"
+  ],
+  "anim_frames": {
+   "idle": 217,
+   "walk": 33,
+   "work": 151,
+   "talk": 151,
+   "sit": 121
+  },
+  "fps": 30,
+  "walk_speed_mps": 1.35,
+  "tris": 19474,
+  "bytes": 2562424,
+  "glasses": false,
+  "notes": "skin old_caucasian_male 100%; hair short03 rgb(215, 212, 208); brown top (male_casualsuit02, shoes01)"
+ },
+ "T06": {
+  "file": "T06.glb",
+  "name": "Lupe Ortega",
+  "height_m": 1.63,
+  "sex": "F",
+  "age": 39,
+  "anims": [
+   "idle",
+   "walk",
+   "work",
+   "talk",
+   "sit"
+  ],
+  "anim_frames": {
+   "idle": 217,
+   "walk": 31,
+   "work": 151,
+   "talk": 151,
+   "sit": 121
+  },
+  "fps": 30,
+  "walk_speed_mps": 1.35,
+  "tris": 20452,
+  "bytes": 2433604,
+  "glasses": false,
+  "notes": "skin middleage_caucasian_female 50% + young_asian_female 50%; hair long01 rgb(35, 28, 24); teal top, jeans (female_casualsuit01, shoes05)"
+ }
+}

@@ -1,0 +1,5549 @@
+{
+ "version": 1,
+ "generated": "2026-12-20T01:58:40.350Z",
+ "source": "modules/town/web/src/layout.js via tools/gen_roads.mjs",
+ "coords": "game world metres: x = east, z = south, ground y = -0.15; yaw 0 = facing -z (north), positive = left (three.js rotation.y). Traffic keeps right.",
+ "ground": -0.15,
+ "bounds": {
+  "x0": -200,
+  "z0": -200,
+  "x1": 200,
+  "z1": 200
+ },
+ "property": {
+  "x0": -40,
+  "z0": -27.5,
+  "x1": 40,
+  "z1": 42
+ },
+ "nodes": [
+  {
+   "id": "T_W",
+   "x": -200,
+   "z": -32,
+   "ctl": "end"
+  },
+  {
+   "id": "T_ELM",
+   "x": -100,
+   "z": -32,
+   "ctl": "stop",
+   "stopFrom": [
+    "elm_s"
+   ]
+  },
+  {
+   "id": "T_LOT",
+   "x": -4,
+   "z": -32,
+   "ctl": "stop",
+   "stopFrom": [
+    "drv_lot"
+   ]
+  },
+  {
+   "id": "T_EAST",
+   "x": 13,
+   "z": -32,
+   "ctl": "stop",
+   "stopFrom": [
+    "drv_east"
+   ]
+  },
+  {
+   "id": "T_MILL",
+   "x": 60,
+   "z": -32,
+   "ctl": "stop",
+   "stopFrom": [
+    "mill_n"
+   ]
+  },
+  {
+   "id": "T_HWY",
+   "x": 110,
+   "z": -32,
+   "ctl": "signal"
+  },
+  {
+   "id": "T_E",
+   "x": 200,
+   "z": -32,
+   "ctl": "end"
+  },
+  {
+   "id": "H_N",
+   "x": 110,
+   "z": -200,
+   "ctl": "end"
+  },
+  {
+   "id": "H_CH",
+   "x": 110,
+   "z": -110,
+   "ctl": "stop",
+   "stopFrom": [
+    "church_e"
+   ]
+  },
+  {
+   "id": "H_DEP",
+   "x": 110,
+   "z": 40,
+   "ctl": "stop",
+   "stopFrom": [
+    "depot"
+   ]
+  },
+  {
+   "id": "H_RAIL",
+   "x": 110,
+   "z": 95,
+   "ctl": "rail"
+  },
+  {
+   "id": "H_S",
+   "x": 110,
+   "z": 200,
+   "ctl": "end"
+  },
+  {
+   "id": "E_N",
+   "x": -100,
+   "z": -200,
+   "ctl": "end"
+  },
+  {
+   "id": "E_CH",
+   "x": -100,
+   "z": -110,
+   "ctl": "allstop"
+  },
+  {
+   "id": "M_DEP",
+   "x": 60,
+   "z": 40,
+   "ctl": "stop",
+   "stopFrom": [
+    "depot"
+   ]
+  },
+  {
+   "id": "M_RAIL",
+   "x": 60,
+   "z": 95,
+   "ctl": "rail"
+  },
+  {
+   "id": "M_END",
+   "x": 60,
+   "z": 132,
+   "ctl": "end"
+  },
+  {
+   "id": "P_LOT",
+   "x": -4,
+   "z": -24,
+   "ctl": "end",
+   "property": true
+  },
+  {
+   "id": "P_EAST",
+   "x": 13,
+   "z": -24,
+   "ctl": "end",
+   "property": true
+  }
+ ],
+ "edges": [
+  {
+   "id": "tam_w2",
+   "a": "T_W",
+   "b": "T_ELM",
+   "name": "Tamworth Rd",
+   "cls": "county",
+   "lanes": 2,
+   "speed": 20.12,
+   "mph": 45,
+   "width": 8,
+   "laneOff": 1.7,
+   "length": 100,
+   "parkingLane": false,
+   "lane_ab": [
+    [
+     -200,
+     -30.3
+    ],
+    [
+     -100,
+     -30.3
+    ]
+   ],
+   "lane_ba": [
+    [
+     -100,
+     -33.7
+    ],
+    [
+     -200,
+     -33.7
+    ]
+   ],
+   "heading_ab": -1.57,
+   "heading_ba": 1.57
+  },
+  {
+   "id": "tam_w1",
+   "a": "T_ELM",
+   "b": "T_LOT",
+   "name": "Tamworth Rd",
+   "cls": "county",
+   "lanes": 2,
+   "speed": 17.88,
+   "mph": 40,
+   "width": 8,
+   "laneOff": 1.7,
+   "length": 96,
+   "parkingLane": false,
+   "lane_ab": [
+    [
+     -100,
+     -30.3
+    ],
+    [
+     -4,
+     -30.3
+    ]
+   ],
+   "lane_ba": [
+    [
+     -4,
+     -33.7
+    ],
+    [
+     -100,
+     -33.7
+    ]
+   ],
+   "heading_ab": -1.57,
+   "heading_ba": 1.57
+  },
+  {
+   "id": "tam_shop",
+   "a": "T_LOT",
+   "b": "T_EAST",
+   "name": "Tamworth Rd",
+   "cls": "county",
+   "lanes": 2,
+   "speed": 17.88,
+   "mph": 40,
+   "width": 8,
+   "laneOff": 1.7,
+   "length": 17,
+   "parkingLane": false,
+   "lane_ab": [
+    [
+     -4,
+     -30.3
+    ],
+    [
+     13,
+     -30.3
+    ]
+   ],
+   "lane_ba": [
+    [
+     13,
+     -33.7
+    ],
+    [
+     -4,
+     -33.7
+    ]
+   ],
+   "heading_ab": -1.57,
+   "heading_ba": 1.57
+  },
+  {
+   "id": "tam_e1",
+   "a": "T_EAST",
+   "b": "T_MILL",
+   "name": "Tamworth Rd",
+   "cls": "county",
+   "lanes": 2,
+   "speed": 17.88,
+   "mph": 40,
+   "width": 8,
+   "laneOff": 1.7,
+   "length": 47,
+   "parkingLane": false,
+   "lane_ab": [
+    [
+     13,
+     -30.3
+    ],
+    [
+     60,
+     -30.3
+    ]
+   ],
+   "lane_ba": [
+    [
+     60,
+     -33.7
+    ],
+    [
+     13,
+     -33.7
+    ]
+   ],
+   "heading_ab": -1.57,
+   "heading_ba": 1.57
+  },
+  {
+   "id": "tam_town",
+   "a": "T_MILL",
+   "b": "T_HWY",
+   "name": "Tamworth Rd",
+   "cls": "county",
+   "lanes": 2,
+   "speed": 13.41,
+   "mph": 30,
+   "width": 8,
+   "laneOff": 1.7,
+   "length": 50,
+   "parkingLane": false,
+   "lane_ab": [
+    [
+     60,
+     -30.3
+    ],
+    [
+     110,
+     -30.3
+    ]
+   ],
+   "lane_ba": [
+    [
+     110,
+     -33.7
+    ],
+    [
+     60,
+     -33.7
+    ]
+   ],
+   "heading_ab": -1.57,
+   "heading_ba": 1.57
+  },
+  {
+   "id": "tam_e2",
+   "a": "T_HWY",
+   "b": "T_E",
+   "name": "Tamworth Rd",
+   "cls": "county",
+   "lanes": 2,
+   "speed": 20.12,
+   "mph": 45,
+   "width": 8,
+   "laneOff": 1.7,
+   "length": 90,
+   "parkingLane": false,
+   "lane_ab": [
+    [
+     110,
+     -30.3
+    ],
+    [
+     200,
+     -30.3
+    ]
+   ],
+   "lane_ba": [
+    [
+     200,
+     -33.7
+    ],
+    [
+     110,
+     -33.7
+    ]
+   ],
+   "heading_ab": -1.57,
+   "heading_ba": 1.57
+  },
+  {
+   "id": "hwy_n2",
+   "a": "H_N",
+   "b": "H_CH",
+   "name": "Marlow Pike (SR 213)",
+   "cls": "state",
+   "lanes": 2,
+   "speed": 24.59,
+   "mph": 55,
+   "width": 10.8,
+   "laneOff": 1.8,
+   "length": 90,
+   "parkingLane": false,
+   "lane_ab": [
+    [
+     108.2,
+     -200
+    ],
+    [
+     108.2,
+     -110
+    ]
+   ],
+   "lane_ba": [
+    [
+     111.8,
+     -110
+    ],
+    [
+     111.8,
+     -200
+    ]
+   ],
+   "heading_ab": -3.14,
+   "heading_ba": 0
+  },
+  {
+   "id": "hwy_n1",
+   "a": "H_CH",
+   "b": "T_HWY",
+   "name": "Marlow Pike (SR 213)",
+   "cls": "state",
+   "lanes": 2,
+   "speed": 15.65,
+   "mph": 35,
+   "width": 10.8,
+   "laneOff": 1.8,
+   "length": 78,
+   "parkingLane": true,
+   "lane_ab": [
+    [
+     108.2,
+     -110
+    ],
+    [
+     108.2,
+     -32
+    ]
+   ],
+   "lane_ba": [
+    [
+     111.8,
+     -32
+    ],
+    [
+     111.8,
+     -110
+    ]
+   ],
+   "heading_ab": -3.14,
+   "heading_ba": 0
+  },
+  {
+   "id": "hwy_s1",
+   "a": "T_HWY",
+   "b": "H_DEP",
+   "name": "Marlow Pike (SR 213)",
+   "cls": "state",
+   "lanes": 2,
+   "speed": 15.65,
+   "mph": 35,
+   "width": 10.8,
+   "laneOff": 1.8,
+   "length": 72,
+   "parkingLane": false,
+   "lane_ab": [
+    [
+     108.2,
+     -32
+    ],
+    [
+     108.2,
+     40
+    ]
+   ],
+   "lane_ba": [
+    [
+     111.8,
+     40
+    ],
+    [
+     111.8,
+     -32
+    ]
+   ],
+   "heading_ab": -3.14,
+   "heading_ba": 0
+  },
+  {
+   "id": "hwy_s2",
+   "a": "H_DEP",
+   "b": "H_RAIL",
+   "name": "Marlow Pike (SR 213)",
+   "cls": "state",
+   "lanes": 2,
+   "speed": 15.65,
+   "mph": 35,
+   "width": 10.8,
+   "laneOff": 1.8,
+   "length": 55,
+   "parkingLane": false,
+   "lane_ab": [
+    [
+     108.2,
+     40
+    ],
+    [
+     108.2,
+     95
+    ]
+   ],
+   "lane_ba": [
+    [
+     111.8,
+     95
+    ],
+    [
+     111.8,
+     40
+    ]
+   ],
+   "heading_ab": -3.14,
+   "heading_ba": 0
+  },
+  {
+   "id": "hwy_s3",
+   "a": "H_RAIL",
+   "b": "H_S",
+   "name": "Marlow Pike (SR 213)",
+   "cls": "state",
+   "lanes": 2,
+   "speed": 24.59,
+   "mph": 55,
+   "width": 10.8,
+   "laneOff": 1.8,
+   "length": 105,
+   "parkingLane": false,
+   "lane_ab": [
+    [
+     108.2,
+     95
+    ],
+    [
+     108.2,
+     200
+    ]
+   ],
+   "lane_ba": [
+    [
+     111.8,
+     200
+    ],
+    [
+     111.8,
+     95
+    ]
+   ],
+   "heading_ab": -3.14,
+   "heading_ba": 0
+  },
+  {
+   "id": "elm_n",
+   "a": "E_N",
+   "b": "E_CH",
+   "name": "Elm St",
+   "cls": "local",
+   "lanes": 2,
+   "speed": 11.18,
+   "mph": 25,
+   "width": 10,
+   "laneOff": 1.8,
+   "length": 90,
+   "parkingLane": true,
+   "lane_ab": [
+    [
+     -101.8,
+     -200
+    ],
+    [
+     -101.8,
+     -110
+    ]
+   ],
+   "lane_ba": [
+    [
+     -98.2,
+     -110
+    ],
+    [
+     -98.2,
+     -200
+    ]
+   ],
+   "heading_ab": -3.14,
+   "heading_ba": 0
+  },
+  {
+   "id": "elm_s",
+   "a": "E_CH",
+   "b": "T_ELM",
+   "name": "Elm St",
+   "cls": "local",
+   "lanes": 2,
+   "speed": 11.18,
+   "mph": 25,
+   "width": 10,
+   "laneOff": 1.8,
+   "length": 78,
+   "parkingLane": true,
+   "lane_ab": [
+    [
+     -101.8,
+     -110
+    ],
+    [
+     -101.8,
+     -32
+    ]
+   ],
+   "lane_ba": [
+    [
+     -98.2,
+     -32
+    ],
+    [
+     -98.2,
+     -110
+    ]
+   ],
+   "heading_ab": -3.14,
+   "heading_ba": 0
+  },
+  {
+   "id": "church_e",
+   "a": "E_CH",
+   "b": "H_CH",
+   "name": "Church St",
+   "cls": "local",
+   "lanes": 2,
+   "speed": 11.18,
+   "mph": 25,
+   "width": 10,
+   "laneOff": 1.8,
+   "length": 210,
+   "parkingLane": true,
+   "lane_ab": [
+    [
+     -100,
+     -108.2
+    ],
+    [
+     110,
+     -108.2
+    ]
+   ],
+   "lane_ba": [
+    [
+     110,
+     -111.8
+    ],
+    [
+     -100,
+     -111.8
+    ]
+   ],
+   "heading_ab": -1.57,
+   "heading_ba": 1.57
+  },
+  {
+   "id": "mill_n",
+   "a": "T_MILL",
+   "b": "M_DEP",
+   "name": "Mill St",
+   "cls": "local",
+   "lanes": 2,
+   "speed": 13.41,
+   "mph": 30,
+   "width": 8,
+   "laneOff": 1.7,
+   "length": 72,
+   "parkingLane": false,
+   "lane_ab": [
+    [
+     58.3,
+     -32
+    ],
+    [
+     58.3,
+     40
+    ]
+   ],
+   "lane_ba": [
+    [
+     61.7,
+     40
+    ],
+    [
+     61.7,
+     -32
+    ]
+   ],
+   "heading_ab": -3.14,
+   "heading_ba": 0
+  },
+  {
+   "id": "mill_s",
+   "a": "M_DEP",
+   "b": "M_RAIL",
+   "name": "Mill St",
+   "cls": "local",
+   "lanes": 2,
+   "speed": 11.18,
+   "mph": 25,
+   "width": 8,
+   "laneOff": 1.7,
+   "length": 55,
+   "parkingLane": false,
+   "lane_ab": [
+    [
+     58.3,
+     40
+    ],
+    [
+     58.3,
+     95
+    ]
+   ],
+   "lane_ba": [
+    [
+     61.7,
+     95
+    ],
+    [
+     61.7,
+     40
+    ]
+   ],
+   "heading_ab": -3.14,
+   "heading_ba": 0
+  },
+  {
+   "id": "mill_end",
+   "a": "M_RAIL",
+   "b": "M_END",
+   "name": "Mill St",
+   "cls": "local",
+   "lanes": 2,
+   "speed": 8.94,
+   "mph": 20,
+   "width": 8,
+   "laneOff": 1.7,
+   "length": 37,
+   "parkingLane": false,
+   "lane_ab": [
+    [
+     58.3,
+     95
+    ],
+    [
+     58.3,
+     132
+    ]
+   ],
+   "lane_ba": [
+    [
+     61.7,
+     132
+    ],
+    [
+     61.7,
+     95
+    ]
+   ],
+   "heading_ab": -3.14,
+   "heading_ba": 0
+  },
+  {
+   "id": "depot",
+   "a": "M_DEP",
+   "b": "H_DEP",
+   "name": "Depot St",
+   "cls": "local",
+   "lanes": 2,
+   "speed": 11.18,
+   "mph": 25,
+   "width": 8,
+   "laneOff": 1.7,
+   "length": 50,
+   "parkingLane": false,
+   "lane_ab": [
+    [
+     60,
+     41.7
+    ],
+    [
+     110,
+     41.7
+    ]
+   ],
+   "lane_ba": [
+    [
+     110,
+     38.3
+    ],
+    [
+     60,
+     38.3
+    ]
+   ],
+   "heading_ab": -1.57,
+   "heading_ba": 1.57
+  },
+  {
+   "id": "drv_lot",
+   "a": "T_LOT",
+   "b": "P_LOT",
+   "name": "Fennimore lot drive",
+   "cls": "drive",
+   "lanes": 2,
+   "speed": 4.47,
+   "mph": 10,
+   "width": 7,
+   "laneOff": 1.7,
+   "length": 8,
+   "parkingLane": false,
+   "lane_ab": [
+    [
+     -5.7,
+     -32
+    ],
+    [
+     -5.7,
+     -24
+    ]
+   ],
+   "lane_ba": [
+    [
+     -2.3,
+     -24
+    ],
+    [
+     -2.3,
+     -32
+    ]
+   ],
+   "heading_ab": -3.14,
+   "heading_ba": 0
+  },
+  {
+   "id": "drv_east",
+   "a": "T_EAST",
+   "b": "P_EAST",
+   "name": "Fennimore truck drive",
+   "cls": "drive",
+   "lanes": 2,
+   "speed": 4.47,
+   "mph": 10,
+   "width": 7,
+   "laneOff": 1.7,
+   "length": 8,
+   "parkingLane": false,
+   "lane_ab": [
+    [
+     11.3,
+     -32
+    ],
+    [
+     11.3,
+     -24
+    ]
+   ],
+   "lane_ba": [
+    [
+     14.7,
+     -24
+    ],
+    [
+     14.7,
+     -32
+    ]
+   ],
+   "heading_ab": -3.14,
+   "heading_ba": 0
+  }
+ ],
+ "signals": [
+  {
+   "node": "T_HWY",
+   "phases": [
+    {
+     "ns": "green",
+     "ew": "red",
+     "s": 26
+    },
+    {
+     "ns": "yellow",
+     "ew": "red",
+     "s": 4
+    },
+    {
+     "ns": "red",
+     "ew": "red",
+     "s": 2
+    },
+    {
+     "ns": "red",
+     "ew": "green",
+     "s": 20
+    },
+    {
+     "ns": "red",
+     "ew": "yellow",
+     "s": 4
+    },
+    {
+     "ns": "red",
+     "ew": "red",
+     "s": 2
+    }
+   ],
+   "ns": [
+    "hwy_n1",
+    "hwy_s1"
+   ],
+   "ew": [
+    "tam_town",
+    "tam_e2"
+   ],
+   "nightFlash": {
+    "from": "23:30",
+    "to": "05:00",
+    "ns": "yellow",
+    "ew": "red"
+   }
+  }
+ ],
+ "rail": {
+  "z": 95,
+  "x0": -330,
+  "x1": 330,
+  "name": "Lakeshore & Wabash Railway (single track)",
+  "siding": {
+   "z": 101,
+   "x0": 26,
+   "x1": 100,
+   "from": 14
+  },
+  "crossings": [
+   {
+    "id": "X_MILL",
+    "node": "M_RAIL",
+    "x": 60,
+    "z": 95,
+    "road": "mill_s/mill_end",
+    "width": 8
+   },
+   {
+    "id": "X_HWY",
+    "node": "H_RAIL",
+    "x": 110,
+    "z": 95,
+    "road": "hwy_s2/hwy_s3",
+    "width": 10.8
+   }
+  ],
+  "schedule": [
+   {
+    "at": "04:40",
+    "dir": 1,
+    "cars": 38
+   },
+   {
+    "at": "08:15",
+    "dir": -1,
+    "cars": 52
+   },
+   {
+    "at": "11:35",
+    "dir": 1,
+    "cars": 30
+   },
+   {
+    "at": "15:05",
+    "dir": -1,
+    "cars": 46
+   },
+   {
+    "at": "18:20",
+    "dir": 1,
+    "cars": 60
+   },
+   {
+    "at": "21:50",
+    "dir": -1,
+    "cars": 34
+   }
+  ],
+  "speedMs": 13.4,
+  "warnSeconds": 22,
+  "clearSeconds": 4,
+  "note": "track centreline z; crossings have gates + bells; vehicles must stop while G.town.crossing(id).down is true"
+ },
+ "parking": [
+  {
+   "id": "lot_diner_0_0",
+   "kind": "lot",
+   "lot": "lot_diner",
+   "place": "lakeview_diner",
+   "x": 70.35,
+   "z": -57,
+   "ry": 0
+  },
+  {
+   "id": "lot_diner_0_1",
+   "kind": "lot",
+   "lot": "lot_diner",
+   "place": "lakeview_diner",
+   "x": 73.05,
+   "z": -57,
+   "ry": 0
+  },
+  {
+   "id": "lot_diner_0_2",
+   "kind": "lot",
+   "lot": "lot_diner",
+   "place": "lakeview_diner",
+   "x": 75.75,
+   "z": -57,
+   "ry": 0
+  },
+  {
+   "id": "lot_diner_0_3",
+   "kind": "lot",
+   "lot": "lot_diner",
+   "place": "lakeview_diner",
+   "x": 78.45,
+   "z": -57,
+   "ry": 0
+  },
+  {
+   "id": "lot_diner_1_0",
+   "kind": "lot",
+   "lot": "lot_diner",
+   "place": "lakeview_diner",
+   "x": 70.35,
+   "z": -45.5,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_diner_1_1",
+   "kind": "lot",
+   "lot": "lot_diner",
+   "place": "lakeview_diner",
+   "x": 73.05,
+   "z": -45.5,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_diner_1_2",
+   "kind": "lot",
+   "lot": "lot_diner",
+   "place": "lakeview_diner",
+   "x": 75.75,
+   "z": -45.5,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_diner_1_3",
+   "kind": "lot",
+   "lot": "lot_diner",
+   "place": "lakeview_diner",
+   "x": 78.45,
+   "z": -45.5,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_gas_0_0",
+   "kind": "lot",
+   "lot": "lot_gas",
+   "place": "pantry_plus",
+   "x": 139.35,
+   "z": -56.8,
+   "ry": 0
+  },
+  {
+   "id": "lot_gas_0_1",
+   "kind": "lot",
+   "lot": "lot_gas",
+   "place": "pantry_plus",
+   "x": 142.05,
+   "z": -56.8,
+   "ry": 0
+  },
+  {
+   "id": "lot_bank_0_0",
+   "kind": "lot",
+   "lot": "lot_bank",
+   "place": "lakeland_bank",
+   "x": 74.35,
+   "z": -93,
+   "ry": 0
+  },
+  {
+   "id": "lot_bank_0_1",
+   "kind": "lot",
+   "lot": "lot_bank",
+   "place": "lakeland_bank",
+   "x": 77.05,
+   "z": -93,
+   "ry": 0
+  },
+  {
+   "id": "lot_bank_0_2",
+   "kind": "lot",
+   "lot": "lot_bank",
+   "place": "lakeland_bank",
+   "x": 79.75,
+   "z": -93,
+   "ry": 0
+  },
+  {
+   "id": "lot_bank_0_3",
+   "kind": "lot",
+   "lot": "lot_bank",
+   "place": "lakeland_bank",
+   "x": 82.45,
+   "z": -93,
+   "ry": 0
+  },
+  {
+   "id": "lot_bank_1_0",
+   "kind": "lot",
+   "lot": "lot_bank",
+   "place": "lakeland_bank",
+   "x": 72.35,
+   "z": -79,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_bank_1_1",
+   "kind": "lot",
+   "lot": "lot_bank",
+   "place": "lakeland_bank",
+   "x": 75.05,
+   "z": -79,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_bank_1_2",
+   "kind": "lot",
+   "lot": "lot_bank",
+   "place": "lakeland_bank",
+   "x": 77.75,
+   "z": -79,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_bank_1_3",
+   "kind": "lot",
+   "lot": "lot_bank",
+   "place": "lakeland_bank",
+   "x": 80.45,
+   "z": -79,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_post_0_0",
+   "kind": "lot",
+   "lot": "lot_post",
+   "place": "post_office",
+   "x": 74.35,
+   "z": -135,
+   "ry": 0
+  },
+  {
+   "id": "lot_post_0_1",
+   "kind": "lot",
+   "lot": "lot_post",
+   "place": "post_office",
+   "x": 77.05,
+   "z": -135,
+   "ry": 0
+  },
+  {
+   "id": "lot_post_0_2",
+   "kind": "lot",
+   "lot": "lot_post",
+   "place": "post_office",
+   "x": 79.75,
+   "z": -135,
+   "ry": 0
+  },
+  {
+   "id": "lot_post_0_3",
+   "kind": "lot",
+   "lot": "lot_post",
+   "place": "post_office",
+   "x": 82.45,
+   "z": -135,
+   "ry": 0
+  },
+  {
+   "id": "lot_post_1_0",
+   "kind": "lot",
+   "lot": "lot_post",
+   "place": "post_office",
+   "x": 74.35,
+   "z": -121,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_post_1_1",
+   "kind": "lot",
+   "lot": "lot_post",
+   "place": "post_office",
+   "x": 77.05,
+   "z": -121,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_post_1_2",
+   "kind": "lot",
+   "lot": "lot_post",
+   "place": "post_office",
+   "x": 79.75,
+   "z": -121,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_post_1_3",
+   "kind": "lot",
+   "lot": "lot_post",
+   "place": "post_office",
+   "x": 82.45,
+   "z": -121,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_hardware_0_0",
+   "kind": "lot",
+   "lot": "lot_hardware",
+   "place": "weller_hardware",
+   "x": 157,
+   "z": -100.65,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_hardware_0_1",
+   "kind": "lot",
+   "lot": "lot_hardware",
+   "place": "weller_hardware",
+   "x": 157,
+   "z": -97.95,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_hardware_0_2",
+   "kind": "lot",
+   "lot": "lot_hardware",
+   "place": "weller_hardware",
+   "x": 157,
+   "z": -95.25,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_hardware_0_3",
+   "kind": "lot",
+   "lot": "lot_hardware",
+   "place": "weller_hardware",
+   "x": 157,
+   "z": -92.55,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_hardware_0_4",
+   "kind": "lot",
+   "lot": "lot_hardware",
+   "place": "weller_hardware",
+   "x": 157,
+   "z": -89.85,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_hardware_0_5",
+   "kind": "lot",
+   "lot": "lot_hardware",
+   "place": "weller_hardware",
+   "x": 157,
+   "z": -87.15,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_hardware_0_6",
+   "kind": "lot",
+   "lot": "lot_hardware",
+   "place": "weller_hardware",
+   "x": 157,
+   "z": -84.45,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_hardware_0_7",
+   "kind": "lot",
+   "lot": "lot_hardware",
+   "place": "weller_hardware",
+   "x": 157,
+   "z": -81.75,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_bar_0_0",
+   "kind": "lot",
+   "lot": "lot_bar",
+   "place": "rusty_plow",
+   "x": 147,
+   "z": -134.65,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_bar_0_1",
+   "kind": "lot",
+   "lot": "lot_bar",
+   "place": "rusty_plow",
+   "x": 147,
+   "z": -131.95,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_bar_0_2",
+   "kind": "lot",
+   "lot": "lot_bar",
+   "place": "rusty_plow",
+   "x": 147,
+   "z": -129.25,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_bar_0_3",
+   "kind": "lot",
+   "lot": "lot_bar",
+   "place": "rusty_plow",
+   "x": 147,
+   "z": -126.55,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_bar_0_4",
+   "kind": "lot",
+   "lot": "lot_bar",
+   "place": "rusty_plow",
+   "x": 147,
+   "z": -123.85,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_church_0_0",
+   "kind": "lot",
+   "lot": "lot_church",
+   "place": "community_church",
+   "x": -59,
+   "z": -142.65,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_church_0_1",
+   "kind": "lot",
+   "lot": "lot_church",
+   "place": "community_church",
+   "x": -59,
+   "z": -139.95,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_church_0_2",
+   "kind": "lot",
+   "lot": "lot_church",
+   "place": "community_church",
+   "x": -59,
+   "z": -137.25,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_church_0_3",
+   "kind": "lot",
+   "lot": "lot_church",
+   "place": "community_church",
+   "x": -59,
+   "z": -134.55,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_church_0_4",
+   "kind": "lot",
+   "lot": "lot_church",
+   "place": "community_church",
+   "x": -59,
+   "z": -131.85,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_church_0_5",
+   "kind": "lot",
+   "lot": "lot_church",
+   "place": "community_church",
+   "x": -59,
+   "z": -129.15,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_church_0_6",
+   "kind": "lot",
+   "lot": "lot_church",
+   "place": "community_church",
+   "x": -59,
+   "z": -126.45,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_church_0_7",
+   "kind": "lot",
+   "lot": "lot_church",
+   "place": "community_church",
+   "x": -59,
+   "z": -123.75,
+   "ry": -1.57
+  },
+  {
+   "id": "lot_kessler_0_0",
+   "kind": "lot",
+   "lot": "lot_kessler",
+   "place": "kessler_machine",
+   "x": 68.35,
+   "z": -17.5,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_kessler_0_1",
+   "kind": "lot",
+   "lot": "lot_kessler",
+   "place": "kessler_machine",
+   "x": 71.05,
+   "z": -17.5,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_kessler_0_2",
+   "kind": "lot",
+   "lot": "lot_kessler",
+   "place": "kessler_machine",
+   "x": 73.75,
+   "z": -17.5,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_kessler_0_3",
+   "kind": "lot",
+   "lot": "lot_kessler",
+   "place": "kessler_machine",
+   "x": 76.45,
+   "z": -17.5,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_kessler_0_4",
+   "kind": "lot",
+   "lot": "lot_kessler",
+   "place": "kessler_machine",
+   "x": 79.15,
+   "z": -17.5,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_kessler_0_5",
+   "kind": "lot",
+   "lot": "lot_kessler",
+   "place": "kessler_machine",
+   "x": 81.85,
+   "z": -17.5,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_kessler_0_6",
+   "kind": "lot",
+   "lot": "lot_kessler",
+   "place": "kessler_machine",
+   "x": 84.55,
+   "z": -17.5,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_bontrager_0_0",
+   "kind": "lot",
+   "lot": "lot_bontrager",
+   "place": "bontrager_welding",
+   "x": -105.65,
+   "z": -15.5,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_bontrager_0_1",
+   "kind": "lot",
+   "lot": "lot_bontrager",
+   "place": "bontrager_welding",
+   "x": -102.95,
+   "z": -15.5,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_bontrager_0_2",
+   "kind": "lot",
+   "lot": "lot_bontrager",
+   "place": "bontrager_welding",
+   "x": -100.25,
+   "z": -15.5,
+   "ry": 3.14
+  },
+  {
+   "id": "lot_grain_0_0",
+   "kind": "lot",
+   "lot": "lot_grain",
+   "place": "grain_office",
+   "x": 66.5,
+   "z": 123.35,
+   "ry": 1.57
+  },
+  {
+   "id": "lot_grain_0_1",
+   "kind": "lot",
+   "lot": "lot_grain",
+   "place": "grain_office",
+   "x": 66.5,
+   "z": 126.05,
+   "ry": 1.57
+  },
+  {
+   "id": "street_hwy_n1_r_21",
+   "kind": "street",
+   "edge": "hwy_n1",
+   "x": 105.65,
+   "z": -89.5,
+   "ry": -3.14
+  },
+  {
+   "id": "street_hwy_n1_r_27",
+   "kind": "street",
+   "edge": "hwy_n1",
+   "x": 105.65,
+   "z": -83,
+   "ry": -3.14
+  },
+  {
+   "id": "street_hwy_n1_r_34",
+   "kind": "street",
+   "edge": "hwy_n1",
+   "x": 105.65,
+   "z": -76.5,
+   "ry": -3.14
+  },
+  {
+   "id": "street_hwy_n1_r_40",
+   "kind": "street",
+   "edge": "hwy_n1",
+   "x": 105.65,
+   "z": -70,
+   "ry": -3.14
+  },
+  {
+   "id": "street_hwy_n1_r_47",
+   "kind": "street",
+   "edge": "hwy_n1",
+   "x": 105.65,
+   "z": -63.5,
+   "ry": -3.14
+  },
+  {
+   "id": "street_hwy_n1_r_53",
+   "kind": "street",
+   "edge": "hwy_n1",
+   "x": 105.65,
+   "z": -57,
+   "ry": -3.14
+  },
+  {
+   "id": "street_hwy_n1_r_60",
+   "kind": "street",
+   "edge": "hwy_n1",
+   "x": 105.65,
+   "z": -50.5,
+   "ry": -3.14
+  },
+  {
+   "id": "street_hwy_n1_l_21",
+   "kind": "street",
+   "edge": "hwy_n1",
+   "x": 114.35,
+   "z": -89.5,
+   "ry": 0
+  },
+  {
+   "id": "street_hwy_n1_l_27",
+   "kind": "street",
+   "edge": "hwy_n1",
+   "x": 114.35,
+   "z": -83,
+   "ry": 0
+  },
+  {
+   "id": "street_hwy_n1_l_53",
+   "kind": "street",
+   "edge": "hwy_n1",
+   "x": 114.35,
+   "z": -57,
+   "ry": 0
+  },
+  {
+   "id": "street_elm_n_r_21",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -103.95,
+   "z": -179.5,
+   "ry": -3.14
+  },
+  {
+   "id": "street_elm_n_r_27",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -103.95,
+   "z": -173,
+   "ry": -3.14
+  },
+  {
+   "id": "street_elm_n_r_34",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -103.95,
+   "z": -166.5,
+   "ry": -3.14
+  },
+  {
+   "id": "street_elm_n_r_40",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -103.95,
+   "z": -160,
+   "ry": -3.14
+  },
+  {
+   "id": "street_elm_n_r_47",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -103.95,
+   "z": -153.5,
+   "ry": -3.14
+  },
+  {
+   "id": "street_elm_n_r_53",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -103.95,
+   "z": -147,
+   "ry": -3.14
+  },
+  {
+   "id": "street_elm_n_r_60",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -103.95,
+   "z": -140.5,
+   "ry": -3.14
+  },
+  {
+   "id": "street_elm_n_r_66",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -103.95,
+   "z": -134,
+   "ry": -3.14
+  },
+  {
+   "id": "street_elm_n_r_73",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -103.95,
+   "z": -127.5,
+   "ry": -3.14
+  },
+  {
+   "id": "street_elm_n_l_21",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -96.05,
+   "z": -179.5,
+   "ry": 0
+  },
+  {
+   "id": "street_elm_n_l_27",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -96.05,
+   "z": -173,
+   "ry": 0
+  },
+  {
+   "id": "street_elm_n_l_34",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -96.05,
+   "z": -166.5,
+   "ry": 0
+  },
+  {
+   "id": "street_elm_n_l_40",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -96.05,
+   "z": -160,
+   "ry": 0
+  },
+  {
+   "id": "street_elm_n_l_47",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -96.05,
+   "z": -153.5,
+   "ry": 0
+  },
+  {
+   "id": "street_elm_n_l_53",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -96.05,
+   "z": -147,
+   "ry": 0
+  },
+  {
+   "id": "street_elm_n_l_60",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -96.05,
+   "z": -140.5,
+   "ry": 0
+  },
+  {
+   "id": "street_elm_n_l_66",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -96.05,
+   "z": -134,
+   "ry": 0
+  },
+  {
+   "id": "street_elm_n_l_73",
+   "kind": "street",
+   "edge": "elm_n",
+   "x": -96.05,
+   "z": -127.5,
+   "ry": 0
+  },
+  {
+   "id": "street_elm_s_r_21",
+   "kind": "street",
+   "edge": "elm_s",
+   "x": -103.95,
+   "z": -89.5,
+   "ry": -3.14
+  },
+  {
+   "id": "street_elm_s_r_27",
+   "kind": "street",
+   "edge": "elm_s",
+   "x": -103.95,
+   "z": -83,
+   "ry": -3.14
+  },
+  {
+   "id": "street_elm_s_r_34",
+   "kind": "street",
+   "edge": "elm_s",
+   "x": -103.95,
+   "z": -76.5,
+   "ry": -3.14
+  },
+  {
+   "id": "street_elm_s_r_40",
+   "kind": "street",
+   "edge": "elm_s",
+   "x": -103.95,
+   "z": -70,
+   "ry": -3.14
+  },
+  {
+   "id": "street_elm_s_r_47",
+   "kind": "street",
+   "edge": "elm_s",
+   "x": -103.95,
+   "z": -63.5,
+   "ry": -3.14
+  },
+  {
+   "id": "street_elm_s_r_53",
+   "kind": "street",
+   "edge": "elm_s",
+   "x": -103.95,
+   "z": -57,
+   "ry": -3.14
+  },
+  {
+   "id": "street_elm_s_r_60",
+   "kind": "street",
+   "edge": "elm_s",
+   "x": -103.95,
+   "z": -50.5,
+   "ry": -3.14
+  },
+  {
+   "id": "street_elm_s_l_21",
+   "kind": "street",
+   "edge": "elm_s",
+   "x": -96.05,
+   "z": -89.5,
+   "ry": 0
+  },
+  {
+   "id": "street_elm_s_l_27",
+   "kind": "street",
+   "edge": "elm_s",
+   "x": -96.05,
+   "z": -83,
+   "ry": 0
+  },
+  {
+   "id": "street_elm_s_l_34",
+   "kind": "street",
+   "edge": "elm_s",
+   "x": -96.05,
+   "z": -76.5,
+   "ry": 0
+  },
+  {
+   "id": "street_elm_s_l_40",
+   "kind": "street",
+   "edge": "elm_s",
+   "x": -96.05,
+   "z": -70,
+   "ry": 0
+  },
+  {
+   "id": "street_elm_s_l_47",
+   "kind": "street",
+   "edge": "elm_s",
+   "x": -96.05,
+   "z": -63.5,
+   "ry": 0
+  },
+  {
+   "id": "street_elm_s_l_53",
+   "kind": "street",
+   "edge": "elm_s",
+   "x": -96.05,
+   "z": -57,
+   "ry": 0
+  },
+  {
+   "id": "street_elm_s_l_60",
+   "kind": "street",
+   "edge": "elm_s",
+   "x": -96.05,
+   "z": -50.5,
+   "ry": 0
+  },
+  {
+   "id": "street_church_e_r_21",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -79.5,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_27",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -73,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_34",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -66.5,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_40",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -60,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_47",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -53.5,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_53",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -47,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_60",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -40.5,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_66",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -34,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_73",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -27.5,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_79",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -21,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_86",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -14.5,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_92",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -8,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_99",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -1.5,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_105",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 5,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_112",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 11.5,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_118",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 18,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_125",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 24.5,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_131",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 31,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_138",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 37.5,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_144",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 44,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_151",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 50.5,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_157",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 57,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_164",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 63.5,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_170",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 70,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_r_190",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 89.5,
+   "z": -106.05,
+   "ry": -1.57
+  },
+  {
+   "id": "street_church_e_l_21",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -79.5,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_27",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -73,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_47",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -53.5,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_53",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -47,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_60",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -40.5,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_66",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -34,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_73",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -27.5,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_79",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -21,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_86",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -14.5,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_92",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -8,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_99",
+   "kind": "street",
+   "edge": "church_e",
+   "x": -1.5,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_105",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 5,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_112",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 11.5,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_118",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 18,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_125",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 24.5,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_131",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 31,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_138",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 37.5,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_144",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 44,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_151",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 50.5,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_157",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 57,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_164",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 63.5,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_170",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 70,
+   "z": -113.95,
+   "ry": 1.57
+  },
+  {
+   "id": "street_church_e_l_190",
+   "kind": "street",
+   "edge": "church_e",
+   "x": 89.5,
+   "z": -113.95,
+   "ry": 1.57
+  }
+ ],
+ "curbCuts": [
+  {
+   "lot": "lot_diner",
+   "x": 76,
+   "z": -36
+  },
+  {
+   "lot": "lot_gas",
+   "x": 124,
+   "z": -36
+  },
+  {
+   "lot": "lot_gas",
+   "x": 116,
+   "z": -48
+  },
+  {
+   "lot": "lot_gas",
+   "x": 116,
+   "z": -66
+  },
+  {
+   "lot": "lot_bank",
+   "x": 78,
+   "z": -106
+  },
+  {
+   "lot": "lot_post",
+   "x": 78,
+   "z": -114
+  },
+  {
+   "lot": "lot_hardware_drive",
+   "x": 116,
+   "z": -76
+  },
+  {
+   "lot": "lot_bar_drive",
+   "x": 116,
+   "z": -140.5
+  },
+  {
+   "lot": "lot_church",
+   "x": -62,
+   "z": -114
+  },
+  {
+   "lot": "lot_kessler",
+   "x": 80,
+   "z": -28
+  },
+  {
+   "lot": "lot_kessler",
+   "x": 95,
+   "z": -28
+  },
+  {
+   "lot": "lot_bontrager",
+   "x": -93,
+   "z": -28
+  },
+  {
+   "lot": "lot_grain",
+   "x": 64,
+   "z": 128
+  }
+ ],
+ "lots": [
+  {
+   "id": "lot_diner",
+   "place": "lakeview_diner",
+   "rect": [
+    68,
+    -60,
+    83,
+    -40
+   ]
+  },
+  {
+   "id": "lot_gas",
+   "place": "pantry_plus",
+   "rect": [
+    118,
+    -76,
+    150,
+    -38
+   ]
+  },
+  {
+   "id": "lot_bank",
+   "place": "lakeland_bank",
+   "rect": [
+    72,
+    -103,
+    85,
+    -76
+   ]
+  },
+  {
+   "id": "lot_post",
+   "place": "post_office",
+   "rect": [
+    72,
+    -138,
+    85,
+    -118
+   ]
+  },
+  {
+   "id": "lot_hardware_drive",
+   "place": "weller_hardware",
+   "rect": [
+    118,
+    -79,
+    160,
+    -73
+   ]
+  },
+  {
+   "id": "lot_hardware",
+   "place": "weller_hardware",
+   "rect": [
+    143,
+    -104,
+    160,
+    -73
+   ]
+  },
+  {
+   "id": "lot_bar_drive",
+   "place": "rusty_plow",
+   "rect": [
+    118,
+    -143,
+    150,
+    -138
+   ]
+  },
+  {
+   "id": "lot_bar",
+   "place": "rusty_plow",
+   "rect": [
+    135,
+    -143,
+    150,
+    -118
+   ]
+  },
+  {
+   "id": "lot_church",
+   "place": "community_church",
+   "rect": [
+    -68,
+    -146,
+    -56,
+    -118
+   ]
+  },
+  {
+   "id": "lot_kessler",
+   "place": "kessler_machine",
+   "rect": [
+    66,
+    -24,
+    102,
+    -15
+   ]
+  },
+  {
+   "id": "lot_bontrager",
+   "place": "bontrager_welding",
+   "rect": [
+    -108,
+    -24,
+    -78,
+    -13
+   ]
+  },
+  {
+   "id": "lot_grain",
+   "place": "grain_office",
+   "rect": [
+    64,
+    104,
+    104,
+    140
+   ]
+  }
+ ],
+ "sidewalks": {
+  "nodes": [
+   {
+    "id": "w0",
+    "x": -106.1,
+    "z": -38.6
+   },
+   {
+    "id": "w1",
+    "x": -100,
+    "z": -38.6
+   },
+   {
+    "id": "w2",
+    "x": -93.9,
+    "z": -38.6
+   },
+   {
+    "id": "w3",
+    "x": -75.93,
+    "z": -38.6
+   },
+   {
+    "id": "w4",
+    "x": -57.97,
+    "z": -38.6
+   },
+   {
+    "id": "w5",
+    "x": -40,
+    "z": -38.6
+   },
+   {
+    "id": "w6",
+    "x": -26,
+    "z": -38.6
+   },
+   {
+    "id": "w7",
+    "x": -12,
+    "z": -38.6
+   },
+   {
+    "id": "w8",
+    "x": 2,
+    "z": -38.6
+   },
+   {
+    "id": "w9",
+    "x": 11.5,
+    "z": -38.6
+   },
+   {
+    "id": "w10",
+    "x": 27.5,
+    "z": -38.6
+   },
+   {
+    "id": "w11",
+    "x": 40,
+    "z": -38.6
+   },
+   {
+    "id": "w12",
+    "x": 43.5,
+    "z": -38.6
+   },
+   {
+    "id": "w13",
+    "x": 60,
+    "z": -38.6
+   },
+   {
+    "id": "w14",
+    "x": 74.47,
+    "z": -38.6
+   },
+   {
+    "id": "w15",
+    "x": 88.93,
+    "z": -38.6
+   },
+   {
+    "id": "w16",
+    "x": 103.4,
+    "z": -38.6
+   },
+   {
+    "id": "w17",
+    "x": 116.6,
+    "z": -38.6
+   },
+   {
+    "id": "w18",
+    "x": 133.3,
+    "z": -38.6
+   },
+   {
+    "id": "w19",
+    "x": 150,
+    "z": -38.6
+   },
+   {
+    "id": "w20",
+    "x": 40,
+    "z": -25.6
+   },
+   {
+    "id": "w21",
+    "x": 60,
+    "z": -25.6
+   },
+   {
+    "id": "w22",
+    "x": 76,
+    "z": -25.6
+   },
+   {
+    "id": "w23",
+    "x": 89.7,
+    "z": -25.6
+   },
+   {
+    "id": "w24",
+    "x": 103.4,
+    "z": -25.6
+   },
+   {
+    "id": "w25",
+    "x": 116.6,
+    "z": -25.6
+   },
+   {
+    "id": "w26",
+    "x": 128.3,
+    "z": -25.6
+   },
+   {
+    "id": "w27",
+    "x": 140,
+    "z": -25.6
+   },
+   {
+    "id": "w28",
+    "x": 103.4,
+    "z": -140
+   },
+   {
+    "id": "w29",
+    "x": 103.4,
+    "z": -128
+   },
+   {
+    "id": "w30",
+    "x": 103.4,
+    "z": -116.1
+   },
+   {
+    "id": "w31",
+    "x": 103.4,
+    "z": -103.9
+   },
+   {
+    "id": "w32",
+    "x": 103.4,
+    "z": -86
+   },
+   {
+    "id": "w33",
+    "x": 103.4,
+    "z": -68
+   },
+   {
+    "id": "w34",
+    "x": 103.4,
+    "z": -50
+   },
+   {
+    "id": "w35",
+    "x": 116.6,
+    "z": -140
+   },
+   {
+    "id": "w36",
+    "x": 116.6,
+    "z": -128
+   },
+   {
+    "id": "w37",
+    "x": 116.6,
+    "z": -116.1
+   },
+   {
+    "id": "w38",
+    "x": 116.6,
+    "z": -103.9
+   },
+   {
+    "id": "w39",
+    "x": 116.6,
+    "z": -91
+   },
+   {
+    "id": "w40",
+    "x": 116.6,
+    "z": -74.85
+   },
+   {
+    "id": "w41",
+    "x": 116.6,
+    "z": -58.7
+   },
+   {
+    "id": "w42",
+    "x": 116.6,
+    "z": -48.65
+   },
+   {
+    "id": "w43",
+    "x": 116.6,
+    "z": -5.73
+   },
+   {
+    "id": "w44",
+    "x": 116.6,
+    "z": 14.13
+   },
+   {
+    "id": "w45",
+    "x": 116.6,
+    "z": 34
+   },
+   {
+    "id": "w46",
+    "x": 103.4,
+    "z": -5.73
+   },
+   {
+    "id": "w47",
+    "x": 103.4,
+    "z": 14.13
+   },
+   {
+    "id": "w48",
+    "x": 103.4,
+    "z": 34
+   },
+   {
+    "id": "w49",
+    "x": -106.1,
+    "z": -180
+   },
+   {
+    "id": "w50",
+    "x": -106.1,
+    "z": -168.5
+   },
+   {
+    "id": "w51",
+    "x": -106.1,
+    "z": -154.5
+   },
+   {
+    "id": "w52",
+    "x": -106.1,
+    "z": -140.5
+   },
+   {
+    "id": "w53",
+    "x": -106.1,
+    "z": -126.5
+   },
+   {
+    "id": "w54",
+    "x": -106.1,
+    "z": -116.1
+   },
+   {
+    "id": "w55",
+    "x": -106.1,
+    "z": -103.9
+   },
+   {
+    "id": "w56",
+    "x": -106.1,
+    "z": -88.5
+   },
+   {
+    "id": "w57",
+    "x": -106.1,
+    "z": -74.5
+   },
+   {
+    "id": "w58",
+    "x": -106.1,
+    "z": -60.5
+   },
+   {
+    "id": "w59",
+    "x": -106.1,
+    "z": -46.5
+   },
+   {
+    "id": "w60",
+    "x": -93.9,
+    "z": -180
+   },
+   {
+    "id": "w61",
+    "x": -93.9,
+    "z": -168.5
+   },
+   {
+    "id": "w62",
+    "x": -93.9,
+    "z": -154.5
+   },
+   {
+    "id": "w63",
+    "x": -93.9,
+    "z": -135.3
+   },
+   {
+    "id": "w64",
+    "x": -93.9,
+    "z": -116.1
+   },
+   {
+    "id": "w65",
+    "x": -93.9,
+    "z": -103.9
+   },
+   {
+    "id": "w66",
+    "x": -93.9,
+    "z": -88.5
+   },
+   {
+    "id": "w67",
+    "x": -93.9,
+    "z": -72
+   },
+   {
+    "id": "w68",
+    "x": -93.9,
+    "z": -60.5
+   },
+   {
+    "id": "w69",
+    "x": -93.9,
+    "z": -46.5
+   },
+   {
+    "id": "w70",
+    "x": -79,
+    "z": -116.1
+   },
+   {
+    "id": "w71",
+    "x": -63.75,
+    "z": -116.1
+   },
+   {
+    "id": "w72",
+    "x": -48.5,
+    "z": -116.1
+   },
+   {
+    "id": "w73",
+    "x": -32.5,
+    "z": -116.1
+   },
+   {
+    "id": "w74",
+    "x": -16.5,
+    "z": -116.1
+   },
+   {
+    "id": "w75",
+    "x": -0.5,
+    "z": -116.1
+   },
+   {
+    "id": "w76",
+    "x": 15.5,
+    "z": -116.1
+   },
+   {
+    "id": "w77",
+    "x": 31.5,
+    "z": -116.1
+   },
+   {
+    "id": "w78",
+    "x": 47.5,
+    "z": -116.1
+   },
+   {
+    "id": "w79",
+    "x": 63.5,
+    "z": -116.1
+   },
+   {
+    "id": "w80",
+    "x": 83.45,
+    "z": -116.1
+   },
+   {
+    "id": "w81",
+    "x": -75.93,
+    "z": -103.9
+   },
+   {
+    "id": "w82",
+    "x": -57.97,
+    "z": -103.9
+   },
+   {
+    "id": "w83",
+    "x": -40,
+    "z": -103.9
+   },
+   {
+    "id": "w84",
+    "x": -25.5,
+    "z": -103.9
+   },
+   {
+    "id": "w85",
+    "x": -11,
+    "z": -103.9
+   },
+   {
+    "id": "w86",
+    "x": 3.5,
+    "z": -103.9
+   },
+   {
+    "id": "w87",
+    "x": 19.5,
+    "z": -103.9
+   },
+   {
+    "id": "w88",
+    "x": 35.5,
+    "z": -103.9
+   },
+   {
+    "id": "w89",
+    "x": 51.5,
+    "z": -103.9
+   },
+   {
+    "id": "w90",
+    "x": 68.8,
+    "z": -103.9
+   },
+   {
+    "id": "w91",
+    "x": 86.1,
+    "z": -103.9
+   },
+   {
+    "id": "w92",
+    "x": -58,
+    "z": -72
+   },
+   {
+    "id": "w93",
+    "x": -52,
+    "z": -84
+   },
+   {
+    "id": "w94",
+    "x": -40,
+    "z": -87
+   },
+   {
+    "id": "w95",
+    "x": -28,
+    "z": -84
+   },
+   {
+    "id": "w96",
+    "x": -22,
+    "z": -72
+   },
+   {
+    "id": "w97",
+    "x": -28,
+    "z": -60
+   },
+   {
+    "id": "w98",
+    "x": -40,
+    "z": -57
+   },
+   {
+    "id": "w99",
+    "x": -52,
+    "z": -60
+   },
+   {
+    "id": "w100",
+    "x": -40,
+    "z": -50
+   },
+   {
+    "id": "w101",
+    "x": -40,
+    "z": -94
+   },
+   {
+    "id": "w102",
+    "x": -90.7,
+    "z": -72
+   },
+   {
+    "id": "w103",
+    "x": -78.35,
+    "z": -72
+   },
+   {
+    "id": "w104",
+    "x": -66,
+    "z": -72
+   },
+   {
+    "id": "w105",
+    "x": 2,
+    "z": -26.5
+   },
+   {
+    "id": "w106",
+    "x": 101.3,
+    "z": -50
+   },
+   {
+    "id": "w107",
+    "x": 134,
+    "z": -58.7
+   },
+   {
+    "id": "w108",
+    "x": 101.3,
+    "z": -86
+   },
+   {
+    "id": "w109",
+    "x": 101.3,
+    "z": -128
+   },
+   {
+    "id": "w110",
+    "x": 118.7,
+    "z": -91
+   },
+   {
+    "id": "w111",
+    "x": 118.7,
+    "z": -128
+   },
+   {
+    "id": "w112",
+    "x": -79,
+    "z": -118.7
+   },
+   {
+    "id": "w113",
+    "x": 76,
+    "z": -15.3
+   },
+   {
+    "id": "w114",
+    "x": -100,
+    "z": -13.3
+   },
+   {
+    "id": "w115",
+    "x": -109.3,
+    "z": -46.5
+   },
+   {
+    "id": "w116",
+    "x": -109.3,
+    "z": -60.5
+   },
+   {
+    "id": "w117",
+    "x": -109.3,
+    "z": -74.5
+   },
+   {
+    "id": "w118",
+    "x": -109.3,
+    "z": -88.5
+   },
+   {
+    "id": "w119",
+    "x": -109.3,
+    "z": -126.5
+   },
+   {
+    "id": "w120",
+    "x": -109.3,
+    "z": -140.5
+   },
+   {
+    "id": "w121",
+    "x": -109.3,
+    "z": -154.5
+   },
+   {
+    "id": "w122",
+    "x": -109.3,
+    "z": -168.5
+   },
+   {
+    "id": "w123",
+    "x": -90.7,
+    "z": -46.5
+   },
+   {
+    "id": "w124",
+    "x": -90.7,
+    "z": -60.5
+   },
+   {
+    "id": "w125",
+    "x": -90.7,
+    "z": -74.5
+   },
+   {
+    "id": "w126",
+    "x": -90.7,
+    "z": -88.5
+   },
+   {
+    "id": "w127",
+    "x": -90.7,
+    "z": -154.5
+   },
+   {
+    "id": "w128",
+    "x": -90.7,
+    "z": -168.5
+   },
+   {
+    "id": "w129",
+    "x": -48.5,
+    "z": -117.3
+   },
+   {
+    "id": "w130",
+    "x": -32.5,
+    "z": -117.3
+   },
+   {
+    "id": "w131",
+    "x": -16.5,
+    "z": -117.3
+   },
+   {
+    "id": "w132",
+    "x": -0.5,
+    "z": -117.3
+   },
+   {
+    "id": "w133",
+    "x": 15.5,
+    "z": -117.3
+   },
+   {
+    "id": "w134",
+    "x": 31.5,
+    "z": -117.3
+   },
+   {
+    "id": "w135",
+    "x": 47.5,
+    "z": -117.3
+   },
+   {
+    "id": "w136",
+    "x": 63.5,
+    "z": -117.3
+   },
+   {
+    "id": "w137",
+    "x": 3.5,
+    "z": -102.7
+   },
+   {
+    "id": "w138",
+    "x": 19.5,
+    "z": -102.7
+   },
+   {
+    "id": "w139",
+    "x": 35.5,
+    "z": -102.7
+   },
+   {
+    "id": "w140",
+    "x": 51.5,
+    "z": -102.7
+   },
+   {
+    "id": "w141",
+    "x": 11.5,
+    "z": -43.3
+   },
+   {
+    "id": "w142",
+    "x": 27.5,
+    "z": -43.3
+   },
+   {
+    "id": "w143",
+    "x": 43.5,
+    "z": -43.3
+   }
+  ],
+  "edges": [
+   {
+    "a": "w0",
+    "b": "w1",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 6.1
+   },
+   {
+    "a": "w1",
+    "b": "w2",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 6.1
+   },
+   {
+    "a": "w2",
+    "b": "w3",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 17.97
+   },
+   {
+    "a": "w3",
+    "b": "w4",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 17.96
+   },
+   {
+    "a": "w4",
+    "b": "w5",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 17.97
+   },
+   {
+    "a": "w5",
+    "b": "w6",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 14
+   },
+   {
+    "a": "w6",
+    "b": "w7",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 14
+   },
+   {
+    "a": "w7",
+    "b": "w8",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 14
+   },
+   {
+    "a": "w8",
+    "b": "w9",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 9.5
+   },
+   {
+    "a": "w9",
+    "b": "w10",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 16
+   },
+   {
+    "a": "w10",
+    "b": "w11",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 12.5
+   },
+   {
+    "a": "w11",
+    "b": "w12",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 3.5
+   },
+   {
+    "a": "w12",
+    "b": "w13",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 16.5
+   },
+   {
+    "a": "w13",
+    "b": "w14",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 14.47
+   },
+   {
+    "a": "w14",
+    "b": "w15",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 14.46
+   },
+   {
+    "a": "w15",
+    "b": "w16",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 14.47
+   },
+   {
+    "a": "w16",
+    "b": "w17",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 13.2
+   },
+   {
+    "a": "w17",
+    "b": "w18",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 16.7
+   },
+   {
+    "a": "w18",
+    "b": "w19",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 16.7
+   },
+   {
+    "a": "w20",
+    "b": "w21",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 20
+   },
+   {
+    "a": "w21",
+    "b": "w22",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 16
+   },
+   {
+    "a": "w22",
+    "b": "w23",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 13.7
+   },
+   {
+    "a": "w23",
+    "b": "w24",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 13.7
+   },
+   {
+    "a": "w24",
+    "b": "w25",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 13.2
+   },
+   {
+    "a": "w25",
+    "b": "w26",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 11.7
+   },
+   {
+    "a": "w26",
+    "b": "w27",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 11.7
+   },
+   {
+    "a": "w28",
+    "b": "w29",
+    "kind": "sidewalk",
+    "w": 2.4,
+    "len": 12
+   },
+   {
+    "a": "w29",
+    "b": "w30",
+    "kind": "sidewalk",
+    "w": 2.4,
+    "len": 11.9
+   },
+   {
+    "a": "w30",
+    "b": "w31",
+    "kind": "sidewalk",
+    "w": 2.4,
+    "len": 12.2
+   },
+   {
+    "a": "w31",
+    "b": "w32",
+    "kind": "sidewalk",
+    "w": 2.4,
+    "len": 17.9
+   },
+   {
+    "a": "w32",
+    "b": "w33",
+    "kind": "sidewalk",
+    "w": 2.4,
+    "len": 18
+   },
+   {
+    "a": "w33",
+    "b": "w34",
+    "kind": "sidewalk",
+    "w": 2.4,
+    "len": 18
+   },
+   {
+    "a": "w34",
+    "b": "w16",
+    "kind": "sidewalk",
+    "w": 2.4,
+    "len": 11.4
+   },
+   {
+    "a": "w35",
+    "b": "w36",
+    "kind": "sidewalk",
+    "w": 2.4,
+    "len": 12
+   },
+   {
+    "a": "w36",
+    "b": "w37",
+    "kind": "sidewalk",
+    "w": 2.4,
+    "len": 11.9
+   },
+   {
+    "a": "w37",
+    "b": "w38",
+    "kind": "sidewalk",
+    "w": 2.4,
+    "len": 12.2
+   },
+   {
+    "a": "w38",
+    "b": "w39",
+    "kind": "sidewalk",
+    "w": 2.4,
+    "len": 12.9
+   },
+   {
+    "a": "w39",
+    "b": "w40",
+    "kind": "sidewalk",
+    "w": 2.4,
+    "len": 16.15
+   },
+   {
+    "a": "w40",
+    "b": "w41",
+    "kind": "sidewalk",
+    "w": 2.4,
+    "len": 16.15
+   },
+   {
+    "a": "w41",
+    "b": "w42",
+    "kind": "sidewalk",
+    "w": 2.4,
+    "len": 10.05
+   },
+   {
+    "a": "w42",
+    "b": "w17",
+    "kind": "sidewalk",
+    "w": 2.4,
+    "len": 10.05
+   },
+   {
+    "a": "w25",
+    "b": "w43",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 19.87
+   },
+   {
+    "a": "w43",
+    "b": "w44",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 19.86
+   },
+   {
+    "a": "w44",
+    "b": "w45",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 19.87
+   },
+   {
+    "a": "w24",
+    "b": "w46",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 19.87
+   },
+   {
+    "a": "w46",
+    "b": "w47",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 19.86
+   },
+   {
+    "a": "w47",
+    "b": "w48",
+    "kind": "sidewalk",
+    "w": 1.6,
+    "len": 19.87
+   },
+   {
+    "a": "w49",
+    "b": "w50",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 11.5
+   },
+   {
+    "a": "w50",
+    "b": "w51",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 14
+   },
+   {
+    "a": "w51",
+    "b": "w52",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 14
+   },
+   {
+    "a": "w52",
+    "b": "w53",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 14
+   },
+   {
+    "a": "w53",
+    "b": "w54",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 10.4
+   },
+   {
+    "a": "w54",
+    "b": "w55",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 12.2
+   },
+   {
+    "a": "w55",
+    "b": "w56",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 15.4
+   },
+   {
+    "a": "w56",
+    "b": "w57",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 14
+   },
+   {
+    "a": "w57",
+    "b": "w58",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 14
+   },
+   {
+    "a": "w58",
+    "b": "w59",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 14
+   },
+   {
+    "a": "w59",
+    "b": "w0",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 7.9
+   },
+   {
+    "a": "w60",
+    "b": "w61",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 11.5
+   },
+   {
+    "a": "w61",
+    "b": "w62",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 14
+   },
+   {
+    "a": "w62",
+    "b": "w63",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 19.2
+   },
+   {
+    "a": "w63",
+    "b": "w64",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 19.2
+   },
+   {
+    "a": "w64",
+    "b": "w65",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 12.2
+   },
+   {
+    "a": "w65",
+    "b": "w66",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 15.4
+   },
+   {
+    "a": "w66",
+    "b": "w67",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 16.5
+   },
+   {
+    "a": "w67",
+    "b": "w68",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 11.5
+   },
+   {
+    "a": "w68",
+    "b": "w69",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 14
+   },
+   {
+    "a": "w69",
+    "b": "w2",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 7.9
+   },
+   {
+    "a": "w64",
+    "b": "w70",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 14.9
+   },
+   {
+    "a": "w70",
+    "b": "w71",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 15.25
+   },
+   {
+    "a": "w71",
+    "b": "w72",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 15.25
+   },
+   {
+    "a": "w72",
+    "b": "w73",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 16
+   },
+   {
+    "a": "w73",
+    "b": "w74",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 16
+   },
+   {
+    "a": "w74",
+    "b": "w75",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 16
+   },
+   {
+    "a": "w75",
+    "b": "w76",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 16
+   },
+   {
+    "a": "w76",
+    "b": "w77",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 16
+   },
+   {
+    "a": "w77",
+    "b": "w78",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 16
+   },
+   {
+    "a": "w78",
+    "b": "w79",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 16
+   },
+   {
+    "a": "w79",
+    "b": "w80",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 19.95
+   },
+   {
+    "a": "w80",
+    "b": "w30",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 19.95
+   },
+   {
+    "a": "w65",
+    "b": "w81",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 17.97
+   },
+   {
+    "a": "w81",
+    "b": "w82",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 17.96
+   },
+   {
+    "a": "w82",
+    "b": "w83",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 17.97
+   },
+   {
+    "a": "w83",
+    "b": "w84",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 14.5
+   },
+   {
+    "a": "w84",
+    "b": "w85",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 14.5
+   },
+   {
+    "a": "w85",
+    "b": "w86",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 14.5
+   },
+   {
+    "a": "w86",
+    "b": "w87",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 16
+   },
+   {
+    "a": "w87",
+    "b": "w88",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 16
+   },
+   {
+    "a": "w88",
+    "b": "w89",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 16
+   },
+   {
+    "a": "w89",
+    "b": "w90",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 17.3
+   },
+   {
+    "a": "w90",
+    "b": "w91",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 17.3
+   },
+   {
+    "a": "w91",
+    "b": "w31",
+    "kind": "sidewalk",
+    "w": 1.4,
+    "len": 17.3
+   },
+   {
+    "a": "w92",
+    "b": "w93",
+    "kind": "gravel",
+    "w": 2,
+    "len": 13.42
+   },
+   {
+    "a": "w93",
+    "b": "w94",
+    "kind": "gravel",
+    "w": 2,
+    "len": 12.37
+   },
+   {
+    "a": "w94",
+    "b": "w95",
+    "kind": "gravel",
+    "w": 2,
+    "len": 12.37
+   },
+   {
+    "a": "w95",
+    "b": "w96",
+    "kind": "gravel",
+    "w": 2,
+    "len": 13.42
+   },
+   {
+    "a": "w96",
+    "b": "w97",
+    "kind": "gravel",
+    "w": 2,
+    "len": 13.42
+   },
+   {
+    "a": "w97",
+    "b": "w98",
+    "kind": "gravel",
+    "w": 2,
+    "len": 12.37
+   },
+   {
+    "a": "w98",
+    "b": "w99",
+    "kind": "gravel",
+    "w": 2,
+    "len": 12.37
+   },
+   {
+    "a": "w99",
+    "b": "w92",
+    "kind": "gravel",
+    "w": 2,
+    "len": 13.42
+   },
+   {
+    "a": "w5",
+    "b": "w100",
+    "kind": "gravel",
+    "w": 2,
+    "len": 11.4
+   },
+   {
+    "a": "w100",
+    "b": "w98",
+    "kind": "gravel",
+    "w": 2,
+    "len": 7
+   },
+   {
+    "a": "w83",
+    "b": "w101",
+    "kind": "gravel",
+    "w": 2,
+    "len": 9.9
+   },
+   {
+    "a": "w101",
+    "b": "w94",
+    "kind": "gravel",
+    "w": 2,
+    "len": 7
+   },
+   {
+    "a": "w67",
+    "b": "w102",
+    "kind": "gravel",
+    "w": 2,
+    "len": 3.2
+   },
+   {
+    "a": "w102",
+    "b": "w103",
+    "kind": "gravel",
+    "w": 2,
+    "len": 12.35
+   },
+   {
+    "a": "w103",
+    "b": "w104",
+    "kind": "gravel",
+    "w": 2,
+    "len": 12.35
+   },
+   {
+    "a": "w104",
+    "b": "w92",
+    "kind": "gravel",
+    "w": 2,
+    "len": 8
+   },
+   {
+    "a": "w16",
+    "b": "w24",
+    "kind": "crosswalk",
+    "w": 3,
+    "len": 13
+   },
+   {
+    "a": "w17",
+    "b": "w25",
+    "kind": "crosswalk",
+    "w": 3,
+    "len": 13
+   },
+   {
+    "a": "w30",
+    "b": "w37",
+    "kind": "crosswalk",
+    "w": 3,
+    "len": 13.2
+   },
+   {
+    "a": "w31",
+    "b": "w38",
+    "kind": "crosswalk",
+    "w": 3,
+    "len": 13.2
+   },
+   {
+    "a": "w54",
+    "b": "w64",
+    "kind": "crosswalk",
+    "w": 3,
+    "len": 12.2
+   },
+   {
+    "a": "w55",
+    "b": "w65",
+    "kind": "crosswalk",
+    "w": 3,
+    "len": 12.2
+   },
+   {
+    "a": "w0",
+    "b": "w2",
+    "kind": "crosswalk",
+    "w": 3,
+    "len": 12.2
+   },
+   {
+    "a": "w8",
+    "b": "w105",
+    "kind": "crosswalk",
+    "w": 3,
+    "len": 12.1
+   },
+   {
+    "a": "w13",
+    "b": "w21",
+    "kind": "crosswalk",
+    "w": 3,
+    "len": 13
+   },
+   {
+    "a": "w11",
+    "b": "w20",
+    "kind": "crosswalk",
+    "w": 3,
+    "len": 13
+   },
+   {
+    "a": "w106",
+    "b": "w34",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 2.1
+   },
+   {
+    "a": "w107",
+    "b": "w41",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 17.4
+   },
+   {
+    "a": "w108",
+    "b": "w32",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 2.1
+   },
+   {
+    "a": "w109",
+    "b": "w29",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 2.1
+   },
+   {
+    "a": "w110",
+    "b": "w39",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 2.1
+   },
+   {
+    "a": "w111",
+    "b": "w36",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 2.1
+   },
+   {
+    "a": "w112",
+    "b": "w70",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 2.6
+   },
+   {
+    "a": "w113",
+    "b": "w22",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 10.3
+   },
+   {
+    "a": "w114",
+    "b": "w1",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 25.3
+   },
+   {
+    "a": "w115",
+    "b": "w59",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 3.2
+   },
+   {
+    "a": "w116",
+    "b": "w58",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 3.2
+   },
+   {
+    "a": "w117",
+    "b": "w57",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 3.2
+   },
+   {
+    "a": "w118",
+    "b": "w56",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 3.2
+   },
+   {
+    "a": "w119",
+    "b": "w53",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 3.2
+   },
+   {
+    "a": "w120",
+    "b": "w52",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 3.2
+   },
+   {
+    "a": "w121",
+    "b": "w51",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 3.2
+   },
+   {
+    "a": "w122",
+    "b": "w50",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 3.2
+   },
+   {
+    "a": "w123",
+    "b": "w69",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 3.2
+   },
+   {
+    "a": "w124",
+    "b": "w68",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 3.2
+   },
+   {
+    "a": "w125",
+    "b": "w102",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 2.5
+   },
+   {
+    "a": "w126",
+    "b": "w66",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 3.2
+   },
+   {
+    "a": "w127",
+    "b": "w62",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 3.2
+   },
+   {
+    "a": "w128",
+    "b": "w61",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 3.2
+   },
+   {
+    "a": "w129",
+    "b": "w72",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 1.2
+   },
+   {
+    "a": "w130",
+    "b": "w73",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 1.2
+   },
+   {
+    "a": "w131",
+    "b": "w74",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 1.2
+   },
+   {
+    "a": "w132",
+    "b": "w75",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 1.2
+   },
+   {
+    "a": "w133",
+    "b": "w76",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 1.2
+   },
+   {
+    "a": "w134",
+    "b": "w77",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 1.2
+   },
+   {
+    "a": "w135",
+    "b": "w78",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 1.2
+   },
+   {
+    "a": "w136",
+    "b": "w79",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 1.2
+   },
+   {
+    "a": "w137",
+    "b": "w86",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 1.2
+   },
+   {
+    "a": "w138",
+    "b": "w87",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 1.2
+   },
+   {
+    "a": "w139",
+    "b": "w88",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 1.2
+   },
+   {
+    "a": "w140",
+    "b": "w89",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 1.2
+   },
+   {
+    "a": "w141",
+    "b": "w9",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 4.7
+   },
+   {
+    "a": "w142",
+    "b": "w10",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 4.7
+   },
+   {
+    "a": "w143",
+    "b": "w12",
+    "kind": "walkway",
+    "w": 1.2,
+    "len": 4.7
+   }
+  ],
+  "islands": []
+ },
+ "entrances": [
+  {
+   "placeId": "lakeview_diner",
+   "name": "Lakeview Diner",
+   "kind": "diner",
+   "enterable": true,
+   "x": 101.3,
+   "z": -50,
+   "door": {
+    "x": 100,
+    "z": -50,
+    "yaw": -1.57,
+    "w": 1.8,
+    "face": "e"
+   },
+   "hours": [
+    "05:30",
+    "21:00"
+   ],
+   "sidewalkNode": "w106"
+  },
+  {
+   "placeId": "pantry_plus",
+   "name": "Pantry Plus (gas + convenience)",
+   "kind": "gas",
+   "enterable": true,
+   "x": 134,
+   "z": -58.7,
+   "door": {
+    "x": 134,
+    "z": -60,
+    "yaw": 3.14,
+    "w": 2,
+    "face": "s"
+   },
+   "hours": [
+    "00:00",
+    "24:00"
+   ],
+   "sidewalkNode": "w107"
+  },
+  {
+   "placeId": "lakeland_bank",
+   "name": "Lakeland Savings Bank",
+   "kind": "bank",
+   "enterable": true,
+   "x": 101.3,
+   "z": -86,
+   "door": {
+    "x": 100,
+    "z": -86,
+    "yaw": -1.57,
+    "w": 1.8,
+    "face": "e"
+   },
+   "hours": [
+    "09:00",
+    "17:00"
+   ],
+   "sidewalkNode": "w108"
+  },
+  {
+   "placeId": "post_office",
+   "name": "Pierceton Post Office",
+   "kind": "post",
+   "enterable": true,
+   "x": 101.3,
+   "z": -128,
+   "door": {
+    "x": 100,
+    "z": -128,
+    "yaw": -1.57,
+    "w": 1.8,
+    "face": "e"
+   },
+   "hours": [
+    "08:30",
+    "16:30"
+   ],
+   "sidewalkNode": "w109"
+  },
+  {
+   "placeId": "weller_hardware",
+   "name": "Weller Hardware",
+   "kind": "hardware",
+   "enterable": true,
+   "x": 118.7,
+   "z": -91,
+   "door": {
+    "x": 120,
+    "z": -91,
+    "yaw": 1.57,
+    "w": 2,
+    "face": "w"
+   },
+   "hours": [
+    "07:30",
+    "18:00"
+   ],
+   "sidewalkNode": "w110"
+  },
+  {
+   "placeId": "rusty_plow",
+   "name": "The Rusty Plow (bar)",
+   "kind": "bar",
+   "enterable": true,
+   "x": 118.7,
+   "z": -128,
+   "door": {
+    "x": 120,
+    "z": -128,
+    "yaw": 1.57,
+    "w": 1.6,
+    "face": "w"
+   },
+   "hours": [
+    "11:00",
+    "02:00"
+   ],
+   "sidewalkNode": "w111"
+  },
+  {
+   "placeId": "community_church",
+   "name": "Tamworth Community Church",
+   "kind": "church",
+   "enterable": true,
+   "x": -79,
+   "z": -118.7,
+   "door": {
+    "x": -79,
+    "z": -120,
+    "yaw": 3.14,
+    "w": 2.2,
+    "face": "s"
+   },
+   "hours": [
+    "08:00",
+    "12:30"
+   ],
+   "sidewalkNode": "w112"
+  },
+  {
+   "placeId": "kessler_machine",
+   "name": "Kessler Machine & Tool (CNC shop)",
+   "kind": "industrial",
+   "enterable": true,
+   "x": 76,
+   "z": -15.3,
+   "door": {
+    "x": 76,
+    "z": -14,
+    "yaw": 0,
+    "w": 1.2,
+    "face": "n"
+   },
+   "hours": [
+    "06:00",
+    "16:30"
+   ],
+   "sidewalkNode": "w113"
+  },
+  {
+   "placeId": "bontrager_welding",
+   "name": "Bontrager Welding & Fab",
+   "kind": "industrial",
+   "enterable": true,
+   "x": -100,
+   "z": -13.3,
+   "door": {
+    "x": -100,
+    "z": -12,
+    "yaw": 0,
+    "w": 1.1,
+    "face": "n"
+   },
+   "hours": [
+    "07:00",
+    "17:00"
+   ],
+   "sidewalkNode": "w114"
+  },
+  {
+   "placeId": "grain_office",
+   "name": "Harlan Valley Grain Co-op (scale office)",
+   "kind": "grain",
+   "enterable": true,
+   "x": 62.7,
+   "z": 116,
+   "door": {
+    "x": 64,
+    "z": 116,
+    "yaw": 1.57,
+    "w": 1,
+    "face": "w"
+   },
+   "hours": [
+    "07:00",
+    "16:00"
+   ]
+  },
+  {
+   "placeId": "house_1",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -109.3,
+   "z": -46.5,
+   "door": {
+    "x": -111.5,
+    "z": -46.5,
+    "yaw": -1.57,
+    "w": 0.95,
+    "face": "e"
+   },
+   "sidewalkNode": "w115"
+  },
+  {
+   "placeId": "house_2",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -109.3,
+   "z": -60.5,
+   "door": {
+    "x": -111.5,
+    "z": -60.5,
+    "yaw": -1.57,
+    "w": 0.95,
+    "face": "e"
+   },
+   "sidewalkNode": "w116"
+  },
+  {
+   "placeId": "house_3",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -109.3,
+   "z": -74.5,
+   "door": {
+    "x": -111.5,
+    "z": -74.5,
+    "yaw": -1.57,
+    "w": 0.95,
+    "face": "e"
+   },
+   "sidewalkNode": "w117"
+  },
+  {
+   "placeId": "house_4",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -109.3,
+   "z": -88.5,
+   "door": {
+    "x": -111.5,
+    "z": -88.5,
+    "yaw": -1.57,
+    "w": 0.95,
+    "face": "e"
+   },
+   "sidewalkNode": "w118"
+  },
+  {
+   "placeId": "house_5",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -109.3,
+   "z": -126.5,
+   "door": {
+    "x": -111.5,
+    "z": -126.5,
+    "yaw": -1.57,
+    "w": 0.95,
+    "face": "e"
+   },
+   "sidewalkNode": "w119"
+  },
+  {
+   "placeId": "house_6",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -109.3,
+   "z": -140.5,
+   "door": {
+    "x": -111.5,
+    "z": -140.5,
+    "yaw": -1.57,
+    "w": 0.95,
+    "face": "e"
+   },
+   "sidewalkNode": "w120"
+  },
+  {
+   "placeId": "house_7",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -109.3,
+   "z": -154.5,
+   "door": {
+    "x": -111.5,
+    "z": -154.5,
+    "yaw": -1.57,
+    "w": 0.95,
+    "face": "e"
+   },
+   "sidewalkNode": "w121"
+  },
+  {
+   "placeId": "house_8",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -109.3,
+   "z": -168.5,
+   "door": {
+    "x": -111.5,
+    "z": -168.5,
+    "yaw": -1.57,
+    "w": 0.95,
+    "face": "e"
+   },
+   "sidewalkNode": "w122"
+  },
+  {
+   "placeId": "house_9",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -90.7,
+   "z": -46.5,
+   "door": {
+    "x": -88.5,
+    "z": -46.5,
+    "yaw": 1.57,
+    "w": 0.95,
+    "face": "w"
+   },
+   "sidewalkNode": "w123"
+  },
+  {
+   "placeId": "house_10",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -90.7,
+   "z": -60.5,
+   "door": {
+    "x": -88.5,
+    "z": -60.5,
+    "yaw": 1.57,
+    "w": 0.95,
+    "face": "w"
+   },
+   "sidewalkNode": "w124"
+  },
+  {
+   "placeId": "house_11",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -90.7,
+   "z": -74.5,
+   "door": {
+    "x": -88.5,
+    "z": -74.5,
+    "yaw": 1.57,
+    "w": 0.95,
+    "face": "w"
+   },
+   "sidewalkNode": "w125"
+  },
+  {
+   "placeId": "house_12",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -90.7,
+   "z": -88.5,
+   "door": {
+    "x": -88.5,
+    "z": -88.5,
+    "yaw": 1.57,
+    "w": 0.95,
+    "face": "w"
+   },
+   "sidewalkNode": "w126"
+  },
+  {
+   "placeId": "house_13",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -90.7,
+   "z": -154.5,
+   "door": {
+    "x": -88.5,
+    "z": -154.5,
+    "yaw": 1.57,
+    "w": 0.95,
+    "face": "w"
+   },
+   "sidewalkNode": "w127"
+  },
+  {
+   "placeId": "house_14",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -90.7,
+   "z": -168.5,
+   "door": {
+    "x": -88.5,
+    "z": -168.5,
+    "yaw": 1.57,
+    "w": 0.95,
+    "face": "w"
+   },
+   "sidewalkNode": "w128"
+  },
+  {
+   "placeId": "house_15",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -48.5,
+   "z": -117.3,
+   "door": {
+    "x": -48.5,
+    "z": -119.5,
+    "yaw": 3.14,
+    "w": 0.95,
+    "face": "s"
+   },
+   "sidewalkNode": "w129"
+  },
+  {
+   "placeId": "house_16",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -32.5,
+   "z": -117.3,
+   "door": {
+    "x": -32.5,
+    "z": -119.5,
+    "yaw": 3.14,
+    "w": 0.95,
+    "face": "s"
+   },
+   "sidewalkNode": "w130"
+  },
+  {
+   "placeId": "house_17",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -16.5,
+   "z": -117.3,
+   "door": {
+    "x": -16.5,
+    "z": -119.5,
+    "yaw": 3.14,
+    "w": 0.95,
+    "face": "s"
+   },
+   "sidewalkNode": "w131"
+  },
+  {
+   "placeId": "house_18",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": -0.5,
+   "z": -117.3,
+   "door": {
+    "x": -0.5,
+    "z": -119.5,
+    "yaw": 3.14,
+    "w": 0.95,
+    "face": "s"
+   },
+   "sidewalkNode": "w132"
+  },
+  {
+   "placeId": "house_19",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": 15.5,
+   "z": -117.3,
+   "door": {
+    "x": 15.5,
+    "z": -119.5,
+    "yaw": 3.14,
+    "w": 0.95,
+    "face": "s"
+   },
+   "sidewalkNode": "w133"
+  },
+  {
+   "placeId": "house_20",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": 31.5,
+   "z": -117.3,
+   "door": {
+    "x": 31.5,
+    "z": -119.5,
+    "yaw": 3.14,
+    "w": 0.95,
+    "face": "s"
+   },
+   "sidewalkNode": "w134"
+  },
+  {
+   "placeId": "house_21",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": 47.5,
+   "z": -117.3,
+   "door": {
+    "x": 47.5,
+    "z": -119.5,
+    "yaw": 3.14,
+    "w": 0.95,
+    "face": "s"
+   },
+   "sidewalkNode": "w135"
+  },
+  {
+   "placeId": "house_22",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": 63.5,
+   "z": -117.3,
+   "door": {
+    "x": 63.5,
+    "z": -119.5,
+    "yaw": 3.14,
+    "w": 0.95,
+    "face": "s"
+   },
+   "sidewalkNode": "w136"
+  },
+  {
+   "placeId": "house_23",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": 3.5,
+   "z": -102.7,
+   "door": {
+    "x": 3.5,
+    "z": -100.5,
+    "yaw": 0,
+    "w": 0.95,
+    "face": "n"
+   },
+   "sidewalkNode": "w137"
+  },
+  {
+   "placeId": "house_24",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": 19.5,
+   "z": -102.7,
+   "door": {
+    "x": 19.5,
+    "z": -100.5,
+    "yaw": 0,
+    "w": 0.95,
+    "face": "n"
+   },
+   "sidewalkNode": "w138"
+  },
+  {
+   "placeId": "house_25",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": 35.5,
+   "z": -102.7,
+   "door": {
+    "x": 35.5,
+    "z": -100.5,
+    "yaw": 0,
+    "w": 0.95,
+    "face": "n"
+   },
+   "sidewalkNode": "w139"
+  },
+  {
+   "placeId": "house_26",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": 51.5,
+   "z": -102.7,
+   "door": {
+    "x": 51.5,
+    "z": -100.5,
+    "yaw": 0,
+    "w": 0.95,
+    "face": "n"
+   },
+   "sidewalkNode": "w140"
+  },
+  {
+   "placeId": "house_27",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": 11.5,
+   "z": -43.3,
+   "door": {
+    "x": 11.5,
+    "z": -45.5,
+    "yaw": 3.14,
+    "w": 0.95,
+    "face": "s"
+   },
+   "sidewalkNode": "w141"
+  },
+  {
+   "placeId": "house_28",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": 27.5,
+   "z": -43.3,
+   "door": {
+    "x": 27.5,
+    "z": -45.5,
+    "yaw": 3.14,
+    "w": 0.95,
+    "face": "s"
+   },
+   "sidewalkNode": "w142"
+  },
+  {
+   "placeId": "house_29",
+   "name": "House",
+   "kind": "house",
+   "enterable": false,
+   "x": 43.5,
+   "z": -43.3,
+   "door": {
+    "x": 43.5,
+    "z": -45.5,
+    "yaw": 3.14,
+    "w": 0.95,
+    "face": "s"
+   },
+   "sidewalkNode": "w143"
+  }
+ ],
+ "propertyLinks": [
+  {
+   "id": "shop_walk",
+   "x": 2,
+   "z": -26.5,
+   "note": "G.world.path() from here reaches the shop main door (0.5, -10.2)",
+   "sidewalkNode": "w105"
+  }
+ ],
+ "places": [
+  {
+   "id": "lakeview_diner",
+   "name": "Lakeview Diner",
+   "kind": "diner",
+   "rect": [
+    84,
+    -58,
+    100,
+    -44
+   ],
+   "h": 4.2,
+   "door": {
+    "face": "e",
+    "at": -50,
+    "w": 1.8
+   },
+   "enterable": true,
+   "hours": [
+    "05:30",
+    "21:00"
+   ]
+  },
+  {
+   "id": "pantry_plus",
+   "name": "Pantry Plus (gas + convenience)",
+   "kind": "gas",
+   "rect": [
+    128,
+    -72,
+    146,
+    -60
+   ],
+   "h": 4.4,
+   "door": {
+    "face": "s",
+    "at": 134,
+    "w": 2
+   },
+   "enterable": true,
+   "hours": [
+    "00:00",
+    "24:00"
+   ]
+  },
+  {
+   "id": "lakeland_bank",
+   "name": "Lakeland Savings Bank",
+   "kind": "bank",
+   "rect": [
+    86,
+    -94,
+    100,
+    -78
+   ],
+   "h": 5,
+   "door": {
+    "face": "e",
+    "at": -86,
+    "w": 1.8
+   },
+   "enterable": true,
+   "hours": [
+    "09:00",
+    "17:00"
+   ]
+  },
+  {
+   "id": "post_office",
+   "name": "Pierceton Post Office",
+   "kind": "post",
+   "rect": [
+    86,
+    -136,
+    100,
+    -120
+   ],
+   "h": 4.4,
+   "door": {
+    "face": "e",
+    "at": -128,
+    "w": 1.8
+   },
+   "enterable": true,
+   "hours": [
+    "08:30",
+    "16:30"
+   ]
+  },
+  {
+   "id": "weller_hardware",
+   "name": "Weller Hardware",
+   "kind": "hardware",
+   "rect": [
+    120,
+    -102,
+    142,
+    -80
+   ],
+   "h": 5.2,
+   "door": {
+    "face": "w",
+    "at": -91,
+    "w": 2
+   },
+   "enterable": true,
+   "hours": [
+    "07:30",
+    "18:00"
+   ]
+  },
+  {
+   "id": "rusty_plow",
+   "name": "The Rusty Plow (bar)",
+   "kind": "bar",
+   "rect": [
+    120,
+    -136,
+    134,
+    -120
+   ],
+   "h": 4.2,
+   "door": {
+    "face": "w",
+    "at": -128,
+    "w": 1.6
+   },
+   "enterable": true,
+   "hours": [
+    "11:00",
+    "02:00"
+   ]
+  },
+  {
+   "id": "community_church",
+   "name": "Tamworth Community Church",
+   "kind": "church",
+   "rect": [
+    -88,
+    -142,
+    -70,
+    -120
+   ],
+   "h": 6,
+   "door": {
+    "face": "s",
+    "at": -79,
+    "w": 2.2
+   },
+   "enterable": true,
+   "hours": [
+    "08:00",
+    "12:30"
+   ]
+  },
+  {
+   "id": "kessler_machine",
+   "name": "Kessler Machine & Tool (CNC shop)",
+   "kind": "industrial",
+   "rect": [
+    70,
+    -14,
+    100,
+    10
+   ],
+   "h": 6.6,
+   "door": {
+    "face": "n",
+    "at": 76,
+    "w": 1.2
+   },
+   "enterable": true,
+   "hours": [
+    "06:00",
+    "16:30"
+   ]
+  },
+  {
+   "id": "bontrager_welding",
+   "name": "Bontrager Welding & Fab",
+   "kind": "industrial",
+   "rect": [
+    -104,
+    -12,
+    -82,
+    6
+   ],
+   "h": 6,
+   "door": {
+    "face": "n",
+    "at": -100,
+    "w": 1.1
+   },
+   "enterable": true,
+   "hours": [
+    "07:00",
+    "17:00"
+   ]
+  },
+  {
+   "id": "grain_office",
+   "name": "Harlan Valley Grain Co-op (scale office)",
+   "kind": "grain",
+   "rect": [
+    64,
+    112,
+    74,
+    120
+   ],
+   "h": 3.2,
+   "door": {
+    "face": "w",
+    "at": 116,
+    "w": 1
+   },
+   "enterable": true,
+   "hours": [
+    "07:00",
+    "16:00"
+   ]
+  }
+ ],
+ "houses": [
+  {
+   "id": "house_1",
+   "x": -116,
+   "z": -48,
+   "face": "e",
+   "type": 0,
+   "rect": [
+    -120.5,
+    -53,
+    -111.5,
+    -43
+   ]
+  },
+  {
+   "id": "house_2",
+   "x": -116,
+   "z": -62,
+   "face": "e",
+   "type": 1,
+   "rect": [
+    -120.5,
+    -67,
+    -111.5,
+    -57
+   ]
+  },
+  {
+   "id": "house_3",
+   "x": -116,
+   "z": -76,
+   "face": "e",
+   "type": 2,
+   "rect": [
+    -120.5,
+    -81,
+    -111.5,
+    -71
+   ]
+  },
+  {
+   "id": "house_4",
+   "x": -116,
+   "z": -90,
+   "face": "e",
+   "type": 0,
+   "rect": [
+    -120.5,
+    -95,
+    -111.5,
+    -85
+   ]
+  },
+  {
+   "id": "house_5",
+   "x": -116,
+   "z": -128,
+   "face": "e",
+   "type": 1,
+   "rect": [
+    -120.5,
+    -133,
+    -111.5,
+    -123
+   ]
+  },
+  {
+   "id": "house_6",
+   "x": -116,
+   "z": -142,
+   "face": "e",
+   "type": 2,
+   "rect": [
+    -120.5,
+    -147,
+    -111.5,
+    -137
+   ]
+  },
+  {
+   "id": "house_7",
+   "x": -116,
+   "z": -156,
+   "face": "e",
+   "type": 0,
+   "rect": [
+    -120.5,
+    -161,
+    -111.5,
+    -151
+   ]
+  },
+  {
+   "id": "house_8",
+   "x": -116,
+   "z": -170,
+   "face": "e",
+   "type": 1,
+   "rect": [
+    -120.5,
+    -175,
+    -111.5,
+    -165
+   ]
+  },
+  {
+   "id": "house_9",
+   "x": -84,
+   "z": -48,
+   "face": "w",
+   "type": 0,
+   "rect": [
+    -88.5,
+    -53,
+    -79.5,
+    -43
+   ]
+  },
+  {
+   "id": "house_10",
+   "x": -84,
+   "z": -62,
+   "face": "w",
+   "type": 1,
+   "rect": [
+    -88.5,
+    -67,
+    -79.5,
+    -57
+   ]
+  },
+  {
+   "id": "house_11",
+   "x": -84,
+   "z": -76,
+   "face": "w",
+   "type": 2,
+   "rect": [
+    -88.5,
+    -81,
+    -79.5,
+    -71
+   ]
+  },
+  {
+   "id": "house_12",
+   "x": -84,
+   "z": -90,
+   "face": "w",
+   "type": 0,
+   "rect": [
+    -88.5,
+    -95,
+    -79.5,
+    -85
+   ]
+  },
+  {
+   "id": "house_13",
+   "x": -84,
+   "z": -156,
+   "face": "w",
+   "type": 1,
+   "rect": [
+    -88.5,
+    -161,
+    -79.5,
+    -151
+   ]
+  },
+  {
+   "id": "house_14",
+   "x": -84,
+   "z": -170,
+   "face": "w",
+   "type": 2,
+   "rect": [
+    -88.5,
+    -175,
+    -79.5,
+    -165
+   ]
+  },
+  {
+   "id": "house_15",
+   "x": -50,
+   "z": -124,
+   "face": "s",
+   "type": 1,
+   "rect": [
+    -55,
+    -128.5,
+    -45,
+    -119.5
+   ]
+  },
+  {
+   "id": "house_16",
+   "x": -34,
+   "z": -124,
+   "face": "s",
+   "type": 2,
+   "rect": [
+    -39,
+    -128.5,
+    -29,
+    -119.5
+   ]
+  },
+  {
+   "id": "house_17",
+   "x": -18,
+   "z": -124,
+   "face": "s",
+   "type": 0,
+   "rect": [
+    -23,
+    -128.5,
+    -13,
+    -119.5
+   ]
+  },
+  {
+   "id": "house_18",
+   "x": -2,
+   "z": -124,
+   "face": "s",
+   "type": 1,
+   "rect": [
+    -7,
+    -128.5,
+    3,
+    -119.5
+   ]
+  },
+  {
+   "id": "house_19",
+   "x": 14,
+   "z": -124,
+   "face": "s",
+   "type": 2,
+   "rect": [
+    9,
+    -128.5,
+    19,
+    -119.5
+   ]
+  },
+  {
+   "id": "house_20",
+   "x": 30,
+   "z": -124,
+   "face": "s",
+   "type": 0,
+   "rect": [
+    25,
+    -128.5,
+    35,
+    -119.5
+   ]
+  },
+  {
+   "id": "house_21",
+   "x": 46,
+   "z": -124,
+   "face": "s",
+   "type": 1,
+   "rect": [
+    41,
+    -128.5,
+    51,
+    -119.5
+   ]
+  },
+  {
+   "id": "house_22",
+   "x": 62,
+   "z": -124,
+   "face": "s",
+   "type": 2,
+   "rect": [
+    57,
+    -128.5,
+    67,
+    -119.5
+   ]
+  },
+  {
+   "id": "house_23",
+   "x": 2,
+   "z": -96,
+   "face": "n",
+   "type": 1,
+   "rect": [
+    -3,
+    -100.5,
+    7,
+    -91.5
+   ]
+  },
+  {
+   "id": "house_24",
+   "x": 18,
+   "z": -96,
+   "face": "n",
+   "type": 2,
+   "rect": [
+    13,
+    -100.5,
+    23,
+    -91.5
+   ]
+  },
+  {
+   "id": "house_25",
+   "x": 34,
+   "z": -96,
+   "face": "n",
+   "type": 0,
+   "rect": [
+    29,
+    -100.5,
+    39,
+    -91.5
+   ]
+  },
+  {
+   "id": "house_26",
+   "x": 50,
+   "z": -96,
+   "face": "n",
+   "type": 1,
+   "rect": [
+    45,
+    -100.5,
+    55,
+    -91.5
+   ]
+  },
+  {
+   "id": "house_27",
+   "x": 10,
+   "z": -50,
+   "face": "s",
+   "type": 0,
+   "rect": [
+    5,
+    -54.5,
+    15,
+    -45.5
+   ]
+  },
+  {
+   "id": "house_28",
+   "x": 26,
+   "z": -50,
+   "face": "s",
+   "type": 1,
+   "rect": [
+    21,
+    -54.5,
+    31,
+    -45.5
+   ]
+  },
+  {
+   "id": "house_29",
+   "x": 42,
+   "z": -50,
+   "face": "s",
+   "type": 2,
+   "rect": [
+    37,
+    -54.5,
+    47,
+    -45.5
+   ]
+  }
+ ],
+ "park": {
+  "id": "millpond_park",
+  "name": "Millpond Park",
+  "rect": [
+   -70,
+   -100,
+   -10,
+   -46
+  ],
+  "pond": {
+   "x": -40,
+   "z": -72,
+   "rx": 15,
+   "rz": 9
+  }
+ }
+}

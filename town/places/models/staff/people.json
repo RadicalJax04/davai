@@ -1,0 +1,299 @@
+{
+ "S01": {
+  "file": "S01.glb",
+  "name": "Darla Huffman",
+  "height_m": 1.62,
+  "sex": "F",
+  "age": 62,
+  "anims": [
+   "idle",
+   "walk",
+   "work",
+   "talk",
+   "sit"
+  ],
+  "anim_frames": {
+   "idle": 217,
+   "walk": 31,
+   "work": 151,
+   "talk": 151,
+   "sit": 121
+  },
+  "fps": 30,
+  "walk_speed_mps": 1.35,
+  "tris": 19564,
+  "bytes": 2465856,
+  "glasses": false,
+  "notes": "skin old_caucasian_female 60% + middleage_caucasian_female 40%; hair bob02 rgb(176, 160, 132); teal diner uniform top, dark slacks (female_casualsuit01, shoes04)"
+ },
+ "S02": {
+  "file": "S02.glb",
+  "name": "Vern Schrock",
+  "height_m": 1.78,
+  "sex": "M",
+  "age": 54,
+  "anims": [
+   "idle",
+   "walk",
+   "work",
+   "talk",
+   "sit"
+  ],
+  "anim_frames": {
+   "idle": 217,
+   "walk": 33,
+   "work": 151,
+   "talk": 151,
+   "sit": 121
+  },
+  "fps": 30,
+  "walk_speed_mps": 1.35,
+  "tris": 21204,
+  "bytes": 3234352,
+  "glasses": false,
+  "notes": "skin middleage_caucasian_male 100%; hair short01 rgb(74, 62, 52); white cook's shirt, grey work pants (male_worksuit01, shoes03)"
+ },
+ "S03": {
+  "file": "S03.glb",
+  "name": "Brianna Lutz",
+  "height_m": 1.65,
+  "sex": "F",
+  "age": 22,
+  "anims": [
+   "idle",
+   "walk",
+   "work",
+   "talk",
+   "sit"
+  ],
+  "anim_frames": {
+   "idle": 217,
+   "walk": 31,
+   "work": 151,
+   "talk": 151,
+   "sit": 121
+  },
+  "fps": 30,
+  "walk_speed_mps": 1.35,
+  "tris": 20670,
+  "bytes": 2893984,
+  "glasses": false,
+  "notes": "skin young_caucasian_female2 100%; hair ponytail01 rgb(136, 104, 66); red store polo, black pants (female_sportsuit01, shoes05)"
+ },
+ "S04": {
+  "file": "S04.glb",
+  "name": "Andre Mitchell",
+  "height_m": 1.82,
+  "sex": "M",
+  "age": 34,
+  "anims": [
+   "idle",
+   "walk",
+   "work",
+   "talk",
+   "sit"
+  ],
+  "anim_frames": {
+   "idle": 217,
+   "walk": 34,
+   "work": 151,
+   "talk": 151,
+   "sit": 121
+  },
+  "fps": 30,
+  "walk_speed_mps": 1.35,
+  "tris": 19346,
+  "bytes": 2486328,
+  "glasses": false,
+  "notes": "skin young_african_male 50% + middleage_african_male 50%; hair short04 rgb(22, 20, 18); black bartender shirt (male_casualsuit04, shoes06)"
+ },
+ "S05": {
+  "file": "S05.glb",
+  "name": "Merle Hochstetler",
+  "height_m": 1.74,
+  "sex": "M",
+  "age": 74,
+  "anims": [
+   "idle",
+   "walk",
+   "work",
+   "talk",
+   "sit"
+  ],
+  "anim_frames": {
+   "idle": 217,
+   "walk": 33,
+   "work": 151,
+   "talk": 151,
+   "sit": 121
+  },
+  "fps": 30,
+  "walk_speed_mps": 1.35,
+  "tris": 19474,
+  "bytes": 2576064,
+  "glasses": false,
+  "notes": "skin old_caucasian_male 100%; hair short03 rgb(212, 207, 200); brown flannel, work jeans (male_casualsuit02, shoes01)"
+ },
+ "S06": {
+  "file": "S06.glb",
+  "name": "Tina Rasmussen",
+  "height_m": 1.68,
+  "sex": "F",
+  "age": 41,
+  "anims": [
+   "idle",
+   "walk",
+   "work",
+   "talk",
+   "sit"
+  ],
+  "anim_frames": {
+   "idle": 217,
+   "walk": 32,
+   "work": 151,
+   "talk": 151,
+   "sit": 121
+  },
+  "fps": 30,
+  "walk_speed_mps": 1.35,
+  "tris": 20888,
+  "bytes": 2658972,
+  "glasses": false,
+  "notes": "skin middleage_caucasian_female 100%; hair long01 rgb(70, 46, 30); denim shirt, dark jeans (female_casualsuit02, shoes05)"
+ },
+ "S07": {
+  "file": "S07.glb",
+  "name": "Walt Ebersole",
+  "height_m": 1.76,
+  "sex": "M",
+  "age": 69,
+  "anims": [
+   "idle",
+   "walk",
+   "work",
+   "talk",
+   "sit"
+  ],
+  "anim_frames": {
+   "idle": 217,
+   "walk": 33,
+   "work": 151,
+   "talk": 151,
+   "sit": 121
+  },
+  "fps": 30,
+  "walk_speed_mps": 1.35,
+  "tris": 21405,
+  "bytes": 3220348,
+  "glasses": false,
+  "notes": "skin old_caucasian_male 70% + middleage_caucasian_male 30%; hair short02 rgb(182, 178, 172); red store vest over shirt, khakis (male_casualsuit01, shoes03)"
+ },
+ "S08": {
+  "file": "S08.glb",
+  "name": "Grace Liang",
+  "height_m": 1.62,
+  "sex": "F",
+  "age": 33,
+  "anims": [
+   "idle",
+   "walk",
+   "work",
+   "talk",
+   "sit"
+  ],
+  "anim_frames": {
+   "idle": 217,
+   "walk": 31,
+   "work": 151,
+   "talk": 151,
+   "sit": 121
+  },
+  "fps": 30,
+  "walk_speed_mps": 1.35,
+  "tris": 20700,
+  "bytes": 2537056,
+  "glasses": false,
+  "notes": "skin young_asian_female 60% + middleage_asian_female 40%; hair bob01 rgb(24, 20, 18); navy blouse, charcoal skirt (female_elegantsuit01, shoes04)"
+ },
+ "S09": {
+  "file": "S09.glb",
+  "name": "Officer Tom Riggs",
+  "height_m": 1.84,
+  "sex": "M",
+  "age": 41,
+  "anims": [
+   "idle",
+   "walk",
+   "work",
+   "talk",
+   "sit"
+  ],
+  "anim_frames": {
+   "idle": 217,
+   "walk": 34,
+   "work": 151,
+   "talk": 151,
+   "sit": 121
+  },
+  "fps": 30,
+  "walk_speed_mps": 1.35,
+  "tris": 21206,
+  "bytes": 3056340,
+  "glasses": false,
+  "notes": "skin middleage_caucasian_male 60% + young_caucasian_male 40%; hair short01 rgb(50, 40, 32); navy police uniform (male_worksuit01, shoes03)"
+ },
+ "S10": {
+  "file": "S10.glb",
+  "name": "Officer Lena Ochoa",
+  "height_m": 1.68,
+  "sex": "F",
+  "age": 35,
+  "anims": [
+   "idle",
+   "walk",
+   "work",
+   "talk",
+   "sit"
+  ],
+  "anim_frames": {
+   "idle": 217,
+   "walk": 32,
+   "work": 151,
+   "talk": 151,
+   "sit": 121
+  },
+  "fps": 30,
+  "walk_speed_mps": 1.35,
+  "tris": 20701,
+  "bytes": 2637888,
+  "glasses": false,
+  "notes": "skin young_caucasian_female 50% + middleage_caucasian_female 50%; hair ponytail01 rgb(28, 22, 18); navy police uniform (female_casualsuit01, shoes03)"
+ },
+ "S11": {
+  "file": "S11.glb",
+  "name": "Robber",
+  "height_m": 1.79,
+  "sex": "M",
+  "age": 28,
+  "anims": [
+   "idle",
+   "walk",
+   "work",
+   "talk",
+   "sit"
+  ],
+  "anim_frames": {
+   "idle": 217,
+   "walk": 34,
+   "work": 151,
+   "talk": 151,
+   "sit": 121
+  },
+  "fps": 30,
+  "walk_speed_mps": 1.35,
+  "tris": 19439,
+  "bytes": 2587092,
+  "glasses": false,
+  "notes": "skin young_caucasian_male 100%; hair short04 rgb(30, 26, 22); dark hoodie, dark pants (male_casualsuit03, shoes06)"
+ }
+}

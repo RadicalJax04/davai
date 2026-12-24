@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Film</title><link rel="stylesheet" href="style.css"><script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script><script>
+// the game's world as a film set: ?u=u05&k=story|deep|scene   window.film.act(line) / .hush() are called by the lesson page
+{ const q = new URLSearchParams(location.search); window.FILM = { u: q.get('u'), k: q.get('k') }; window.film = { ready: false, failed: false }; addEventListener('error', (e) => { if (!window.film.ready) window.film.why = e.message; }); }
+</script><style>
+*{box-sizing:border-box}body{margin:0;overflow:hidden;background:#0d1016}canvas{display:block}body>:not(#view):not(#black):not(script){display:none!important}#black{position:fixed;inset:0;background:#05070a;z-index:9;pointer-events:none;transition:opacity .5s}
+</style></head><body><div id="view"></div><div id="black"></div>
+<div id="hud"></div><div id="panels" hidden></div><div id="menu" hidden></div><div id="clickToPlay" hidden></div><div id="loading" hidden><span></span></div><div id="dot"></div><div id="name"></div><div id="subs" hidden></div><div id="over" hidden></div><div id="rhud"></div><div id="ammo"></div><input id="type" hidden><div id="rmenu" hidden><button id="go"></button><p id="err"></p></div>
+<script>window.BASE = new URL("../", location.href).href;</script><script src="../web.js"></script><script type="module">import('./main.js').then(() => window.G.begin()).catch((e) => { console.error(e); window.film.failed = true; });</script></body></html>

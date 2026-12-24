@@ -1,0 +1,719 @@
+{
+ "_doc": "Places module data (modules/places). Place ids = the town's building ids (modules/town data/roads.json entrances[].placeId). Hours come from the town when present; 'closed' lists weekdays the place is shut. Prices in USD (January 2027, rural Indiana). Staff 'body' = web/models/staff/<id>.glb. Everything is fictional.",
+ "wallet": {
+  "cash": 64,
+  "checking": 2340,
+  "company": 48200,
+  "draw": 1650,
+  "drawDay": "Fri",
+  "drawTime": "15:30",
+  "cardLast4": "4417"
+ },
+ "places": {
+  "lakeview_diner": {
+   "kind": "diner",
+   "name": "Lakeview Diner",
+   "hours": [
+    "05:30",
+    "21:00"
+   ],
+   "closed": [],
+   "size": [
+    14,
+    16
+   ],
+   "staff": [
+    "S01",
+    "S02"
+   ],
+   "card": true,
+   "menu": [
+    {
+     "id": "coffee",
+     "name": "Coffee (bottomless)",
+     "price": 1.75,
+     "energy": 6,
+     "sober": 0.15,
+     "kind": "drink"
+    },
+    {
+     "id": "cocoa",
+     "name": "Hot chocolate",
+     "price": 2.25,
+     "energy": 6,
+     "kind": "drink"
+    },
+    {
+     "id": "eggs",
+     "name": "Two eggs, bacon, hash browns, toast",
+     "price": 8.25,
+     "energy": 45,
+     "heal": 6,
+     "kind": "plate"
+    },
+    {
+     "id": "pancakes",
+     "name": "Short stack pancakes",
+     "price": 6.5,
+     "energy": 35,
+     "heal": 4,
+     "kind": "plate"
+    },
+    {
+     "id": "biscuits",
+     "name": "Biscuits and sausage gravy",
+     "price": 7.5,
+     "energy": 42,
+     "heal": 5,
+     "kind": "plate"
+    },
+    {
+     "id": "tenderloin",
+     "name": "Breaded pork tenderloin sandwich, fries",
+     "price": 10.95,
+     "energy": 55,
+     "heal": 8,
+     "kind": "plate"
+    },
+    {
+     "id": "meatloaf",
+     "name": "Meatloaf plate, mashed potatoes, green beans",
+     "price": 11.5,
+     "energy": 60,
+     "heal": 10,
+     "kind": "plate"
+    },
+    {
+     "id": "burger",
+     "name": "Cheeseburger and fries",
+     "price": 9.75,
+     "energy": 50,
+     "heal": 7,
+     "kind": "plate"
+    },
+    {
+     "id": "chili",
+     "name": "Bowl of chili, crackers",
+     "price": 5.95,
+     "energy": 30,
+     "heal": 4,
+     "kind": "bowl"
+    },
+    {
+     "id": "grilledcheese",
+     "name": "Grilled cheese and tomato soup",
+     "price": 7.25,
+     "energy": 38,
+     "heal": 5,
+     "kind": "plate"
+    },
+    {
+     "id": "pie",
+     "name": "Slice of sugar cream pie",
+     "price": 3.95,
+     "energy": 15,
+     "heal": 2,
+     "kind": "pie"
+    }
+   ]
+  },
+  "pantry_plus": {
+   "kind": "gas",
+   "name": "Pantry Plus",
+   "hours": [
+    "00:00",
+    "24:00"
+   ],
+   "closed": [],
+   "size": [
+    18,
+    12
+   ],
+   "staff": [
+    "S03"
+   ],
+   "card": true,
+   "fuelPrice": 3.19,
+   "robbable": true,
+   "menu": [
+    {
+     "id": "gcoffee",
+     "name": "Coffee, large",
+     "price": 1.29,
+     "energy": 5,
+     "sober": 0.1,
+     "kind": "cup"
+    },
+    {
+     "id": "energydrink",
+     "name": "Volt energy drink",
+     "price": 2.89,
+     "energy": 12,
+     "kind": "can"
+    },
+    {
+     "id": "hotdog",
+     "name": "Roller hot dog",
+     "price": 1.99,
+     "energy": 18,
+     "heal": 2,
+     "kind": "hotdog"
+    },
+    {
+     "id": "chips",
+     "name": "Bag of chips",
+     "price": 2.49,
+     "energy": 10,
+     "kind": "bag"
+    },
+    {
+     "id": "jerky",
+     "name": "Beef jerky",
+     "price": 6.99,
+     "energy": 14,
+     "kind": "bag"
+    },
+    {
+     "id": "candy",
+     "name": "Candy bar",
+     "price": 1.59,
+     "energy": 9,
+     "kind": "bar"
+    },
+    {
+     "id": "water",
+     "name": "Bottle of water",
+     "price": 1.79,
+     "energy": 2,
+     "sober": 0.05,
+     "kind": "bottle"
+    },
+    {
+     "id": "scratch2",
+     "name": "Hoosier Gold scratch-off ($2)",
+     "price": 2,
+     "kind": "lottery",
+     "lottery": 2,
+     "item": "scratch2"
+    },
+    {
+     "id": "scratch5",
+     "name": "Lucky 7s scratch-off ($5)",
+     "price": 5,
+     "kind": "lottery",
+     "lottery": 5,
+     "item": "scratch5"
+    },
+    {
+     "id": "washer",
+     "name": "Windshield washer fluid",
+     "price": 3.99,
+     "kind": "item",
+     "item": "washerfluid"
+    },
+    {
+     "id": "scraper",
+     "name": "Ice scraper",
+     "price": 4.49,
+     "kind": "item",
+     "item": "icescraper"
+    },
+    {
+     "id": "prepay20",
+     "name": "Prepay $20 on a pump (cash)",
+     "price": 20,
+     "kind": "prepay"
+    },
+    {
+     "id": "prepay40",
+     "name": "Prepay $40 on a pump (cash)",
+     "price": 40,
+     "kind": "prepay"
+    }
+   ]
+  },
+  "rusty_plow": {
+   "kind": "bar",
+   "name": "The Rusty Plow",
+   "hours": [
+    "11:00",
+    "02:00"
+   ],
+   "closed": [],
+   "size": [
+    16,
+    14
+   ],
+   "staff": [
+    "S04",
+    "S05",
+    "S06"
+   ],
+   "card": true,
+   "menu": [
+    {
+     "id": "draft",
+     "name": "Draft beer (Kessler Lager)",
+     "price": 3.5,
+     "alcohol": 1,
+     "kind": "beer"
+    },
+    {
+     "id": "bottle",
+     "name": "Bottle of Old Wabash",
+     "price": 4,
+     "alcohol": 1,
+     "kind": "bottle"
+    },
+    {
+     "id": "craft",
+     "name": "Pint of Millpond IPA",
+     "price": 6,
+     "alcohol": 1.4,
+     "kind": "beer"
+    },
+    {
+     "id": "whiskey",
+     "name": "Shot of whiskey",
+     "price": 5,
+     "alcohol": 1,
+     "kind": "shot"
+    },
+    {
+     "id": "rumcoke",
+     "name": "Rum and Coke",
+     "price": 5.5,
+     "alcohol": 1,
+     "kind": "glass"
+    },
+    {
+     "id": "pop",
+     "name": "Pop (Coke, Sprite)",
+     "price": 2,
+     "energy": 4,
+     "sober": 0.05,
+     "kind": "glass"
+    },
+    {
+     "id": "wings",
+     "name": "Basket of wings",
+     "price": 9,
+     "energy": 40,
+     "heal": 5,
+     "kind": "basket"
+    },
+    {
+     "id": "pretzel",
+     "name": "Pretzel and beer cheese",
+     "price": 6,
+     "energy": 25,
+     "heal": 3,
+     "kind": "basket"
+    },
+    {
+     "id": "pool",
+     "name": "Rack of pool (quarters)",
+     "price": 1,
+     "kind": "pool"
+    }
+   ]
+  },
+  "weller_hardware": {
+   "kind": "hardware",
+   "name": "Weller Hardware",
+   "hours": [
+    "07:30",
+    "18:00"
+   ],
+   "closed": [
+    "Sun"
+   ],
+   "size": [
+    22,
+    22
+   ],
+   "staff": [
+    "S07"
+   ],
+   "card": true,
+   "menu": [
+    {
+     "id": "flashlight",
+     "name": "LED flashlight",
+     "price": 24.99,
+     "kind": "item",
+     "item": "flashlight"
+    },
+    {
+     "id": "tapemeasure",
+     "name": "25 ft tape measure",
+     "price": 14.99,
+     "kind": "item",
+     "item": "tapemeasure"
+    },
+    {
+     "id": "firstaid",
+     "name": "First-aid kit",
+     "price": 29.99,
+     "kind": "item",
+     "item": "firstaid"
+    },
+    {
+     "id": "crowbar",
+     "name": "24 in crowbar",
+     "price": 19.99,
+     "kind": "item",
+     "item": "crowbar"
+    },
+    {
+     "id": "magazine",
+     "name": "Glock 19 magazine, 15 rd (sporting counter)",
+     "price": 34.99,
+     "kind": "item",
+     "item": "glockmag"
+    },
+    {
+     "id": "ammo",
+     "name": "9 mm ammo, box of 50 (sporting counter)",
+     "price": 21.99,
+     "kind": "item",
+     "item": "ammo9"
+    },
+    {
+     "id": "ducttape",
+     "name": "Duct tape",
+     "price": 6.99,
+     "kind": "item",
+     "item": "ducttape"
+    },
+    {
+     "id": "gloves",
+     "name": "Insulated work gloves",
+     "price": 12.99,
+     "kind": "item",
+     "item": "workgloves"
+    },
+    {
+     "id": "icemelt",
+     "name": "Ice melt, 20 lb",
+     "price": 11.99,
+     "kind": "item",
+     "item": "icemelt"
+    }
+   ]
+  },
+  "lakeland_bank": {
+   "kind": "bank",
+   "name": "Lakeland Savings Bank",
+   "hours": [
+    "09:00",
+    "17:00"
+   ],
+   "closed": [
+    "Sun"
+   ],
+   "satHours": [
+    "09:00",
+    "12:00"
+   ],
+   "size": [
+    16,
+    14
+   ],
+   "staff": [
+    "S08"
+   ],
+   "card": false,
+   "robbable": true,
+   "atm24h": true,
+   "menu": []
+  }
+ },
+ "staff": {
+  "S01": {
+   "name": "Darla Huffman",
+   "first": "Darla",
+   "role": "waitress",
+   "place": "lakeview_diner",
+   "voice": {
+    "sex": "f",
+    "pitch": 1.05,
+    "rate": 1.05
+   },
+   "persona": "62, has waited tables at the Lakeview for 31 years. Calls everyone hon or sugar, quick, warm but takes no guff. Knows every regular's order, every bit of town gossip, and that Gene owns the machine shop on Tamworth Rd. Widowed, two grandkids in Warsaw. Pushes the sugar cream pie."
+  },
+  "S02": {
+   "name": "Vern Schrock",
+   "first": "Vern",
+   "role": "cook",
+   "place": "lakeview_diner",
+   "voice": {
+    "sex": "m",
+    "pitch": 0.85,
+    "rate": 0.9
+   },
+   "persona": "54, short-order cook behind the pass. Grumpy, few words, secretly proud of his tenderloin (hand-pounded, bigger than the bun). Former Army cook. Hates when people send food back. Hums old country songs."
+  },
+  "S03": {
+   "name": "Brianna Lutz",
+   "first": "Brianna",
+   "role": "cashier",
+   "place": "pantry_plus",
+   "voice": {
+    "sex": "f",
+    "pitch": 1.2,
+    "rate": 1.15
+   },
+   "persona": "22, cashier at Pantry Plus, taking classes at Ivy Tech in Warsaw. Bored, dry humor, scrolls her phone between customers. Knows the lottery numbers by heart. Has been held up once before and is jumpy about guys in hoodies."
+  },
+  "S04": {
+   "name": "Andre Mitchell",
+   "first": "Andre",
+   "role": "bartender",
+   "place": "rusty_plow",
+   "voice": {
+    "sex": "m",
+    "pitch": 0.9,
+    "rate": 1.0
+   },
+   "persona": "34, bartender and night manager at The Rusty Plow. Calm, good listener, cuts people off firmly when they've had too many. Moved up from Fort Wayne. Plays in a cover band on weekends."
+  },
+  "S05": {
+   "name": "Merle Hochstetler",
+   "first": "Merle",
+   "role": "regular",
+   "place": "rusty_plow",
+   "voice": {
+    "sex": "m",
+    "pitch": 0.75,
+    "rate": 0.85
+   },
+   "persona": "74, retired dairy farmer, sits on the same bar stool every night with a Kessler Lager. Talks about the weather, the price of corn, and how the town used to be. Has opinions about everyone, harmless."
+  },
+  "S06": {
+   "name": "Tina Rasmussen",
+   "first": "Tina",
+   "role": "regular",
+   "place": "rusty_plow",
+   "voice": {
+    "sex": "f",
+    "pitch": 1.0,
+    "rate": 1.05
+   },
+   "persona": "41, works the line at an orthopedic implant plant in Warsaw, plays darts at the Plow most evenings and is very good at it. Competitive, friendly trash-talker, will challenge anyone to a game of 301."
+  },
+  "S07": {
+   "name": "Walt Ebersole",
+   "first": "Walt",
+   "role": "clerk",
+   "place": "weller_hardware",
+   "voice": {
+    "sex": "m",
+    "pitch": 0.85,
+    "rate": 0.9
+   },
+   "persona": "69, has worked at Weller Hardware since 1979. Knows where every bolt is. Slow, careful, gives long advice nobody asked for. Runs the small sporting goods counter in back and checks ID for ammo."
+  },
+  "S08": {
+   "name": "Grace Liang",
+   "first": "Grace",
+   "role": "teller",
+   "place": "lakeland_bank",
+   "voice": {
+    "sex": "f",
+    "pitch": 1.1,
+    "rate": 1.0
+   },
+   "persona": "33, head teller at Lakeland Savings Bank. Precise, polite, by-the-book. Follows the bank's robbery procedure to the letter (comply, hand over the bait bundle, press the silent alarm). Grew up in Fort Wayne."
+  },
+  "S09": {
+   "name": "Officer Tom Riggs",
+   "first": "Riggs",
+   "role": "police",
+   "place": null,
+   "voice": {
+    "sex": "m",
+    "pitch": 0.85,
+    "rate": 1.0
+   },
+   "persona": "Kosciusko County deputy."
+  },
+  "S10": {
+   "name": "Officer Lena Ochoa",
+   "first": "Ochoa",
+   "role": "police",
+   "place": null,
+   "voice": {
+    "sex": "f",
+    "pitch": 1.05,
+    "rate": 1.05
+   },
+   "persona": "Kosciusko County deputy."
+  },
+  "S11": {
+   "name": "Robber",
+   "first": "Robber",
+   "role": "robber",
+   "place": null,
+   "voice": {
+    "sex": "m",
+    "pitch": 0.8,
+    "rate": 1.15
+   },
+   "persona": ""
+  }
+ },
+ "lunch": {
+  "_doc": "Co-workers who drive to the Lakeview Diner for lunch instead of the break room, per weekday. They leave at their lunch step (11:30), sit in a booth, are back by 12:15.",
+  "Mon": [],
+  "Tue": [
+   "P04",
+   "P09"
+  ],
+  "Wed": [
+   "P05",
+   "P03"
+  ],
+  "Thu": [
+   "P10"
+  ],
+  "Fri": [
+   "P11",
+   "P07",
+   "P06",
+   "P08"
+  ],
+  "leave": "11:30",
+  "back": "12:12",
+  "driveMin": 4
+ },
+ "fallbackEntrances": [
+  {
+   "placeId": "lakeview_diner",
+   "name": "Lakeview Diner",
+   "kind": "diner",
+   "x": 101.3,
+   "z": -50,
+   "door": {
+    "x": 100,
+    "z": -50,
+    "yaw": -1.5708,
+    "w": 1.8,
+    "face": "e"
+   },
+   "hours": [
+    "05:30",
+    "21:00"
+   ],
+   "rect": [
+    84,
+    -58,
+    100,
+    -44
+   ]
+  },
+  {
+   "placeId": "pantry_plus",
+   "name": "Pantry Plus",
+   "kind": "gas",
+   "x": 134,
+   "z": -58.7,
+   "door": {
+    "x": 134,
+    "z": -60,
+    "yaw": 3.1416,
+    "w": 2,
+    "face": "s"
+   },
+   "hours": [
+    "00:00",
+    "24:00"
+   ],
+   "rect": [
+    128,
+    -72,
+    146,
+    -60
+   ],
+   "canopy": {
+    "x": 133,
+    "z": -47,
+    "w": 16,
+    "d": 9,
+    "h": 4.8
+   }
+  },
+  {
+   "placeId": "lakeland_bank",
+   "name": "Lakeland Savings Bank",
+   "kind": "bank",
+   "x": 101.3,
+   "z": -86,
+   "door": {
+    "x": 100,
+    "z": -86,
+    "yaw": -1.5708,
+    "w": 1.8,
+    "face": "e"
+   },
+   "hours": [
+    "09:00",
+    "17:00"
+   ],
+   "rect": [
+    86,
+    -94,
+    100,
+    -78
+   ]
+  },
+  {
+   "placeId": "weller_hardware",
+   "name": "Weller Hardware",
+   "kind": "hardware",
+   "x": 118.7,
+   "z": -91,
+   "door": {
+    "x": 120,
+    "z": -91,
+    "yaw": 1.5708,
+    "w": 2,
+    "face": "w"
+   },
+   "hours": [
+    "07:30",
+    "18:00"
+   ],
+   "rect": [
+    120,
+    -102,
+    142,
+    -80
+   ]
+  },
+  {
+   "placeId": "rusty_plow",
+   "name": "The Rusty Plow",
+   "kind": "bar",
+   "x": 118.7,
+   "z": -128,
+   "door": {
+    "x": 120,
+    "z": -128,
+    "yaw": 1.5708,
+    "w": 1.6,
+    "face": "w"
+   },
+   "hours": [
+    "11:00",
+    "02:00"
+   ],
+   "rect": [
+    120,
+    -136,
+    134,
+    -120
+   ]
+  }
+ ]
+}
