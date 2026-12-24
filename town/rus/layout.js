@@ -25,5 +25,6 @@ function edit(done) {
 /** the menu's part: a button for the layout and a tick for Dasha; B does the same while walking around */
 export function layoutMenu({ fairy, said, walking }) {
   apply(); const tick = $('#dvis'); const show = (v) => { localStorage['town.dasha'] = v ? 1 : 0; tick.checked = v; fairy().g.visible = v; }; show(localStorage['town.dasha'] !== '0'); tick.onchange = () => show(tick.checked);
+  const say = $('#dnames'); say.checked = localStorage['town.names'] !== '0'; say.onchange = () => { localStorage['town.names'] = say.checked ? 1 : 0; };
   $('#lgo').onclick = () => { $('#rmenu').hidden = true; edit(() => { $('#rmenu').hidden = false; $('#lgo').focus(); }); }; addEventListener('keydown', (e) => { if (e.code !== 'KeyB' || e.repeat || !walking()) return; show(!tick.checked); said(tick.checked ? 'Dasha is back.' : 'Dasha is out of sight. She still hears you: hold Q.', 3); });
 }

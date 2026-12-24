@@ -86,6 +86,13 @@ async function runErrand(b, what) {
   if (errand || b.fairy) return; if (chat) { chat.dead = true; hush(); } errand = { b }; const stay = dasha.stay; crowd.hold(b, 120); b.facing = dasha; await wait(1200); const ok = await converse(dasha, b, what); dasha.stay = stay; errand = null; while (busy || take) await wait(300);
   dasha.stay = false; await say('', dasha, ok ? `You have just come back to the user from talking to ${b.name}. Your errand was: ${what}. Tell the user honestly what they said, in one or two very short Russian lines, and put the details in English in "tip". If it calls for it, give the user the Russian line to go and say themselves. Do not set "ask".` : `You flew off to ${b.name} for the user but could not get a word in. Say so and offer to try again. Do not set "ask".`); dasha.stay = stay;
 }
+/** look at a thing for a moment and Dasha says what it is called; the same thing again only after a while */
+const told = new Map(); const gaze = { n: null, t: 0, busy: false };
+function nameIt(n, dt) {
+  if (n !== gaze.n) { gaze.n = n; gaze.t = 0; return; } if (!n) return; gaze.t += dt;
+  if (gaze.t < 0.6 || gaze.busy || !on || dasha.stay || errand || chat || busy || take || playing.size || zombies?.active || !$('#dnames')?.checked || performance.now() - (told.get(n.ru) ?? -1e9) < 90000) return;
+  told.set(n.ru, performance.now()); gaze.busy = true; dasha.talk = 0.6 + n.ru.length * 0.07; speak(n.ru, dasha).finally(() => { gaze.busy = false; });
+}
 let point = null; let about = ''; const want = new V(); const side = new V();
 function fairy(dt, now) {
   const d = dasha; d.wait -= dt; if (point && (point.t -= dt) < 0) point = null;
@@ -176,7 +183,7 @@ export default {
       home: () => { const s = inRoom(frame('post_office'), flat.start.x, flat.start.z); G.player.teleport(s.x, s.z, frame('post_office').fr.yaw(0)); G.player.pitch = 0; }, disarm: () => { gun.have = gun.owned = st.gun = false; gun.ammo = 15; gun.load = 0; holdGun.visible = false; wallGun.visible = true; } });
     for (const k of ['vehicles.commute']) G.settings.set(k, false); { const v = G.save.section('vehicles'); v.cars ||= [['lada', 'sedan_red', 'Ла́да дя́ди То́ли', 88, -69.6, Math.PI / 2], ['c2', 'sedan_white', 'Маши́на', 76, -57, 0], ['c3', 'suv_grey', 'Маши́на', 79, -45.6, Math.PI], ['c4', 'sedan_silver', 'Маши́на', 76, -93, 0], ['c5', 'sedan_navy', 'Маши́на', 79, -135, 0], ['c6', 'suv_olive', 'Маши́на', 140, -56.8, 0]].map(([id, model, label, x, z, h]) => ({ id, model, label, x, z, h, fuel: 12 })); }
     G.town.setWeather('snow', 0.45); const start = inRoom(frame('post_office'), flat.start.x, flat.start.z); G.bus.on('game:ready', () => { if (!G.save.data?.player) { G.player.teleport(start.x, start.z, frame('post_office').fr.yaw(0)); G.clock.set(G.clock.at(G.clock.date(), '15:20')); } G.player.setMode('work'); G.bus.on('places:exit', () => {}); controls(); ready = true; hud(); $('#loading').hidden = true; });
-    window.R = { square, radio, frame, me, folk, by, crowd, dasha, st, gun, say, shoot, converse, useGun, runErrand, names, spots: W.spots, free, route, W, get chat() { return chat; }, get busy() { return busy; }, get zombies() { return zombies; }, get law() { return law; }, set on(v) { on = v; }, G };
+    window.R = { square, radio, told, frame, me, folk, by, crowd, dasha, st, gun, say, shoot, converse, useGun, runErrand, names, spots: W.spots, free, route, W, get chat() { return chat; }, get busy() { return busy; }, get zombies() { return zombies; }, get law() { return law; }, set on(v) { on = v; }, G };
   },
   update(dt) {
     if (!P) return; P.places.update(dt); if (reel) return reel.tick(dt); if (!ready) return; square.update(dt); radio.update(dt); try { zombies?.update(dt); } catch (e) { console.error('zombies', e); zombies.stop(); } law.tick(dt); const now = performance.now(); gun.cool -= dt; flash.intensity *= Math.exp(-dt * 40); kick *= Math.exp(-dt * 11); if (gun.have) { G.player.hand.visible = false; const b = Math.sin(now * 0.0016) * 0.002; const r = gun.load > 0 ? Math.sin(Math.min(1, gun.load / 1.2) * Math.PI) : 0; holdGun.position.set(0.1, -0.115 + b - r * 0.12 - Math.max(0, kick - 1) * 0.3, -0.33 + Math.min(1, kick) * 0.035); holdGun.rotation.set(Math.min(1, kick) * 0.09 - r * 0.5, 0.03, 0); }
@@ -188,6 +195,6 @@ export default {
     for (const p of folk) if (!p.fairy) { pose(p, dt, now); if (on && !busy && !take && !chat && !errand && !met[p.id] && gap(p, me) < 2.3 && !p.moving && (fwd.x * (p.x - me.x) + fwd.z * (p.z - me.z)) / gap(p, me) > 0.8) { met[p.id] = true; toWho = p; say('', p); } }
     if (overT > 0 && (overT -= dt) <= 0) over(''); if (subT > 0 && (subT -= dt) <= 0) subs('');
     let best = null; let bd = 0.05; const c = cam.position; for (const n of names) { const dx = n.x - c.x; const dy = n.y - c.y; const dz = n.z - c.z; const along = dx * fwd.x + dy * fwd.y + dz * fwd.z; if (along < 0.2 || along > (n.r > 1 ? n.r * 14 : 5)) continue; const off = Math.sqrt(Math.max(0, dx * dx + dy * dy + dz * dz - along * along)); if (off < n.r && (!best || off / along < bd)) { best = n; bd = off / along; } }
-    seen = best; const near = nearest(); const q = near === dasha && closePasser(); const label = best ? `<div class="ru" lang="ru">${esc(best.ru)}</div>${esc(best.tr)} · ${esc(best.en)}` : byGun() ? 'E: take the gun' : (near !== dasha || q) && !take && $('#subs').hidden ? `T: talk to ${esc((q || near).name)}` : ''; const full = label + radio.hint() + square.hint(); if (full !== looked) { looked = full; $('#name').innerHTML = full; }
+    seen = best; nameIt(best, dt); const near = nearest(); const q = near === dasha && closePasser(); const label = best ? `<div class="ru" lang="ru">${esc(best.ru)}</div>${esc(best.tr)} · ${esc(best.en)}` : byGun() ? 'E: take the gun' : (near !== dasha || q) && !take && $('#subs').hidden ? `T: talk to ${esc((q || near).name)}` : ''; const full = label + radio.hint() + square.hint(); if (full !== looked) { looked = full; $('#name').innerHTML = full; }
   },
 };
