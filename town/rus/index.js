@@ -90,7 +90,7 @@ async function runErrand(b, what) {
 const told = new Map(); const gaze = { n: null, t: 0, busy: false };
 function nameIt(n, dt) {
   if (n !== gaze.n) { gaze.n = n; gaze.t = 0; return; } if (!n) return; gaze.t += dt;
-  if (gaze.t < 0.6 || gaze.busy || !on || dasha.stay || errand || chat || busy || take || playing.size || zombies?.active || !$('#dnames')?.checked || performance.now() - (told.get(n.ru) ?? -1e9) < 90000) return;
+  if (gaze.t < 0.6 || gaze.busy || !on || dasha.stay || errand || chat || busy || take || playing.size || !$('#dnames')?.checked || performance.now() - (told.get(n.ru) ?? -1e9) < 90000) return;
   told.set(n.ru, performance.now()); gaze.busy = true; dasha.talk = 0.6 + n.ru.length * 0.07; speak(n.ru, dasha).finally(() => { gaze.busy = false; });
 }
 let point = null; let about = ''; const want = new V(); const side = new V();
