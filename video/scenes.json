@@ -1,0 +1,1453 @@
+[
+ {
+  "id": "kafe",
+  "title": "В кофе́йне",
+  "en": "At the coffee shop",
+  "place": "cafe",
+  "time": "morning",
+  "lines": [
+   {
+    "id": "kafe00",
+    "who": "lyosha",
+    "ru": "До́брое у́тро! Что бу́дете?",
+    "en": "Good morning! What'll you have?",
+    "do": "wide"
+   },
+   {
+    "id": "kafe01",
+    "who": "you",
+    "ru": "До́брое у́тро! Мо́жно капучи́но, пожа́луйста?",
+    "en": "Good morning! Can I have a cappuccino, please?",
+    "do": ""
+   },
+   {
+    "id": "kafe02",
+    "who": "lyosha",
+    "ru": "Большо́й и́ли ма́ленький?",
+    "en": "Large or small?",
+    "do": ""
+   },
+   {
+    "id": "kafe03",
+    "who": "you",
+    "ru": "Ма́ленький. А что у вас есть сла́дкое?",
+    "en": "Small. And what do you have that's sweet?",
+    "do": ""
+   },
+   {
+    "id": "kafe04",
+    "who": "lyosha",
+    "ru": "То́лько медови́к. Но он о́чень хоро́ший.",
+    "en": "Just honey cake. But it's really good.",
+    "do": ""
+   },
+   {
+    "id": "kafe05",
+    "who": "you",
+    "ru": "Там есть оре́хи? Мне нельзя́ оре́хи.",
+    "en": "Are there nuts in it? I can't have nuts.",
+    "do": "close"
+   },
+   {
+    "id": "kafe06",
+    "who": "lyosha",
+    "ru": "Нет, то́лько мёд и смета́на.",
+    "en": "No, just honey and sour cream.",
+    "do": ""
+   },
+   {
+    "id": "kafe07",
+    "who": "you",
+    "ru": "Отли́чно. Тогда́ оди́н медови́к.",
+    "en": "Great. Then one honey cake.",
+    "do": ""
+   },
+   {
+    "id": "kafe08",
+    "who": "lyosha",
+    "ru": "Здесь и́ли с собо́й?",
+    "en": "For here or to go?",
+    "do": ""
+   },
+   {
+    "id": "kafe09",
+    "who": "you",
+    "ru": "Здесь. Ско́лько с меня́?",
+    "en": "For here. How much do I owe?",
+    "do": ""
+   },
+   {
+    "id": "kafe10",
+    "who": "lyosha",
+    "ru": "Пятьсо́т со́рок рубле́й.",
+    "en": "Five hundred and forty rubles.",
+    "do": ""
+   },
+   {
+    "id": "kafe11",
+    "who": "you",
+    "ru": "Мо́жно ка́ртой?",
+    "en": "Can I pay by card?",
+    "do": ""
+   },
+   {
+    "id": "kafe12",
+    "who": "lyosha",
+    "ru": "Да, коне́чно. Вот ваш капучи́но.",
+    "en": "Yes, of course. Here's your cappuccino.",
+    "do": "hold:coffee"
+   },
+   {
+    "id": "kafe13",
+    "who": "you",
+    "ru": "Извини́те, но э́то чай.",
+    "en": "Sorry, but this is tea.",
+    "do": "close"
+   },
+   {
+    "id": "kafe14",
+    "who": "lyosha",
+    "ru": "Ой. Да. Э́то мой чай.",
+    "en": "Oh. Yes. That's my tea.",
+    "do": "close"
+   },
+   {
+    "id": "kafe15",
+    "who": "you",
+    "ru": "Ничего́ стра́шного. Я не спешу́.",
+    "en": "No problem. I'm not in a hurry.",
+    "do": ""
+   },
+   {
+    "id": "kafe16",
+    "who": "lyosha",
+    "ru": "Спаси́бо! Медови́к беспла́тно.",
+    "en": "Thank you! The honey cake's on me.",
+    "do": "both"
+   }
+  ]
+ },
+ {
+  "id": "magazin",
+  "title": "В магази́не",
+  "en": "At the grocery store",
+  "place": "shop",
+  "time": "day",
+  "lines": [
+   {
+    "id": "magazin00",
+    "who": "you",
+    "ru": "Здра́вствуйте! А где у вас молоко́?",
+    "en": "Hello! Where's your milk?",
+    "do": "wide"
+   },
+   {
+    "id": "magazin01",
+    "who": "galya",
+    "ru": "Вон там, в холоди́льнике.",
+    "en": "Over there, in the fridge.",
+    "do": ""
+   },
+   {
+    "id": "magazin02",
+    "who": "you",
+    "ru": "Спаси́бо. А хлеб све́жий?",
+    "en": "Thanks. And is the bread fresh?",
+    "do": ""
+   },
+   {
+    "id": "magazin03",
+    "who": "galya",
+    "ru": "Коне́чно, све́жий. Вчера́шний.",
+    "en": "Of course it's fresh. It's yesterday's.",
+    "do": "close"
+   },
+   {
+    "id": "magazin04",
+    "who": "you",
+    "ru": "Хорошо́. Ещё мне ну́жен сыр.",
+    "en": "All right. I also need cheese.",
+    "do": ""
+   },
+   {
+    "id": "magazin05",
+    "who": "galya",
+    "ru": "Ско́лько вам? Полкило́?",
+    "en": "How much? Half a kilo?",
+    "do": ""
+   },
+   {
+    "id": "magazin06",
+    "who": "you",
+    "ru": "Нет, э́то мно́го. Чуть-чу́ть, пожа́луйста.",
+    "en": "No, that's a lot. Just a little, please.",
+    "do": ""
+   },
+   {
+    "id": "magazin07",
+    "who": "galya",
+    "ru": "Чуть-чу́ть сы́ра не быва́ет.",
+    "en": "There's no such thing as a little cheese.",
+    "do": "close"
+   },
+   {
+    "id": "magazin08",
+    "who": "you",
+    "ru": "Ла́дно, дава́йте полкило́.",
+    "en": "Okay, half a kilo then.",
+    "do": ""
+   },
+   {
+    "id": "magazin09",
+    "who": "galya",
+    "ru": "Паке́т ну́жен?",
+    "en": "Do you need a bag?",
+    "do": ""
+   },
+   {
+    "id": "magazin10",
+    "who": "you",
+    "ru": "Да, оди́н, пожа́луйста.",
+    "en": "Yes, one, please.",
+    "do": "hold:bag"
+   },
+   {
+    "id": "magazin11",
+    "who": "galya",
+    "ru": "Ка́рта и́ли нали́чные?",
+    "en": "Card or cash?",
+    "do": ""
+   },
+   {
+    "id": "magazin12",
+    "who": "you",
+    "ru": "Ка́рта. Ой. Не рабо́тает.",
+    "en": "Card. Oh. It's not working.",
+    "do": "close"
+   },
+   {
+    "id": "magazin13",
+    "who": "galya",
+    "ru": "Други́м концо́м, со́лнышко.",
+    "en": "The other end, sweetie.",
+    "do": ""
+   },
+   {
+    "id": "magazin14",
+    "who": "you",
+    "ru": "А, то́чно! Тепе́рь рабо́тает.",
+    "en": "Oh, right! Now it works.",
+    "do": ""
+   },
+   {
+    "id": "magazin15",
+    "who": "galya",
+    "ru": "Вот ви́дите. Чек ну́жен?",
+    "en": "There you go. Do you need the receipt?",
+    "do": ""
+   },
+   {
+    "id": "magazin16",
+    "who": "you",
+    "ru": "Нет, спаси́бо. До свида́ния!",
+    "en": "No, thank you. Goodbye!",
+    "do": ""
+   },
+   {
+    "id": "magazin17",
+    "who": "galya",
+    "ru": "До свида́ния! А молоко́?",
+    "en": "Goodbye! What about the milk?",
+    "do": "wide"
+   }
+  ]
+ },
+ {
+  "id": "ostanovka",
+  "title": "На остано́вке",
+  "en": "At the bus stop",
+  "place": "stop",
+  "time": "day",
+  "lines": [
+   {
+    "id": "ostanovka00",
+    "who": "you",
+    "ru": "Извини́те, двена́дцатый авто́бус идёт в центр?",
+    "en": "Excuse me, does the number twelve go downtown?",
+    "do": "wide"
+   },
+   {
+    "id": "ostanovka01",
+    "who": "woman",
+    "ru": "Нет, вам ну́жен двадца́тый.",
+    "en": "No, you need the number twenty.",
+    "do": ""
+   },
+   {
+    "id": "ostanovka02",
+    "who": "you",
+    "ru": "А он ча́сто хо́дит?",
+    "en": "Does it come often?",
+    "do": ""
+   },
+   {
+    "id": "ostanovka03",
+    "who": "woman",
+    "ru": "Ка́ждые пятна́дцать мину́т. Но сего́дня снег, поэ́тому он опа́здывает.",
+    "en": "Every fifteen minutes. But it's snowing today, so it's running late.",
+    "do": ""
+   },
+   {
+    "id": "ostanovka04",
+    "who": "you",
+    "ru": "Извини́те, мо́жно поме́дленнее? Я учу́ ру́сский.",
+    "en": "Sorry, could you say that slower? I'm learning Russian.",
+    "do": "close"
+   },
+   {
+    "id": "ostanovka05",
+    "who": "woman",
+    "ru": "Коне́чно. Снег. Авто́бус опа́здывает.",
+    "en": "Of course. Snow. The bus is late.",
+    "do": "close"
+   },
+   {
+    "id": "ostanovka06",
+    "who": "you",
+    "ru": "А, тепе́рь поня́тно! Где мне выходи́ть?",
+    "en": "Ah, now I get it! Where do I get off?",
+    "do": ""
+   },
+   {
+    "id": "ostanovka07",
+    "who": "woman",
+    "ru": "У библиоте́ки. Э́то четы́ре остано́вки.",
+    "en": "At the library. It's four stops.",
+    "do": ""
+   },
+   {
+    "id": "ostanovka08",
+    "who": "you",
+    "ru": "А где купи́ть биле́т?",
+    "en": "And where do I buy a ticket?",
+    "do": ""
+   },
+   {
+    "id": "ostanovka09",
+    "who": "woman",
+    "ru": "В авто́бусе. Плати́ть мо́жно телефо́ном.",
+    "en": "On the bus. You can pay with your phone.",
+    "do": "hold:phone"
+   },
+   {
+    "id": "ostanovka10",
+    "who": "you",
+    "ru": "Большо́е спаси́бо за по́мощь!",
+    "en": "Thank you so much for your help!",
+    "do": ""
+   },
+   {
+    "id": "ostanovka11",
+    "who": "woman",
+    "ru": "Не́ за что. О, смотри́те, авто́бус!",
+    "en": "You're welcome. Oh, look, a bus!",
+    "do": "both"
+   },
+   {
+    "id": "ostanovka12",
+    "who": "you",
+    "ru": "Э́то двена́дцатый.",
+    "en": "That's the twelve.",
+    "do": "close"
+   },
+   {
+    "id": "ostanovka13",
+    "who": "woman",
+    "ru": "Да. А двадца́тый, мо́жет быть, за́втра.",
+    "en": "Yes. And the twenty, maybe tomorrow.",
+    "do": "wide"
+   }
+  ]
+ },
+ {
+  "id": "pelmennaya",
+  "title": "В пельме́нной",
+  "en": "At the dumpling restaurant",
+  "place": "food",
+  "time": "day",
+  "lines": [
+   {
+    "id": "pelmennaya00",
+    "who": "cook",
+    "ru": "Проходи́те, проходи́те! Есть хоти́те?",
+    "en": "Come in, come in! Are you hungry?",
+    "do": "wide"
+   },
+   {
+    "id": "pelmennaya01",
+    "who": "you",
+    "ru": "О́чень! Что вы сове́туете?",
+    "en": "Very! What do you recommend?",
+    "do": ""
+   },
+   {
+    "id": "pelmennaya02",
+    "who": "cook",
+    "ru": "Борщ. Все беру́т борщ.",
+    "en": "The borscht. Everybody gets the borscht.",
+    "do": ""
+   },
+   {
+    "id": "pelmennaya03",
+    "who": "you",
+    "ru": "А он с мя́сом? Я не ем мя́со.",
+    "en": "Does it have meat in it? I don't eat meat.",
+    "do": "close"
+   },
+   {
+    "id": "pelmennaya04",
+    "who": "cook",
+    "ru": "Без мя́са? Совсе́м?",
+    "en": "No meat? At all?",
+    "do": "close"
+   },
+   {
+    "id": "pelmennaya05",
+    "who": "you",
+    "ru": "Совсе́м. Но я ем ры́бу.",
+    "en": "At all. But I eat fish.",
+    "do": ""
+   },
+   {
+    "id": "pelmennaya06",
+    "who": "cook",
+    "ru": "Бе́дный челове́к. Тогда́ блины́.",
+    "en": "You poor thing. Pancakes, then.",
+    "do": ""
+   },
+   {
+    "id": "pelmennaya07",
+    "who": "you",
+    "ru": "Блины́ — э́то отли́чно. С чем они́?",
+    "en": "Pancakes are great. What do they come with?",
+    "do": ""
+   },
+   {
+    "id": "pelmennaya08",
+    "who": "cook",
+    "ru": "Со смета́ной, с мёдом и́ли с ры́бой.",
+    "en": "With sour cream, with honey or with fish.",
+    "do": ""
+   },
+   {
+    "id": "pelmennaya09",
+    "who": "you",
+    "ru": "Мне с ры́бой, пожа́луйста. И компо́т.",
+    "en": "With fish for me, please. And a fruit drink.",
+    "do": ""
+   },
+   {
+    "id": "pelmennaya10",
+    "who": "cook",
+    "ru": "Две́сти се́мьдесят рубле́й.",
+    "en": "Two hundred and seventy rubles.",
+    "do": ""
+   },
+   {
+    "id": "pelmennaya11",
+    "who": "you",
+    "ru": "Вот, возьми́те. Сда́чи не на́до.",
+    "en": "Here you are. Keep the change.",
+    "do": ""
+   },
+   {
+    "id": "pelmennaya12",
+    "who": "cook",
+    "ru": "Сади́тесь к окну́, там тепло́.",
+    "en": "Sit by the window, it's warm there.",
+    "do": ""
+   },
+   {
+    "id": "pelmennaya13",
+    "who": "you",
+    "ru": "Спаси́бо! А что э́то в таре́лке?",
+    "en": "Thank you! And what's this on the plate?",
+    "do": "close"
+   },
+   {
+    "id": "pelmennaya14",
+    "who": "cook",
+    "ru": "Э́то пирожо́к. С капу́стой. Пода́рок.",
+    "en": "That's a little pie. Cabbage. A present.",
+    "do": ""
+   },
+   {
+    "id": "pelmennaya15",
+    "who": "you",
+    "ru": "Вы о́чень до́брая!",
+    "en": "You're very kind!",
+    "do": ""
+   },
+   {
+    "id": "pelmennaya16",
+    "who": "cook",
+    "ru": "Е́шьте, е́шьте. Вы тако́й худо́й челове́к.",
+    "en": "Eat, eat. You're such a skinny person.",
+    "do": "both"
+   }
+  ]
+ },
+ {
+  "id": "stol",
+  "title": "За столо́м с Ви́кой",
+  "en": "At a table with Vika",
+  "place": "food",
+  "time": "evening",
+  "seated": true,
+  "lines": [
+   {
+    "id": "stol00",
+    "who": "vika",
+    "ru": "Ну, расска́зывай! Как дела́?",
+    "en": "So, tell me everything! How are you?",
+    "do": "both"
+   },
+   {
+    "id": "stol01",
+    "who": "you",
+    "ru": "Норма́льно. Мно́го рабо́ты. А у тебя́?",
+    "en": "Fine. A lot of work. And you?",
+    "do": ""
+   },
+   {
+    "id": "stol02",
+    "who": "vika",
+    "ru": "Я уста́ла. Всю неде́лю пло́хо сплю.",
+    "en": "I'm tired. I've been sleeping badly all week.",
+    "do": ""
+   },
+   {
+    "id": "stol03",
+    "who": "you",
+    "ru": "Почему́? Что случи́лось?",
+    "en": "Why? What happened?",
+    "do": "close"
+   },
+   {
+    "id": "stol04",
+    "who": "vika",
+    "ru": "Сосе́д купи́л бараба́ны.",
+    "en": "My neighbor bought drums.",
+    "do": "close"
+   },
+   {
+    "id": "stol05",
+    "who": "you",
+    "ru": "Бараба́ны? В кварти́ру?",
+    "en": "Drums? For an apartment?",
+    "do": ""
+   },
+   {
+    "id": "stol06",
+    "who": "vika",
+    "ru": "Да! И игра́ет в шесть утра́.",
+    "en": "Yes! And he plays at six in the morning.",
+    "do": ""
+   },
+   {
+    "id": "stol07",
+    "who": "you",
+    "ru": "Он хотя́ бы хорошо́ игра́ет?",
+    "en": "Does he at least play well?",
+    "do": ""
+   },
+   {
+    "id": "stol08",
+    "who": "vika",
+    "ru": "Вот э́то са́мое стра́шное. Хорошо́!",
+    "en": "That's the scariest part. He does!",
+    "do": "close"
+   },
+   {
+    "id": "stol09",
+    "who": "you",
+    "ru": "Мо́жет, поговори́ть с ним?",
+    "en": "Maybe talk to him?",
+    "do": ""
+   },
+   {
+    "id": "stol10",
+    "who": "vika",
+    "ru": "Я уже́ говори́ла. Тепе́рь я у них пою́.",
+    "en": "I already did. Now I sing in their band.",
+    "do": "close"
+   },
+   {
+    "id": "stol11",
+    "who": "you",
+    "ru": "Подожди́. Ты поёшь в шесть утра́?",
+    "en": "Wait. You sing at six in the morning?",
+    "do": "close"
+   },
+   {
+    "id": "stol12",
+    "who": "vika",
+    "ru": "По вто́рникам и четверга́м.",
+    "en": "On Tuesdays and Thursdays.",
+    "do": ""
+   },
+   {
+    "id": "stol13",
+    "who": "you",
+    "ru": "Ви́ка, тогда́ поня́тно, почему́ ты не спишь.",
+    "en": "Vika, then it's clear why you don't sleep.",
+    "do": ""
+   },
+   {
+    "id": "stol14",
+    "who": "vika",
+    "ru": "Приходи́ в суббо́ту! У нас конце́рт.",
+    "en": "Come on Saturday! We have a concert.",
+    "do": ""
+   },
+   {
+    "id": "stol15",
+    "who": "you",
+    "ru": "Во ско́лько?",
+    "en": "What time?",
+    "do": ""
+   },
+   {
+    "id": "stol16",
+    "who": "vika",
+    "ru": "В шесть.",
+    "en": "At six.",
+    "do": ""
+   },
+   {
+    "id": "stol17",
+    "who": "you",
+    "ru": "Ве́чера?",
+    "en": "In the evening?",
+    "do": "close"
+   },
+   {
+    "id": "stol18",
+    "who": "vika",
+    "ru": "Ешь пельме́ни, остыва́ют.",
+    "en": "Eat your dumplings, they're getting cold.",
+    "do": "both"
+   }
+  ]
+ },
+ {
+  "id": "kachalka",
+  "title": "В кача́лке",
+  "en": "At the gym",
+  "place": "gym",
+  "time": "morning",
+  "lines": [
+   {
+    "id": "kachalka00",
+    "who": "trainer",
+    "ru": "Приве́т! Пе́рвый раз у нас?",
+    "en": "Hi! First time here?",
+    "do": "wide"
+   },
+   {
+    "id": "kachalka01",
+    "who": "you",
+    "ru": "Да. Ско́лько сто́ит оди́н день?",
+    "en": "Yes. How much is one day?",
+    "do": ""
+   },
+   {
+    "id": "kachalka02",
+    "who": "trainer",
+    "ru": "Пятьсо́т рубле́й. Полоте́нце есть?",
+    "en": "Five hundred rubles. Got a towel?",
+    "do": ""
+   },
+   {
+    "id": "kachalka03",
+    "who": "you",
+    "ru": "Нет. Оно́ ну́жно?",
+    "en": "No. Do I need one?",
+    "do": ""
+   },
+   {
+    "id": "kachalka04",
+    "who": "trainer",
+    "ru": "О́чень. Пове́рь мне.",
+    "en": "You really do. Trust me.",
+    "do": "close"
+   },
+   {
+    "id": "kachalka05",
+    "who": "you",
+    "ru": "Хорошо́. А где мо́жно переоде́ться?",
+    "en": "Okay. And where can I change?",
+    "do": ""
+   },
+   {
+    "id": "kachalka06",
+    "who": "trainer",
+    "ru": "Раздева́лка там, в углу́.",
+    "en": "The changing room is over there, in the corner.",
+    "do": ""
+   },
+   {
+    "id": "kachalka07",
+    "who": "you",
+    "ru": "Поня́тно. С чего́ мне нача́ть?",
+    "en": "Got it. What should I start with?",
+    "do": ""
+   },
+   {
+    "id": "kachalka08",
+    "who": "trainer",
+    "ru": "С доро́жки. Де́сять мину́т, споко́йно.",
+    "en": "The treadmill. Ten minutes, nice and easy.",
+    "do": ""
+   },
+   {
+    "id": "kachalka09",
+    "who": "you",
+    "ru": "А пото́м?",
+    "en": "And then?",
+    "do": ""
+   },
+   {
+    "id": "kachalka10",
+    "who": "trainer",
+    "ru": "Пото́м шта́нга. Что у тебя́ боли́т?",
+    "en": "Then the barbell. Does anything hurt?",
+    "do": ""
+   },
+   {
+    "id": "kachalka11",
+    "who": "you",
+    "ru": "Немно́го спина́.",
+    "en": "My back, a little.",
+    "do": "close"
+   },
+   {
+    "id": "kachalka12",
+    "who": "trainer",
+    "ru": "Тогда́ без шта́нги. Бу́дем де́лать ле́бедя.",
+    "en": "Then no barbell. We'll do the swan.",
+    "do": ""
+   },
+   {
+    "id": "kachalka13",
+    "who": "you",
+    "ru": "Что тако́е «ле́бедь»?",
+    "en": "What's \"the swan\"?",
+    "do": "close"
+   },
+   {
+    "id": "kachalka14",
+    "who": "trainer",
+    "ru": "Моё упражне́ние. Рука́ сюда́, нога́ туда́.",
+    "en": "My own exercise. Arm here, leg there.",
+    "do": ""
+   },
+   {
+    "id": "kachalka15",
+    "who": "you",
+    "ru": "На нас все смо́трят.",
+    "en": "Everybody's looking at us.",
+    "do": "both"
+   },
+   {
+    "id": "kachalka16",
+    "who": "trainer",
+    "ru": "Коне́чно. Э́то о́чень краси́во.",
+    "en": "Of course. It's very beautiful.",
+    "do": "close"
+   },
+   {
+    "id": "kachalka17",
+    "who": "you",
+    "ru": "Мо́жно я лу́чше пойду́ на доро́жку?",
+    "en": "Can I just go on the treadmill instead?",
+    "do": ""
+   },
+   {
+    "id": "kachalka18",
+    "who": "trainer",
+    "ru": "Мо́жно. Но ле́бедь тебя́ ждёт.",
+    "en": "You can. But the swan is waiting for you.",
+    "do": "wide"
+   }
+  ]
+ },
+ {
+  "id": "hoztovary",
+  "title": "В хозтова́рах",
+  "en": "At the hardware store",
+  "place": "tools",
+  "time": "day",
+  "lines": [
+   {
+    "id": "hoztovary00",
+    "who": "you",
+    "ru": "До́брый день. У меня́ слома́лся замо́к.",
+    "en": "Good afternoon. My lock broke.",
+    "do": "wide"
+   },
+   {
+    "id": "hoztovary01",
+    "who": "shopman",
+    "ru": "Сам слома́лся?",
+    "en": "All by itself?",
+    "do": "close"
+   },
+   {
+    "id": "hoztovary02",
+    "who": "you",
+    "ru": "Ну, почти́. Ключ не повора́чивается.",
+    "en": "Well, almost. The key won't turn.",
+    "do": ""
+   },
+   {
+    "id": "hoztovary03",
+    "who": "shopman",
+    "ru": "А дверь сейча́с откры́та и́ли закры́та?",
+    "en": "And is the door open or closed right now?",
+    "do": ""
+   },
+   {
+    "id": "hoztovary04",
+    "who": "you",
+    "ru": "Закры́та.",
+    "en": "Closed.",
+    "do": ""
+   },
+   {
+    "id": "hoztovary05",
+    "who": "shopman",
+    "ru": "А вы где?",
+    "en": "And where are you?",
+    "do": "close"
+   },
+   {
+    "id": "hoztovary06",
+    "who": "you",
+    "ru": "Я здесь. А ко́шка там.",
+    "en": "I'm here. The cat's in there.",
+    "do": "close"
+   },
+   {
+    "id": "hoztovary07",
+    "who": "shopman",
+    "ru": "Поня́тно. У меня́ есть одно́ сре́дство.",
+    "en": "I see. I have just the thing.",
+    "do": ""
+   },
+   {
+    "id": "hoztovary08",
+    "who": "you",
+    "ru": "Како́е?",
+    "en": "What is it?",
+    "do": ""
+   },
+   {
+    "id": "hoztovary09",
+    "who": "shopman",
+    "ru": "Ма́сло. Две ка́пли в замо́к и пять мину́т.",
+    "en": "Oil. Two drops in the lock and five minutes.",
+    "do": ""
+   },
+   {
+    "id": "hoztovary10",
+    "who": "you",
+    "ru": "А е́сли не помо́жет?",
+    "en": "And if it doesn't help?",
+    "do": ""
+   },
+   {
+    "id": "hoztovary11",
+    "who": "shopman",
+    "ru": "Тогда́ но́вый замо́к. Ты́сяча две́сти.",
+    "en": "Then a new lock. Twelve hundred.",
+    "do": ""
+   },
+   {
+    "id": "hoztovary12",
+    "who": "you",
+    "ru": "Дава́йте снача́ла ма́сло.",
+    "en": "Let's try the oil first.",
+    "do": ""
+   },
+   {
+    "id": "hoztovary13",
+    "who": "shopman",
+    "ru": "Пра́вильно. А ключ пока́жете?",
+    "en": "Good call. Can you show me the key?",
+    "do": ""
+   },
+   {
+    "id": "hoztovary14",
+    "who": "you",
+    "ru": "Вот он.",
+    "en": "Here it is.",
+    "do": "hold:key"
+   },
+   {
+    "id": "hoztovary15",
+    "who": "shopman",
+    "ru": "Э́то ключ от велосипе́да.",
+    "en": "That's a bicycle key.",
+    "do": "close"
+   },
+   {
+    "id": "hoztovary16",
+    "who": "you",
+    "ru": "Ой.",
+    "en": "Oh.",
+    "do": "close"
+   },
+   {
+    "id": "hoztovary17",
+    "who": "shopman",
+    "ru": "Ма́сло всё равно́ возьми́те. Хоро́шее ма́сло.",
+    "en": "Take the oil anyway. It's good oil.",
+    "do": "both"
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "title": "В сберка́ссе",
+  "en": "At the bank",
+  "place": "bank",
+  "time": "day",
+  "lines": [
+   {
+    "id": "bank00",
+    "who": "teller",
+    "ru": "Здра́вствуйте. Чем могу́ помо́чь?",
+    "en": "Hello. How can I help you?",
+    "do": "wide"
+   },
+   {
+    "id": "bank01",
+    "who": "you",
+    "ru": "Здра́вствуйте. Я не по́мню код от ка́рты.",
+    "en": "Hello. I can't remember my card's PIN.",
+    "do": ""
+   },
+   {
+    "id": "bank02",
+    "who": "teller",
+    "ru": "Быва́ет. Па́спорт с собо́й?",
+    "en": "It happens. Do you have your passport with you?",
+    "do": ""
+   },
+   {
+    "id": "bank03",
+    "who": "you",
+    "ru": "Да, вот он.",
+    "en": "Yes, here it is.",
+    "do": "hold:notebook"
+   },
+   {
+    "id": "bank04",
+    "who": "teller",
+    "ru": "Спаси́бо. Ваш а́дрес?",
+    "en": "Thank you. Your address?",
+    "do": ""
+   },
+   {
+    "id": "bank05",
+    "who": "you",
+    "ru": "Дом пять, второ́й эта́ж.",
+    "en": "Building five, second floor.",
+    "do": ""
+   },
+   {
+    "id": "bank06",
+    "who": "teller",
+    "ru": "Тепе́рь секре́тный вопро́с. Как зову́т ва́шу ко́шку?",
+    "en": "Now the security question. What's your cat's name?",
+    "do": "close"
+   },
+   {
+    "id": "bank07",
+    "who": "you",
+    "ru": "У меня́ нет ко́шки.",
+    "en": "I don't have a cat.",
+    "do": "close"
+   },
+   {
+    "id": "bank08",
+    "who": "teller",
+    "ru": "А здесь напи́сано: Бори́с.",
+    "en": "It says here: Boris.",
+    "do": "close"
+   },
+   {
+    "id": "bank09",
+    "who": "you",
+    "ru": "А! Бори́с — э́то ка́ктус.",
+    "en": "Oh! Boris is a cactus.",
+    "do": "close"
+   },
+   {
+    "id": "bank10",
+    "who": "teller",
+    "ru": "Мину́точку. Пишу́: ка́ктус.",
+    "en": "One moment. I'm writing: cactus.",
+    "do": ""
+   },
+   {
+    "id": "bank11",
+    "who": "you",
+    "ru": "Извини́те, э́то до́лго? Я немно́го спешу́.",
+    "en": "Sorry, will this take long? I'm in a bit of a hurry.",
+    "do": ""
+   },
+   {
+    "id": "bank12",
+    "who": "teller",
+    "ru": "Пять мину́т. Вот но́вый код.",
+    "en": "Five minutes. Here's the new PIN.",
+    "do": ""
+   },
+   {
+    "id": "bank13",
+    "who": "you",
+    "ru": "Спаси́бо. Мо́жно ещё снять две ты́сячи?",
+    "en": "Thank you. Can I also take out two thousand?",
+    "do": ""
+   },
+   {
+    "id": "bank14",
+    "who": "teller",
+    "ru": "Да. Кру́пными и́ли ме́лкими?",
+    "en": "Yes. Big bills or small?",
+    "do": ""
+   },
+   {
+    "id": "bank15",
+    "who": "you",
+    "ru": "Ме́лкими, пожа́луйста.",
+    "en": "Small, please.",
+    "do": ""
+   },
+   {
+    "id": "bank16",
+    "who": "teller",
+    "ru": "Пожа́луйста. Приве́т Бори́су!",
+    "en": "Here you are. Say hi to Boris!",
+    "do": "both"
+   }
+  ]
+ },
+ {
+  "id": "vrach",
+  "title": "У врача́",
+  "en": "At the doctor's",
+  "place": "clinic",
+  "time": "day",
+  "lines": [
+   {
+    "id": "vrach00",
+    "who": "doctor",
+    "ru": "Проходи́те, сади́тесь. На что жа́луетесь?",
+    "en": "Come in, have a seat. What's the trouble?",
+    "do": "wide"
+   },
+   {
+    "id": "vrach01",
+    "who": "you",
+    "ru": "Здра́вствуйте. У меня́ боли́т го́рло.",
+    "en": "Hello. My throat hurts.",
+    "do": "sit"
+   },
+   {
+    "id": "vrach02",
+    "who": "doctor",
+    "ru": "Давно́ боли́т?",
+    "en": "Has it hurt for long?",
+    "do": ""
+   },
+   {
+    "id": "vrach03",
+    "who": "you",
+    "ru": "С понеде́льника. И ещё ка́шель.",
+    "en": "Since Monday. And I have a cough too.",
+    "do": ""
+   },
+   {
+    "id": "vrach04",
+    "who": "doctor",
+    "ru": "Температу́ра есть?",
+    "en": "Do you have a fever?",
+    "do": ""
+   },
+   {
+    "id": "vrach05",
+    "who": "you",
+    "ru": "Вчера́ была́. Сего́дня нет.",
+    "en": "I did yesterday. Not today.",
+    "do": ""
+   },
+   {
+    "id": "vrach06",
+    "who": "doctor",
+    "ru": "Что вы принима́ете?",
+    "en": "What are you taking?",
+    "do": ""
+   },
+   {
+    "id": "vrach07",
+    "who": "you",
+    "ru": "То́лько чай с мёдом.",
+    "en": "Just tea with honey.",
+    "do": "close"
+   },
+   {
+    "id": "vrach08",
+    "who": "doctor",
+    "ru": "Хорошо́. Откро́йте рот. Скажи́те «а».",
+    "en": "Good. Open your mouth. Say \"ah\".",
+    "do": ""
+   },
+   {
+    "id": "vrach09",
+    "who": "you",
+    "ru": "А-а-а.",
+    "en": "Aah.",
+    "do": "close"
+   },
+   {
+    "id": "vrach10",
+    "who": "doctor",
+    "ru": "Ещё раз, гро́мче.",
+    "en": "Again, louder.",
+    "do": ""
+   },
+   {
+    "id": "vrach11",
+    "who": "you",
+    "ru": "А-а-а-а!",
+    "en": "Aaaah!",
+    "do": "close"
+   },
+   {
+    "id": "vrach12",
+    "who": "doctor",
+    "ru": "Краси́вый го́лос. Э́то обы́чная просту́да.",
+    "en": "Beautiful voice. It's just a cold.",
+    "do": ""
+   },
+   {
+    "id": "vrach13",
+    "who": "you",
+    "ru": "Мне мо́жно на рабо́ту?",
+    "en": "Can I go to work?",
+    "do": ""
+   },
+   {
+    "id": "vrach14",
+    "who": "doctor",
+    "ru": "Нет. Три дня до́ма. Мно́го пить и мно́го спать.",
+    "en": "No. Three days at home. Drink a lot and sleep a lot.",
+    "do": ""
+   },
+   {
+    "id": "vrach15",
+    "who": "you",
+    "ru": "С удово́льствием!",
+    "en": "With pleasure!",
+    "do": "close"
+   },
+   {
+    "id": "vrach16",
+    "who": "doctor",
+    "ru": "Пить чай. Не во́дку.",
+    "en": "Drink tea. Not vodka.",
+    "do": "close"
+   },
+   {
+    "id": "vrach17",
+    "who": "you",
+    "ru": "Поня́тно. Спаси́бо, до́ктор.",
+    "en": "Got it. Thank you, doctor.",
+    "do": "stand"
+   },
+   {
+    "id": "vrach18",
+    "who": "doctor",
+    "ru": "Выздора́вливайте!",
+    "en": "Get well soon!",
+    "do": "both"
+   }
+  ]
+ },
+ {
+  "id": "bar",
+  "title": "В рю́мочной",
+  "en": "At the bar",
+  "place": "bar",
+  "time": "evening",
+  "lines": [
+   {
+    "id": "bar00",
+    "who": "barman",
+    "ru": "До́брый ве́чер. Что нали́ть?",
+    "en": "Good evening. What can I pour you?",
+    "do": "wide"
+   },
+   {
+    "id": "bar01",
+    "who": "you",
+    "ru": "До́брый ве́чер. А пи́во како́е есть?",
+    "en": "Good evening. What beer do you have?",
+    "do": ""
+   },
+   {
+    "id": "bar02",
+    "who": "barman",
+    "ru": "Холо́дное.",
+    "en": "Cold.",
+    "do": "close"
+   },
+   {
+    "id": "bar03",
+    "who": "you",
+    "ru": "Отли́чно. Тогда́ одно́ холо́дное.",
+    "en": "Perfect. One cold one, then.",
+    "do": ""
+   },
+   {
+    "id": "bar04",
+    "who": "kostya",
+    "ru": "Сосе́д! И ты здесь? Приве́т!",
+    "en": "Neighbor! You're here too? Hi!",
+    "do": "enter"
+   },
+   {
+    "id": "bar05",
+    "who": "you",
+    "ru": "Ко́стя, приве́т! Сади́сь с на́ми.",
+    "en": "Kostya, hi! Come sit with us.",
+    "do": ""
+   },
+   {
+    "id": "bar06",
+    "who": "kostya",
+    "ru": "Я на пять мину́т. За́втра ра́но встава́ть.",
+    "en": "I'm here for five minutes. I have to get up early tomorrow.",
+    "do": ""
+   },
+   {
+    "id": "bar07",
+    "who": "barman",
+    "ru": "Он так говори́т ка́ждый ве́чер.",
+    "en": "He says that every night.",
+    "do": "close"
+   },
+   {
+    "id": "bar08",
+    "who": "you",
+    "ru": "И ско́лько э́то, пять мину́т?",
+    "en": "And how long is five minutes?",
+    "do": ""
+   },
+   {
+    "id": "bar09",
+    "who": "barman",
+    "ru": "Обы́чно до закры́тия.",
+    "en": "Usually until closing.",
+    "do": "close"
+   },
+   {
+    "id": "bar10",
+    "who": "kostya",
+    "ru": "Непра́вда! Оди́н раз я ушёл ра́ньше.",
+    "en": "Not true! One time I left early.",
+    "do": ""
+   },
+   {
+    "id": "bar11",
+    "who": "barman",
+    "ru": "Да. Потому́ что закры́лся в туале́те.",
+    "en": "Yes. Because you locked yourself in the bathroom.",
+    "do": "close"
+   },
+   {
+    "id": "bar12",
+    "who": "you",
+    "ru": "Ко́стя, э́то не «ушёл ра́ньше».",
+    "en": "Kostya, that's not \"left early\".",
+    "do": "close"
+   },
+   {
+    "id": "bar13",
+    "who": "kostya",
+    "ru": "Для меня́ ве́чер ко́нчился ра́ньше.",
+    "en": "For me the evening ended early.",
+    "do": ""
+   },
+   {
+    "id": "bar14",
+    "who": "you",
+    "ru": "Логи́чно. Ну, за встре́чу!",
+    "en": "Makes sense. Well, here's to running into each other!",
+    "do": "both"
+   },
+   {
+    "id": "bar15",
+    "who": "kostya",
+    "ru": "За встре́чу! Ещё пять мину́т.",
+    "en": "To running into each other! Five more minutes.",
+    "do": "both"
+   }
+  ]
+ },
+ {
+  "id": "gosti",
+  "title": "В гостя́х у ба́бы Ни́ны",
+  "en": "Dinner at Baba Nina's",
+  "place": "flat",
+  "time": "evening",
+  "lines": [
+   {
+    "id": "gosti00",
+    "who": "nina",
+    "ru": "Заходи́, заходи́! Хо́лодно на у́лице?",
+    "en": "Come in, come in! Is it cold out?",
+    "do": "wide"
+   },
+   {
+    "id": "gosti01",
+    "who": "you",
+    "ru": "О́чень! Спаси́бо за приглаше́ние.",
+    "en": "Very! Thank you for inviting me.",
+    "do": "enter"
+   },
+   {
+    "id": "gosti02",
+    "who": "nina",
+    "ru": "О́бувь снима́й. Вот та́почки.",
+    "en": "Take your shoes off. Here are some slippers.",
+    "do": ""
+   },
+   {
+    "id": "gosti03",
+    "who": "you",
+    "ru": "Ой, как вку́сно па́хнет! Что э́то?",
+    "en": "Oh, it smells so good! What is it?",
+    "do": ""
+   },
+   {
+    "id": "gosti04",
+    "who": "nina",
+    "ru": "Суп, пирожки́ и сала́т. Чуть-чу́ть.",
+    "en": "Soup, little pies and salad. Just a bit.",
+    "do": ""
+   },
+   {
+    "id": "gosti05",
+    "who": "you",
+    "ru": "Э́то на двои́х?",
+    "en": "This is for two people?",
+    "do": "close"
+   },
+   {
+    "id": "gosti06",
+    "who": "nina",
+    "ru": "Э́то тебе́. Я уже́ е́ла.",
+    "en": "It's for you. I already ate.",
+    "do": "close"
+   },
+   {
+    "id": "gosti07",
+    "who": "you",
+    "ru": "Ну, хорошо́. Прия́тного аппети́та мне!",
+    "en": "Well, all right. Bon appétit to me!",
+    "do": "sit"
+   },
+   {
+    "id": "gosti08",
+    "who": "nina",
+    "ru": "Ну как? То́лько че́стно.",
+    "en": "So? Be honest.",
+    "do": ""
+   },
+   {
+    "id": "gosti09",
+    "who": "you",
+    "ru": "О́чень вку́сно! Лу́чше, чем в рестора́не.",
+    "en": "Delicious! Better than in a restaurant.",
+    "do": ""
+   },
+   {
+    "id": "gosti10",
+    "who": "nina",
+    "ru": "Тогда́ ещё таре́лку.",
+    "en": "Then another plate.",
+    "do": ""
+   },
+   {
+    "id": "gosti11",
+    "who": "you",
+    "ru": "Спаси́бо, я бо́льше не могу́.",
+    "en": "Thank you, I can't eat any more.",
+    "do": "close"
+   },
+   {
+    "id": "gosti12",
+    "who": "nina",
+    "ru": "Что зна́чит «не могу́»? Ма́ленькую.",
+    "en": "What do you mean, \"can't\"? A small one.",
+    "do": "close"
+   },
+   {
+    "id": "gosti13",
+    "who": "you",
+    "ru": "Ла́дно. Но о́чень ма́ленькую.",
+    "en": "Fine. But a very small one.",
+    "do": ""
+   },
+   {
+    "id": "gosti14",
+    "who": "nina",
+    "ru": "Коне́чно. Вот.",
+    "en": "Of course. Here.",
+    "do": ""
+   },
+   {
+    "id": "gosti15",
+    "who": "you",
+    "ru": "Э́то кастрю́ля.",
+    "en": "That's the pot.",
+    "do": "close"
+   },
+   {
+    "id": "gosti16",
+    "who": "nina",
+    "ru": "Ма́ленькая кастрю́ля.",
+    "en": "A small pot.",
+    "do": "close"
+   },
+   {
+    "id": "gosti17",
+    "who": "you",
+    "ru": "Ба́ба Ни́на, вы лу́чшая!",
+    "en": "Baba Nina, you're the best!",
+    "do": ""
+   },
+   {
+    "id": "gosti18",
+    "who": "nina",
+    "ru": "И с собо́й возьмёшь. Не спо́рь.",
+    "en": "And you're taking some home. Don't argue.",
+    "do": "both"
+   }
+  ]
+ }
+]

@@ -227,7 +227,7 @@ export function buildBar(id, W, D, doorX, cfg) {
     panel: bakedMaterial('panel', { map: T.panel('bpanel', [70, 44, 28]), roughness: 0.6 }), bartop: bakedMaterial('bartop', { map: T.planks('bartop', [120, 72, 36]), roughness: 0.25, env: 0.8 }),
     bottles: bakedMaterial('bottles', { map: T.bottles(), roughness: 0.3, env: 0.8 }), felt: bakedMaterial('felt', { map: T.felt(), roughness: 0.95 }), vinyl: bakedMaterial('vinyl', { map: T.vinyl('bvinyl', '#2a1a14'), roughness: 0.5 }) });
   r.mats.planks.uv = 2.2; r.mats.brick.uv = 2.4; r.mats.bottles.uv = 3.0;
-  r.ambient = { L: [0.05, 0.04, 0.034], D: [0.012, 0.013, 0.016] };
+  r.ambient = { L: [0.15, 0.115, 0.09], D: [0.05, 0.05, 0.055] };
   const doorW = cfg.doorW || 1.6; const windows = winsAround(W, doorX, doorW, 0.8, 1.4).filter((_, i) => i % 2 === 0).map(([a, b]) => [a, b, 1.2, 2.2]);
   const views = shell(r, { floor: 'planks', wall: 'brick', front: 'panel', H, doorX, doorW, windows, floorUV: 2.2 });
   r.box(-W / 2, 0, 0, -W / 2 + 0.03, 1.1, D, 'panel', { occ: false }); r.box(-W / 2, 0, D - 0.03, W / 2, 1.1, D, 'panel', { occ: false });
@@ -259,7 +259,7 @@ export function buildBar(id, W, D, doorX, cfg) {
     for (const a of [0.6, 2.6]) { const sx = tx + Math.cos(a) * 0.6, sz = tz + Math.sin(a) * 0.6; stool(r, sx, sz, 0.76, 'vinyl'); L.seats.push({ x: sx, z: sz, yaw: Math.atan2(sx - tx, sz - tz) + 0, h: 0.76, stool: true, table: { x: tx, z: tz } }); } }
   // jukebox + neon beer signs
   { r.box(-W / 2 + 0.5, 0, D - 0.7, -W / 2 + 1.4, 1.5, D - 0.1, 'paintD', { solid: 1.5 }); const g = glowPanel(T.sign('juke', ['JUKEBOX', '3 PLAYS $1'], { bg: '#4a148c', color: '#ffeb3b', glow: '#ff4081', w: 256, h: 128 }), 0.8, 0.6, { k: 1.4 }); place(g, -W / 2 + 0.95, 1.05, D - 0.71, PI); r.add(g); glow.push(g); }
-  for (const [s, c, x, y, z, ry] of [['Kessler Lager', '#ffb300', W / 2 - 0.05, 2.75, (bz0 + bz1) / 2, -PI / 2], ['Old Wabash', '#29b6f6', -W / 2 + 0.06, 2.6, 7.5, PI / 2], ['Cold Beer', '#ff1744', doorX + 2.6, 2.0, 0.08, PI]]) {
+  for (const [s, c, x, y, z, ry] of [['Kessler Lager', '#ffb300', W / 2 - 0.05, 2.75, (bz0 + bz1) / 2, -PI / 2], ['Old Wabash', '#29b6f6', -W / 2 + 0.06, 2.6, 7.5, PI / 2], ['Cold Beer', '#ff1744', doorX + 2.6, 2.0, 0.08, 0]]) {
     const g = glowPanel(T.neon(s, s, c), 1.4, 0.44, { transparent: true, add: true, k: 1.8 }); place(g, x, y, z, ry); r.add(g); glow.push(g); r.light(x + (ry === -PI / 2 ? -0.4 : ry === PI / 2 ? 0.4 : 0), y, z + (ry === PI ? 0.4 : 0), { c: LIN(c), i: 1.6, r: 5 }); }
   // lamps: dim pendants over the bar, wall sconces
   for (let z = bz0 + 0.8; z < bz1; z += 1.9) { lampShade(r, bx0 - 0.1, 2.0, z, 'paintD'); r.light(bx0 - 0.1, 1.98, z, { c: 0xffc890, i: 3.4, r: 6, dir: [0, -1, 0], pow: 1.2, soft: 0.1 }); }
@@ -297,7 +297,7 @@ export function buildHardware(id, W, D, doorX, cfg) {
   const names = ['TOOLS', 'ELECTRICAL', 'PLUMBING', 'FASTENERS', 'PAINT'];
   const ax = [-W / 2 + 3.2, -W / 2 + 6.4, -W / 2 + 9.6, -W / 2 + 12.8, -W / 2 + 16.0];
   ax.forEach((x, i) => { const z0 = 5.0, z1 = D - 5.2; const mat = names[i] === 'PAINT' ? 'paint' : 'goods'; r.box(x - 0.55, 0, z0, x + 0.55, 2.2, z1, mat, { solid: 2.2, uv: 2.6 }); r.box(x - 0.58, 2.2, z0, x + 0.58, 2.25, z1, 'steel');
-    const s = glowPanel(T.sign('aisle' + i, [names[i]], { bg: '#c62828', color: '#fff', w: 256, h: 64 }), 1.2, 0.3, { k: 0.7, side: THREE.DoubleSide }); place(s, x, 3.0, z0 + 0.4); r.add(s); glow.push(s);
+    for (const [dz, ry] of [[-0.01, PI], [0.01, 0]]) { const s = glowPanel(T.sign('aisle' + i, [names[i]], { bg: '#c62828', color: '#fff', w: 256, h: 64 }), 1.2, 0.3, { k: 0.7 }); place(s, x, 3.0, z0 + 0.4 + dz, ry); r.add(s); glow.push(s); }
     L.aisles.push({ x, z0, z1, name: names[i] }); });
   // pegboard wall (left) + lumber/bins along the right wall
   r.box(-W / 2, 0.6, 3.0, -W / 2 + 0.05, 2.6, D - 2.0, 'peg', { occ: false });

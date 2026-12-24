@@ -1,9 +1,9 @@
 // Where people go and whom they run into, on the real map: walls, shops, parked things. No graphics.
 import { spots } from './spots.js';
-const S = 0.35; const A = { x0: 82, z0: -140, x1: 146, z1: -40 }; const NX = Math.round((A.x1 - A.x0) / S); const NZ = Math.round((A.z1 - A.z0) / S); let cost = null;
+const S = 0.35; const A = { x0: 66, z0: -140, x1: 146, z1: 2 }; const NX = Math.round((A.x1 - A.x0) / S); const NZ = Math.round((A.z1 - A.z0) / S); let cost = null;
 /** reads the walls once the rooms exist. doors are left out: people open them */
 export function survey(world, doors) {
-  cost = new Uint8Array(NX * NZ).fill(1); for (let j = 0; j < NZ; j++) for (let i = 0; i < NX; i++) { const x = A.x0 + i * S; const z = A.z0 + j * S; const cross = Math.abs(z + 110) < 7.5 || Math.abs(z + 38.6) < 2; if (x > 104.6 && x < 115.4) cost[j * NX + i] = cross ? 2 : 8; else if (z > -115 && z < -105) cost[j * NX + i] = Math.abs(x - 103.4) < 1.5 ? 1 : 4; }
+  cost = new Uint8Array(NX * NZ).fill(1); for (let j = 0; j < NZ; j++) for (let i = 0; i < NX; i++) { const x = A.x0 + i * S; const z = A.z0 + j * S; const cross = Math.abs(z + 110) < 7.5 || Math.abs(z + 38.6) < 2; if (x > 104.6 && x < 115.4) cost[j * NX + i] = cross ? 2 : 8; else if (z > -115 && z < -105) cost[j * NX + i] = Math.abs(x - 103.4) < 1.5 ? 1 : 4; else if (z > -36 && z < -28) cost[j * NX + i] = Math.abs(x - 103.4) < 1.5 || Math.abs(x - 118.6) < 1.5 ? 1 : 3; }
   const R = 0.27; for (const [x0, z0, x1, z1, top] of world.allColliders()) { if (top !== undefined && top < 0.12) continue; const cx = (x0 + x1) / 2; const cz = (z0 + z1) / 2; if (doors.some((d) => Math.hypot(d.x - cx, d.z - cz) < 0.35 && Math.max(x1 - x0, z1 - z0) < d.w + 0.4)) continue; for (let j = Math.max(0, Math.ceil((z0 - R - A.z0) / S)); j <= Math.min(NZ - 1, (z1 + R - A.z0) / S); j++) for (let i = Math.max(0, Math.ceil((x0 - R - A.x0) / S)); i <= Math.min(NX - 1, (x1 + R - A.x0) / S); i++) cost[j * NX + i] = 0; }
 }
 const open = (i, j) => i >= 0 && j >= 0 && i < NX && j < NZ && cost[j * NX + i];

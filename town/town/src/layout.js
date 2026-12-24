@@ -87,7 +87,8 @@ export const BUILDINGS = [
   { id: 'weller_hardware', name: 'Хозтова́ры', kind: 'hardware', rect: [120, -102, 142, -80], h: 5.2, style: 'brick2', door: { face: 'w', at: -91, w: 2.0 }, enterable: true, sign: 'ХОЗТОВАРЫ', hours: ['07:30', '18:00'] },
   { id: 'rusty_plow', name: 'Рю́мочная', kind: 'bar', rect: [120, -136, 134, -120], h: 4.2, style: 'bar', door: { face: 'w', at: -128, w: 1.6 }, enterable: true, sign: 'РЮМОЧНАЯ', hours: ['11:00', '02:00'] },
   { id: 'community_church', name: 'Храм', kind: 'church', rect: [-88, -142, -70, -120], h: 6.0, style: 'church', door: { face: 's', at: -79, w: 2.2 }, enterable: true, sign: 'ХРАМ', steeple: true, hours: ['08:00', '12:30'] },
-  { id: 'kessler_machine', name: 'Автосе́рвис', kind: 'industrial', rect: [70, -14, 100, 10], h: 6.6, style: 'steelbldg', door: { face: 'n', at: 76, w: 1.2 }, enterable: true, sign: 'АВТОСЕРВИС', hours: ['06:00', '16:30'], rollups: [{ face: 'n', at: 90, w: 4.2, h: 4.2 }] },
+  { id: 'kessler_machine', name: 'Кача́лка', kind: 'gym', rect: [70, -14, 88, 2], h: 4.4, style: 'store', door: { face: 'n', at: 79, w: 1.8 }, enterable: true, sign: 'КАЧАЛКА', hours: ['06:00', '23:00'] },
+  { id: 'pelmennaya', name: 'Пельме́нная', kind: 'food', rect: [122, -22, 138, -6], h: 4.2, style: 'brick', door: { face: 'w', at: -14, w: 1.8 }, enterable: true, sign: 'ПЕЛЬМЕННАЯ', hours: ['08:00', '23:00'] },
   { id: 'bontrager_welding', name: 'Шиномонта́ж', kind: 'industrial', rect: [-104, -12, -82, 6], h: 6.0, style: 'tin', door: { face: 'n', at: -100, w: 1.1 }, enterable: true, sign: 'ШИНОМОНТАЖ', hours: ['07:00', '17:00'], rollups: [{ face: 'n', at: -90, w: 4.4, h: 4.4 }] },
   { id: 'grain_office', name: 'Элева́тор', kind: 'grain', rect: [64, 112, 74, 120], h: 3.2, style: 'tin', door: { face: 'w', at: 116, w: 1.0 }, enterable: true, sign: 'ЭЛЕВАТОР', hours: ['07:00', '16:00'] },
 ];

@@ -10,6 +10,7 @@ window.WEB = true;
   const home = (p, o) => {
     if (p === '/api/modules') return real(new URL('modules.json', window.BASE || document.baseURI));
     if (p === '/api/sim') return real(new URL('sim.json', window.BASE || document.baseURI));
+    if (p === '/api/sim/extras') return real(new URL('town/extras.json', window.BASE || document.baseURI)); // also for the videos: the shops are only built with it
     if (p === '/api/progress') { if (o.method === 'POST') { try { localStorage[KEY] = window.ACCOUNT ? JSON.stringify(window.ACCOUNT.progress(JSON.parse(localStorage[KEY] || '{}'), JSON.parse(o.body))) : o.body; } /* another device's lessons may have arrived meanwhile */ catch { /* storage is off */ } return reply({}); } let had = {}; try { had = JSON.parse(localStorage[KEY] || '{}'); } catch { /* start again */ } return reply(had); }
     if (window.GAME && window.GAME[p.split('?')[0]]) return window.GAME[p.split('?')[0]](o, reply, real);
     return reply({}, p === '/api/heard' ? 200 : 503);

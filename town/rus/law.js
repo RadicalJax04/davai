@@ -1,7 +1,7 @@
 // Shooting people: it can be done, and it costs you. Bodies, hits and falls are the engine's own (core/npcs.js); this is what comes after.
 const AWAY = 15 * 60000; const LIE = 40; const POLICE = 25; const HURT = { head: 100, torso: 50, legs: 30 };
 export class Law {
-  /** o: G, me, st, gun, folk (list, changed in place), crowd, inZombies(), square(), saw(ids, text), said, speak, dasha(), keep, hud, home(), where(p), disarm() */
+  /** o: G, me, st, gun, folk (list, changed in place), crowd, inZombies(), square(), saw(ids, text), said, speak, keep, hud, home(), where(p), disarm() */
   constructor(o) {
     Object.assign(this, o); this.wanted = 0; this.kills = 0; this.lying = []; this.gone = []; this.busy = false; this.st.dead ||= {};
     const now = Date.now(); for (const [id, back] of Object.entries(this.st.dead)) { const p = this.folk.find((q) => q.id === id); if (p && back > now) { this.leave(p); this.hide(p.npc, true); this.gone.push({ p, back }); } else delete this.st.dead[id]; }
@@ -13,7 +13,7 @@ export class Law {
   /** a shot along o, d: does it hit somebody before it hits a wall? */
   hit(o, d, far) {
     if (this.inZombies()) return false; let best = null; let who = null;
-    for (const n of this.G.npcs.list()) { if (!n.visible || !n.root.visible || !n.alive) continue; const p = this.folk.find((q) => q.npc === n); const from = p?.seat ? o.clone().setY(o.y + 0.42) : o; const h = n.rayHit(from, d); if (h && h.t < far && (!best || h.t < best.t)) { best = h; who = n; } }
+    for (const n of this.G.npcs.list()) { if (!n.visible || !n.root.visible || !n.alive) continue; const p = this.folk.find((q) => q.npc === n); const from = (p || this.extra?.(n))?.seat ? o.clone().setY(o.y + 0.42) : o; const h = n.rayHit(from, d); if (h && h.t < far && (!best || h.t < best.t)) { best = h; who = n; } }
     if (!who) return false; const p = this.folk.find((q) => q.npc === who); who.damage(HURT[best.part] || 50, { source: 'player', dir: d, part: best.part }); this.scare();
     if (who.alive && p) { this.saw([p.id], 'The user shot you with a pistol. You are hurt and frightened.'); this.run(p); }
     return true;
@@ -27,7 +27,7 @@ export class Law {
       const at = this.where(p); const ids = this.folk.filter((q) => q !== p && !q.fairy).map((q) => q.id); const saw = this.folk.filter((q) => q !== p && (q.fairy || Math.hypot(q.x - p.x, q.z - p.z) < 25)).map((q) => q.id); this.leave(p); const back = Date.now() + AWAY; this.gone.push({ p, back }); this.st.dead[id] = back; this.keep();
       this.saw(saw, `You watched the user shoot ${p.name} dead ${at}. You are horrified, and afraid of the user.`); this.saw(ids.filter((q) => !saw.includes(q)), `Everyone is saying that the user, the new neighbour, shot ${p.name} dead ${at}.`);
     } else { const all = this.folk.filter((q) => q.fairy || Math.hypot(q.x - this.me.x, q.z - this.me.z) < 25).map((q) => q.id); this.saw(all, 'You watched the user shoot a passer-by dead in the street. You are horrified, and afraid of the user.'); }
-    const d = this.dasha(); this.said(`<small>${d.name}</small><div class="ru" lang="ru">Что ты де́лаешь?! Сейча́с прие́дет поли́ция!</div><div>What are you doing?! The police are on their way!</div>`, 7); d.talk = 2; this.speak('Что ты де́лаешь?! Сейча́с прие́дет поли́ция!', d);
+    this.said('<div>Somebody has called the police. They are on their way!</div>', 7);
   }
   siren(v) { const c = this.ac(); if (!c) return; const o = c.createOscillator(); const g = c.createGain(); const t = c.currentTime; const vol = v * (globalThis.gameVolume?.gain ?? 1); o.type = 'triangle'; o.frequency.setValueAtTime(620, t); o.frequency.linearRampToValueAtTime(1150, t + 0.9); o.frequency.linearRampToValueAtTime(620, t + 1.8); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + 0.2); g.gain.linearRampToValueAtTime(0, t + 1.85); o.connect(g).connect(c.destination); o.start(t); o.stop(t + 1.9); }
   tick(dt) {

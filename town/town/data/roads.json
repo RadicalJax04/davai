@@ -4398,21 +4398,21 @@
   },
   {
    "placeId": "kessler_machine",
-   "name": "Kessler Machine & Tool (CNC shop)",
-   "kind": "industrial",
+   "name": "Gym",
+   "kind": "gym",
    "enterable": true,
-   "x": 76,
+   "x": 79,
    "z": -15.3,
    "door": {
-    "x": 76,
+    "x": 79,
     "z": -14,
     "yaw": 0,
-    "w": 1.2,
+    "w": 1.8,
     "face": "n"
    },
    "hours": [
     "06:00",
-    "16:30"
+    "23:00"
    ],
    "sidewalkNode": "w113"
   },
@@ -4918,6 +4918,26 @@
     "face": "s"
    },
    "sidewalkNode": "w143"
+  },
+  {
+   "placeId": "pelmennaya",
+   "name": "Dumpling restaurant",
+   "kind": "food",
+   "enterable": true,
+   "x": 120.7,
+   "z": -14,
+   "door": {
+    "x": 122,
+    "z": -14,
+    "yaw": 1.57,
+    "w": 1.8,
+    "face": "w"
+   },
+   "hours": [
+    "08:00",
+    "23:00"
+   ],
+   "sidewalkNode": "w25"
   }
  ],
  "propertyLinks": [
@@ -5086,24 +5106,24 @@
   },
   {
    "id": "kessler_machine",
-   "name": "Kessler Machine & Tool (CNC shop)",
-   "kind": "industrial",
+   "name": "Gym",
+   "kind": "gym",
    "rect": [
     70,
     -14,
-    100,
-    10
+    88,
+    2
    ],
-   "h": 6.6,
+   "h": 4.4,
    "door": {
     "face": "n",
-    "at": 76,
-    "w": 1.2
+    "at": 79,
+    "w": 1.8
    },
    "enterable": true,
    "hours": [
     "06:00",
-    "16:30"
+    "23:00"
    ]
   },
   {
@@ -5148,6 +5168,28 @@
    "hours": [
     "07:00",
     "16:00"
+   ]
+  },
+  {
+   "id": "pelmennaya",
+   "name": "Dumpling restaurant",
+   "kind": "food",
+   "rect": [
+    122,
+    -22,
+    138,
+    -6
+   ],
+   "h": 4.2,
+   "door": {
+    "face": "w",
+    "at": -14,
+    "w": 1.8
+   },
+   "enterable": true,
+   "hours": [
+    "08:00",
+    "23:00"
    ]
   }
  ],

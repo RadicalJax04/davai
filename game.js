@@ -20,8 +20,9 @@
   }
   // Unlocked with a key: the real people (live.js) instead of the recorded lines.
   const level = () => { let P = {}; try { P = JSON.parse(localStorage['davai.progress'] || '{}'); } catch { /* new here */ } const n = new Set(Object.keys(P.done || {}).map((k) => k.split('.')[0])).size; return `${n < 8 ? 'A0 to A1' : n < 15 ? 'A1' : n < 22 ? 'A1 to A2' : 'A2'}; units begun: ${n}`; };
-  const live = () => (live.p ||= (window.OPEN || Promise.resolve(null)).then(async (o) => (o?.key ? window.LIVE(o, (await sim()).items, level) : null)));
-  window.OPEN?.then((o) => { const n = document.getElementById?.('webnote'); if (o?.key && n) n.textContent = 'Everyone here has a life of their own and remembers you. They talk to each other too, and about you. Hold T and talk to whoever is closest, or press Enter to type, in Russian or English. The first time you talk, your browser fetches 250 MB to understand speech. Dasha is the fairy by your head: ask her to coach you, or send her to ask someone something.'; });
+  const seeds = () => (seeds.p ||= fetch(new URL('town/extras.json', base)).then((r) => r.json())); const said = () => (said.p ||= fetch(new URL('town/say/index.json', base)).then((r) => r.json()).catch(() => ({}))); // the shops' customers, and what they were recorded saying
+  const live = () => (live.p ||= (window.OPEN || Promise.resolve(null)).then(async (o) => (o?.key ? window.LIVE(o, (await sim()).items, level, await seeds()) : null)));
+  window.OPEN?.then((o) => { const n = document.getElementById?.('webnote'); if (o?.key && n) n.textContent = 'Everyone here has a life of their own and remembers you. They talk to each other too, and about you. Hold T and talk to whoever is closest, or press Enter to type, in Russian or English. The first time you talk, your browser fetches 250 MB to understand speech. Dasha is a fairy who stays away until you press Q: then she comes to coach you, or goes to ask someone something for you.'; });
   const failed = (reply, e) => reply({ error: e.message }, 502);
   const stream = (l, b) => new Response(new ReadableStream({ async start(c) { const line = (x) => c.enqueue(new TextEncoder().encode(JSON.stringify(x) + '\n')); try { line(await l.talk(b, (ru) => line({ early: true, ru }))); } catch (e) { line({ error: e.message }); } c.close(); } }));
   // New lines have no recording, so the browser's own Russian voice reads them, if it has one.
@@ -41,9 +42,9 @@
   window.GAME = {
     '/api/engine': (o, reply) => { if (window.Worker) had().then((y) => { if (y) toEar({}); }); return reply({ ok: true, voice: true }); }, // fetched before: get it ready now
     '/api/sim/saw': async (o, reply) => { (await live())?.saw(body(o)); return reply({ ok: true }); },
-    '/api/sim/talk': async (o, reply) => { const l = await live(); return l ? stream(l, body(o)) : reply(await answer(body(o))); },
+    '/api/sim/talk': async (o, reply) => { const l = await live(); const b = body(o); return l ? stream(l, b) : reply(await answer(b.extra ? { ...b, who: b.extra.id } : b)); },
     '/api/sim/between': async (o, reply) => { const b = body(o); const l = await live(); if (l) return l.between(b).then(reply, (e) => failed(reply, e)); return reply({ ...(await answer({ who: b.who === 'dasha' ? 'fairy' : b.who, text: '' })), done: (b.line || 0) + 1 >= (b.last || 4) }); },
     '/api/stt': (o, reply) => heard(o, reply, false), '/api/stt-both': (o, reply) => heard(o, reply, true),
-    '/api/tts': async (o, reply, real) => { const b = body(o); const c = await course(); const who = c.d.audio[`${b.who}|${plain(b.text)}`] ? b.who : AS[b.who] || b.who; const f = c.d.audio[`${who}|${plain(b.text)}`]; if (f) return real(new URL('audio/' + f, base)); return (await live()) && (await aloud(b.text, b.who)) ? quiet() : reply({}, 503); },
+    '/api/tts': async (o, reply, real) => { const b = body(o); const c = await course(); const who = c.d.audio[`${b.who}|${plain(b.text)}`] ? b.who : AS[b.who] || b.who; const f = c.d.audio[`${who}|${plain(b.text)}`]; if (f) return real(new URL('audio/' + f, base)); const S = await said(); const t = plain(b.text); const g = S[`${b.who}|${t}`] || S[`${/^(x([1-6])|g[125])$/.test(b.who) ? 'xm' : 'xf'}|${t}`] || S[`x|${t}`]; if (g) return real(new URL('town/say/' + g, base)); return (await live()) && (await aloud(b.text, b.who)) ? quiet() : reply({}, 503); },
   };
 }

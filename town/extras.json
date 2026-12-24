@@ -1,0 +1,9438 @@
+{
+"scenes": [
+{
+"id": "cafe-c01",
+"place": "cafe",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "До́брый день! Мне как всегда́, пожа́луйста.",
+"en": "Good afternoon! The usual, please."
+},
+{
+"w": 1,
+"ru": "А как всегда́ э́то как? Я вас пе́рвый раз ви́жу.",
+"en": "And what's the usual? I've never seen you before."
+},
+{
+"w": 0,
+"ru": "Я зна́ю. Я тут пе́рвый раз.",
+"en": "I know. It's my first time here."
+},
+{
+"w": 1,
+"ru": "Поня́тно. Тогда́ что бу́дете?",
+"en": "I see. So what will you have?"
+},
+{
+"w": 0,
+"ru": "Большо́й ко́фе без са́хара. И запо́мните меня́, пожа́луйста.",
+"en": "A large coffee, no sugar. And remember me, please."
+},
+{
+"w": 1,
+"ru": "Запо́мню. С вас две́сти рубле́й.",
+"en": "I will. That's two hundred rubles."
+},
+{
+"w": 0,
+"ru": "Вот, держи́те. Всю жизнь мечта́л так сказа́ть.",
+"en": "Here you go. I've dreamed of saying that all my life."
+},
+{
+"w": 1,
+"ru": "Тогда́ до за́втра. Вам как всегда́?",
+"en": "See you tomorrow, then. The usual?"
+},
+{
+"w": 0,
+"ru": "Как всегда́!",
+"en": "The usual!"
+}
+]
+},
+{
+"id": "cafe-c02",
+"place": "cafe",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте! У вас есть ко́фе без кофеи́на?",
+"en": "Hello! Do you have decaf coffee?"
+},
+{
+"w": 1,
+"ru": "К сожале́нию, нет. То́лько норма́льный.",
+"en": "Unfortunately not. Only the normal kind."
+},
+{
+"w": 0,
+"ru": "Пло́хо. Я от ко́фе не сплю.",
+"en": "That's bad. Coffee keeps me awake."
+},
+{
+"w": 1,
+"ru": "А во ско́лько вы ложи́тесь?",
+"en": "What time do you go to bed?"
+},
+{
+"w": 0,
+"ru": "В де́сять. Но в семь у меня́ рабо́та.",
+"en": "At ten. But I have work at seven."
+},
+{
+"w": 1,
+"ru": "Так сейча́с то́лько четы́ре. До десяти́ всё пройдёт.",
+"en": "But it's only four now. It'll wear off by ten."
+},
+{
+"w": 0,
+"ru": "Вы не по́няли. В семь ве́чера. Я ночно́й охра́нник.",
+"en": "You don't understand. Seven in the evening. I'm a night guard."
+},
+{
+"w": 1,
+"ru": "Тогда́ вам двойно́й.",
+"en": "Then you need a double."
+},
+{
+"w": 0,
+"ru": "Дава́йте. Но е́сли что, вы винова́ты.",
+"en": "Go on, then. But if anything happens, it's your fault."
+}
+]
+},
+{
+"id": "cafe-c03",
+"place": "cafe",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Извини́те, мо́жно ещё оди́н ко́фе?",
+"en": "Excuse me, can I have another coffee?"
+},
+{
+"w": 1,
+"ru": "Коне́чно. Так бы́стро вы́пили?",
+"en": "Of course. You drank it that fast?"
+},
+{
+"w": 0,
+"ru": "Нет, я его́ проли́л. На но́утбук.",
+"en": "No, I spilled it. On a laptop."
+},
+{
+"w": 1,
+"ru": "Чёрт. Ва́шему но́утбуку коне́ц?",
+"en": "Damn. Is your laptop dead?"
+},
+{
+"w": 0,
+"ru": "Э́то не мой но́утбук. Э́то де́вушки за сосе́дним столо́м.",
+"en": "It's not my laptop. It belongs to the girl at the next table."
+},
+{
+"w": 1,
+"ru": "И что она́ говори́т?",
+"en": "And what does she say?"
+},
+{
+"w": 0,
+"ru": "Пока́ ничего́. Она́ в туале́те.",
+"en": "Nothing yet. She's in the toilet."
+},
+{
+"w": 1,
+"ru": "Тогда́ вам ко́фе с собо́й?",
+"en": "So, a coffee to go, then?"
+},
+{
+"w": 0,
+"ru": "Нет, я че́стный. Два ко́фе и медови́к, пожа́луйста.",
+"en": "No, I'm honest. Two coffees and a honey cake, please."
+}
+]
+},
+{
+"id": "cafe-c04",
+"place": "cafe",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Приве́т! Мне ко́фе. И всё, я на дие́те.",
+"en": "Hi! A coffee for me. That's all, I'm on a diet."
+},
+{
+"w": 1,
+"ru": "Хорошо́. А медови́к све́жий, то́лько у́тром привезли́.",
+"en": "All right. The honey cake is fresh, though. It came this morning."
+},
+{
+"w": 0,
+"ru": "Не на́до так. Я уже́ три дня держу́сь.",
+"en": "Don't do that. I've held out for three days."
+},
+{
+"w": 1,
+"ru": "Молоде́ц! Тогда́ то́лько ко́фе.",
+"en": "Well done! Just the coffee, then."
+},
+{
+"w": 0,
+"ru": "А ма́ленький кусо́к есть?",
+"en": "Is there a small piece?"
+},
+{
+"w": 1,
+"ru": "Есть ма́ленький и есть большо́й. Цена́ одна́.",
+"en": "There's a small one and a big one. Same price."
+},
+{
+"w": 0,
+"ru": "Одна́ цена́? Тогда́ глу́по брать ма́ленький.",
+"en": "The same price? Then it's silly to take the small one."
+},
+{
+"w": 1,
+"ru": "О́чень глу́по. А дие́та?",
+"en": "Very silly. And the diet?"
+},
+{
+"w": 0,
+"ru": "Дие́та с понеде́льника. Дава́йте большо́й.",
+"en": "The diet starts Monday. Give me the big one."
+}
+]
+},
+{
+"id": "cafe-c05",
+"place": "cafe",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Капучи́но, пожа́луйста. Ско́лько с меня́?",
+"en": "A cappuccino, please. How much is it?"
+},
+{
+"w": 1,
+"ru": "Две́сти пятьдеся́т рубле́й. Ка́ртой?",
+"en": "Two hundred and fifty rubles. By card?"
+},
+{
+"w": 0,
+"ru": "Телефо́ном. Блин, телефо́н сел.",
+"en": "By phone. Damn, my phone's dead."
+},
+{
+"w": 1,
+"ru": "Ничего́ стра́шного. За́втра заплати́те.",
+"en": "No problem. Pay tomorrow."
+},
+{
+"w": 0,
+"ru": "Вы мне ве́рите? Вы же меня́ не зна́ете!",
+"en": "You trust me? But you don't know me!"
+},
+{
+"w": 1,
+"ru": "Зна́ю. Вы живёте этажо́м вы́ше и поёте в ду́ше.",
+"en": "I do. You live above me and sing in the shower."
+},
+{
+"w": 0,
+"ru": "О го́споди. И как?",
+"en": "Oh God. And how is it?"
+},
+{
+"w": 1,
+"ru": "Ко́фе за мой счёт, е́сли за́втра бу́дет тишина́.",
+"en": "Coffee's on me if it's quiet tomorrow."
+}
+]
+},
+{
+"id": "cafe-c06",
+"place": "cafe",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Оди́н капучи́но с собо́й, пожа́луйста.",
+"en": "One cappuccino to go, please."
+},
+{
+"w": 1,
+"ru": "Коне́чно. Как вас зову́т? Я напишу́ на стака́не.",
+"en": "Of course. What's your name? I'll write it on the cup."
+},
+{
+"w": 0,
+"ru": "А заче́м? Я же тут одна́.",
+"en": "What for? I'm the only one here."
+},
+{
+"w": 1,
+"ru": "Тако́е пра́вило. Нача́льник лю́бит имена́.",
+"en": "It's the rule. The boss likes names."
+},
+{
+"w": 0,
+"ru": "Хорошо́. Тогда́ пиши́те: Сне́жная короле́ва.",
+"en": "All right. Then write: the Snow Queen."
+},
+{
+"w": 1,
+"ru": "Гото́во. Капучи́но для Сне́жной короле́вы!",
+"en": "Ready. Cappuccino for the Snow Queen!"
+},
+{
+"w": 0,
+"ru": "Заче́м вы кричи́те? Я стою́ пе́ред ва́ми.",
+"en": "Why are you shouting? I'm standing in front of you."
+},
+{
+"w": 1,
+"ru": "Извини́те. Э́то то́же пра́вило.",
+"en": "Sorry. That's a rule too."
+}
+]
+},
+{
+"id": "cafe-c07",
+"place": "cafe",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте. У меня́ тут свида́ние. Я о́чень волну́юсь.",
+"en": "Hello. I have a date here. I'm very nervous."
+},
+{
+"w": 1,
+"ru": "Споко́йно. Всё бу́дет хорошо́. Она́ уже́ здесь?",
+"en": "Easy. Everything will be fine. Is she here already?"
+},
+{
+"w": 0,
+"ru": "Нет, ещё ра́но. Она́ придёт че́рез полчаса́.",
+"en": "No, it's still early. She'll come in half an hour."
+},
+{
+"w": 1,
+"ru": "А как она́ вы́глядит?",
+"en": "What does she look like?"
+},
+{
+"w": 0,
+"ru": "Тёмные во́лосы, кра́сный шарф.",
+"en": "Dark hair, red scarf."
+},
+{
+"w": 1,
+"ru": "Она́ сиди́т у окна́ уже́ час. То́же о́чень волну́ется.",
+"en": "She's been sitting by the window for an hour. She's very nervous too."
+},
+{
+"w": 0,
+"ru": "Чёрт. И что мне де́лать?",
+"en": "Damn. What should I do?"
+},
+{
+"w": 1,
+"ru": "Возьми́те медови́к и две ви́лки. И иди́те.",
+"en": "Take a honey cake and two forks. And go."
+},
+{
+"w": 0,
+"ru": "Спаси́бо. Е́сли что, я верну́сь за ко́фе.",
+"en": "Thanks. If anything goes wrong, I'll be back for coffee."
+}
+]
+},
+{
+"id": "cafe-c08",
+"place": "cafe",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"ages": [
+"o"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Молодо́й челове́к, а что тако́е капучи́но?",
+"en": "Young man, what is a cappuccino?"
+},
+{
+"w": 1,
+"ru": "Э́то ко́фе с молоко́м и с пе́нкой.",
+"en": "It's coffee with milk and foam."
+},
+{
+"w": 0,
+"ru": "С пе́нкой? Я в де́тстве пе́нку ненави́дела.",
+"en": "With skin on the milk? I hated that as a child."
+},
+{
+"w": 1,
+"ru": "Э́то друга́я пе́нка. Она́ лёгкая, как снег.",
+"en": "This is different. It's light, like snow."
+},
+{
+"w": 0,
+"ru": "И ско́лько сто́ит ваш снег?",
+"en": "And how much does your snow cost?"
+},
+{
+"w": 1,
+"ru": "Две́сти пятьдеся́т рубле́й.",
+"en": "Two hundred and fifty rubles."
+},
+{
+"w": 0,
+"ru": "Ничего́ себе́! На у́лице снег беспла́тно.",
+"en": "Wow! Outside, snow is free."
+},
+{
+"w": 1,
+"ru": "Попро́буйте. Не понра́вится, де́ньги верну́.",
+"en": "Try it. If you don't like it, I'll give you your money back."
+},
+{
+"w": 0,
+"ru": "М-м. Ла́дно. Да́йте ещё оди́н, для сосе́дки.",
+"en": "Mm. All right. Give me one more, for my neighbor."
+}
+]
+},
+{
+"id": "cafe-c09",
+"place": "cafe",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Извини́те, но у меня́ холо́дный ко́фе!",
+"en": "Excuse me, but my coffee is cold!"
+},
+{
+"w": 1,
+"ru": "Стра́нно. Когда́ вы его́ взя́ли?",
+"en": "That's strange. When did you get it?"
+},
+{
+"w": 0,
+"ru": "То́лько что. Ну, я ещё поговори́л по телефо́ну.",
+"en": "Just now. Well, I did talk on the phone too."
+},
+{
+"w": 1,
+"ru": "До́лго говори́ли?",
+"en": "Did you talk for long?"
+},
+{
+"w": 0,
+"ru": "Нет. Мину́т пять. Э́то была́ ма́ма.",
+"en": "No. About five minutes. It was my mom."
+},
+{
+"w": 1,
+"ru": "Вы пришли́ в де́вять. Сейча́с почти́ оди́ннадцать.",
+"en": "You came at nine. It's almost eleven now."
+},
+{
+"w": 0,
+"ru": "Пра́вда? Вот почему́ она́ уже́ обе́д пригото́вила.",
+"en": "Really? No wonder she's already made lunch."
+},
+{
+"w": 1,
+"ru": "Дава́йте я сде́лаю но́вый. А телефо́н убери́те.",
+"en": "Let me make you a new one. But put the phone away."
+},
+{
+"w": 0,
+"ru": "Спаси́бо. Ой, опя́ть ма́ма звони́т.",
+"en": "Thanks. Oh, Mom's calling again."
+}
+]
+},
+{
+"id": "cafe-c10",
+"place": "cafe",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Скажи́те, пожа́луйста, како́й у вас паро́ль от вайфа́я?",
+"en": "Excuse me, what's your wifi password?"
+},
+{
+"w": 1,
+"ru": "Снача́ла купи́те ко́фе.",
+"en": "First buy a coffee."
+},
+{
+"w": 0,
+"ru": "А, поня́тно. Хорошо́. Оди́н ко́фе, пожа́луйста.",
+"en": "Ah, I see. Okay. One coffee, please."
+},
+{
+"w": 1,
+"ru": "Две́сти рубле́й. Вот ваш ко́фе.",
+"en": "Two hundred rubles. Here's your coffee."
+},
+{
+"w": 0,
+"ru": "Спаси́бо. Так како́й паро́ль?",
+"en": "Thanks. So what's the password?"
+},
+{
+"w": 1,
+"ru": "Снача́ла купи́те ко́фе.",
+"en": "First buy a coffee."
+},
+{
+"w": 0,
+"ru": "Вы что, издева́етесь? Я уже́ купи́ла!",
+"en": "Are you kidding me? I already bought one!"
+},
+{
+"w": 1,
+"ru": "Э́то и есть паро́ль. Всё вме́сте, с ма́ленькой бу́квы.",
+"en": "That is the password. All one word, lower case."
+},
+{
+"w": 0,
+"ru": "О го́споди. А ко́фе я да́же не люблю́.",
+"en": "Oh God. And I don't even like coffee."
+}
+]
+},
+{
+"id": "cafe-c11",
+"place": "cafe",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "До́брое у́тро! Мне шесть ко́фе с собо́й.",
+"en": "Good morning! Six coffees to go."
+},
+{
+"w": 1,
+"ru": "Ого́! Все одина́ковые?",
+"en": "Wow! All the same?"
+},
+{
+"w": 0,
+"ru": "Нет, все ра́зные. Нача́льник сказа́л, а я забы́л.",
+"en": "No, all different. My boss told me, but I forgot."
+},
+{
+"w": 1,
+"ru": "Позвони́те и спроси́те.",
+"en": "Call and ask."
+},
+{
+"w": 0,
+"ru": "Не могу́. Я там пе́рвый день рабо́таю.",
+"en": "I can't. It's my first day there."
+},
+{
+"w": 1,
+"ru": "Поня́тно. Тогда́ шесть капучи́но. Капучи́но все лю́бят.",
+"en": "I see. Six cappuccinos, then. Everybody loves cappuccino."
+},
+{
+"w": 0,
+"ru": "А е́сли кто́-то не пьёт молоко́?",
+"en": "What if someone doesn't drink milk?"
+},
+{
+"w": 1,
+"ru": "Возьми́те медови́к. С медовико́м вас не уво́лят.",
+"en": "Take a honey cake. They won't fire you with honey cake."
+},
+{
+"w": 0,
+"ru": "Ге́ний! Дава́йте це́лый торт.",
+"en": "Genius! Give me a whole cake."
+}
+]
+},
+{
+"id": "cafe-c12",
+"place": "cafe",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"ages": [
+"o"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте, молодо́й челове́к. Вы сего́дня е́ли?",
+"en": "Hello, young man. Have you eaten today?"
+},
+{
+"w": 1,
+"ru": "Мам, я на рабо́те. Что ты бу́дешь?",
+"en": "Mom, I'm at work. What will you have?"
+},
+{
+"w": 0,
+"ru": "Мне ко́фе. И отве́т на вопро́с.",
+"en": "A coffee. And an answer to my question."
+},
+{
+"w": 1,
+"ru": "Ел. Медови́к. С тебя́ две́сти рубле́й.",
+"en": "I have. Honey cake. That'll be two hundred rubles."
+},
+{
+"w": 0,
+"ru": "С ма́мы де́ньги? Я тебя́ два́дцать лет корми́ла!",
+"en": "Money from your mother? I fed you for twenty years!"
+},
+{
+"w": 1,
+"ru": "Ла́дно, ла́дно. Беспла́тно. То́лько не кричи́.",
+"en": "Okay, okay. It's free. Just don't shout."
+},
+{
+"w": 0,
+"ru": "Вот. Тут суп. И ша́пку наде́нь, на у́лице хо́лодно.",
+"en": "Here. There's soup. And put a hat on, it's cold outside."
+},
+{
+"w": 1,
+"ru": "Мам, я же внутри́!",
+"en": "Mom, I'm inside!"
+},
+{
+"w": 0,
+"ru": "А дверь открыва́ется. До ве́чера, Лёшенька!",
+"en": "But the door opens. See you tonight, Lyosha dear!"
+}
+]
+},
+{
+"id": "cafe-t01",
+"place": "cafe",
+"kind": "table",
+"cast": [
+"f",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ну, расска́зывай! Как твой но́вый па́рень?",
+"en": "Well, tell me! How's your new boyfriend?"
+},
+{
+"w": 1,
+"ru": "Он прекра́сный. До́брый, у́мный, гото́вит.",
+"en": "He's wonderful. Kind, smart, he cooks."
+},
+{
+"w": 0,
+"ru": "Гото́вит? Сам?",
+"en": "He cooks? Himself?"
+},
+{
+"w": 1,
+"ru": "Ну, он говори́т, что сам.",
+"en": "Well, he says he does."
+},
+{
+"w": 0,
+"ru": "Подожди́. А ты была́ у него́ до́ма?",
+"en": "Wait. Have you been to his place?"
+},
+{
+"w": 1,
+"ru": "Была́. Там о́чень чи́сто. И цветы́ на окне́.",
+"en": "I have. It's very clean. And there are flowers in the window."
+},
+{
+"w": 0,
+"ru": "Чи́сто, цветы́ и суп. Он живёт с ма́мой?",
+"en": "Clean, flowers and soup. Does he live with his mom?"
+},
+{
+"w": 1,
+"ru": "Нет! Э́то ма́ма живёт с ним.",
+"en": "No! His mom lives with him."
+},
+{
+"w": 0,
+"ru": "А кака́я ра́зница?",
+"en": "What's the difference?"
+},
+{
+"w": 1,
+"ru": "Он говори́т, что больша́я.",
+"en": "He says it's a big one."
+},
+{
+"w": 0,
+"ru": "И ско́лько ему́ лет?",
+"en": "And how old is he?"
+},
+{
+"w": 1,
+"ru": "Со́рок два. Но зна́ешь, суп о́чень вку́сный.",
+"en": "Forty-two. But you know, the soup is really good."
+},
+{
+"w": 0,
+"ru": "Тогда́ выходи́ за́муж за ма́му.",
+"en": "Then marry the mom."
+}
+]
+},
+{
+"id": "cafe-t02",
+"place": "cafe",
+"kind": "table",
+"cast": [
+"m",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Я реши́л. Я уво́люсь и куплю́ пчёл.",
+"en": "I've decided. I'll quit my job and buy bees."
+},
+{
+"w": 1,
+"ru": "Кого́ ты ку́пишь?",
+"en": "You'll buy what?"
+},
+{
+"w": 0,
+"ru": "Пчёл. Бу́ду жить в дере́вне и продава́ть мёд.",
+"en": "Bees. I'll live in the country and sell honey."
+},
+{
+"w": 1,
+"ru": "Ты в дере́вне был оди́н раз. Ты пла́кал.",
+"en": "You've been to the country once. You cried."
+},
+{
+"w": 0,
+"ru": "Там не рабо́тал интерне́т.",
+"en": "The internet didn't work there."
+},
+{
+"w": 1,
+"ru": "Он там и сейча́с не рабо́тает. А пчёлы, ме́жду про́чим, куса́ются.",
+"en": "It still doesn't. And bees sting, by the way."
+},
+{
+"w": 0,
+"ru": "Мои́ не бу́дут. Мы бу́дем друзья́ми.",
+"en": "Mine won't. We'll be friends."
+},
+{
+"w": 1,
+"ru": "А е́сли у тебя́ аллерги́я?",
+"en": "What if you're allergic?"
+},
+{
+"w": 0,
+"ru": "Нет у меня́ аллерги́и. По-мо́ему.",
+"en": "I'm not allergic. I think."
+},
+{
+"w": 1,
+"ru": "Когда́ тебя́ после́дний раз куса́ла пчела́?",
+"en": "When did a bee last sting you?"
+},
+{
+"w": 0,
+"ru": "Никогда́. Э́то хоро́ший знак.",
+"en": "Never. That's a good sign."
+},
+{
+"w": 1,
+"ru": "Ешь медови́к. И в понеде́льник иди́ на рабо́ту.",
+"en": "Eat your honey cake. And go to work on Monday."
+},
+{
+"w": 0,
+"ru": "Ла́дно. Но медови́к был бы вкусне́е с мои́м мёдом.",
+"en": "Fine. But the cake would taste better with my honey."
+}
+]
+},
+{
+"id": "cafe-t03",
+"place": "cafe",
+"kind": "table",
+"cast": [
+"m",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Поздра́вь меня́. Я купи́л маши́ну!",
+"en": "Congratulate me. I bought a car!"
+},
+{
+"w": 1,
+"ru": "Да ла́дно! Каку́ю?",
+"en": "No way! What kind?"
+},
+{
+"w": 0,
+"ru": "Си́нюю.",
+"en": "A blue one."
+},
+{
+"w": 1,
+"ru": "Я не про цвет. Она́ но́вая?",
+"en": "I don't mean the color. Is it new?"
+},
+{
+"w": 0,
+"ru": "Для меня́ но́вая. Ей два́дцать лет.",
+"en": "New to me. It's twenty years old."
+},
+{
+"w": 1,
+"ru": "И как она́ е́здит?",
+"en": "And how does it drive?"
+},
+{
+"w": 0,
+"ru": "Пока́ не зна́ю. Она́ не заво́дится.",
+"en": "I don't know yet. It won't start."
+},
+{
+"w": 1,
+"ru": "Подожди́. Ты купи́л маши́ну, кото́рая не заво́дится?",
+"en": "Wait. You bought a car that won't start?"
+},
+{
+"w": 0,
+"ru": "Зато́ дёшево. И ра́дио рабо́тает.",
+"en": "But it was cheap. And the radio works."
+},
+{
+"w": 1,
+"ru": "И что ты де́лаешь? Сиди́шь и слу́шаешь ра́дио?",
+"en": "So what do you do? Sit there and listen to the radio?"
+},
+{
+"w": 0,
+"ru": "Ка́ждый ве́чер. Жена́ ду́мает, что я на рабо́те.",
+"en": "Every evening. My wife thinks I'm at work."
+},
+{
+"w": 1,
+"ru": "Слу́шай, а там есть второ́е ме́сто?",
+"en": "Listen, is there a second seat?"
+},
+{
+"w": 0,
+"ru": "Есть. Приноси́ чай.",
+"en": "There is. Bring tea."
+}
+]
+},
+{
+"id": "cafe-t04",
+"place": "cafe",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ты сказа́л, что не хо́чешь торт.",
+"en": "You said you didn't want cake."
+},
+{
+"w": 1,
+"ru": "Я и не хочу́. Я то́лько попро́бую.",
+"en": "I don't. I'm just having a taste."
+},
+{
+"w": 0,
+"ru": "Ты уже́ пять раз попро́бовал.",
+"en": "You've tasted it five times already."
+},
+{
+"w": 1,
+"ru": "Я ещё не по́нял, вку́сно и́ли нет.",
+"en": "I still can't tell if it's good or not."
+},
+{
+"w": 0,
+"ru": "Почему́ ты не взял себе́?",
+"en": "Why didn't you get your own?"
+},
+{
+"w": 1,
+"ru": "Чужо́й всегда́ вкусне́е. Э́то нау́ка.",
+"en": "Other people's is always better. It's science."
+},
+{
+"w": 0,
+"ru": "Э́то на́ше пе́рвое свида́ние. Ты не бои́шься?",
+"en": "This is our first date. Aren't you afraid?"
+},
+{
+"w": 1,
+"ru": "Чего́?",
+"en": "Of what?"
+},
+{
+"w": 0,
+"ru": "Что второ́го не бу́дет.",
+"en": "That there won't be a second one."
+},
+{
+"w": 1,
+"ru": "Бою́сь. Дава́й я куплю́ тебе́ ещё оди́н кусо́к.",
+"en": "I am. Let me buy you another piece."
+},
+{
+"w": 0,
+"ru": "Дава́й. То́лько купи́ два.",
+"en": "Go on. But buy two."
+},
+{
+"w": 1,
+"ru": "Тебе́ два?",
+"en": "Two for you?"
+},
+{
+"w": 0,
+"ru": "Да. Я зна́ю, как ты про́буешь.",
+"en": "Yes. I know how you taste things."
+}
+]
+},
+{
+"id": "cafe-t05",
+"place": "cafe",
+"kind": "table",
+"cast": [
+"f",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Я сего́дня опя́ть не спала́.",
+"en": "I didn't sleep again last night."
+},
+{
+"w": 1,
+"ru": "Что случи́лось? Опя́ть сосе́ди?",
+"en": "What happened? The neighbors again?"
+},
+{
+"w": 0,
+"ru": "Да! Кто́-то всю ночь дви́гает ме́бель.",
+"en": "Yes! Someone moves furniture all night."
+},
+{
+"w": 1,
+"ru": "Како́й у́жас. Ты поднима́лась к ним?",
+"en": "How awful. Did you go up to them?"
+},
+{
+"w": 0,
+"ru": "Подняла́сь. Откры́ла ба́бушка, ма́ленькая така́я.",
+"en": "I did. A grandma opened, a tiny little thing."
+},
+{
+"w": 1,
+"ru": "И что она́ сказа́ла?",
+"en": "And what did she say?"
+},
+{
+"w": 0,
+"ru": "Что но́чью она́ танцу́ет. Ей врач посове́товал.",
+"en": "That she dances at night. Her doctor advised it."
+},
+{
+"w": 1,
+"ru": "Но́чью? А почему́ не днём?",
+"en": "At night? Why not during the day?"
+},
+{
+"w": 0,
+"ru": "Днём она́ стесня́ется.",
+"en": "During the day she's shy."
+},
+{
+"w": 1,
+"ru": "И что ты сде́лала?",
+"en": "And what did you do?"
+},
+{
+"w": 0,
+"ru": "Ну, она́ налила́ мне чай, включи́ла му́зыку.",
+"en": "Well, she poured me tea and put on some music."
+},
+{
+"w": 1,
+"ru": "Подожди́. Ты то́же танцева́ла?",
+"en": "Wait. You danced too?"
+},
+{
+"w": 0,
+"ru": "До пяти́ утра́. По́этому и не спала́.",
+"en": "Until five in the morning. That's why I didn't sleep."
+}
+]
+},
+{
+"id": "cafe-t06",
+"place": "cafe",
+"kind": "table",
+"cast": [
+"m",
+"m",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Так, все по́мнят? Суббо́та, семь ве́чера, сюрпри́з.",
+"en": "Right, everybody remember? Saturday, seven p.m., a surprise."
+},
+{
+"w": 1,
+"ru": "По́мню. Я куплю́ торт и пи́во.",
+"en": "I remember. I'll buy cake and beer."
+},
+{
+"w": 2,
+"ru": "Ребя́та, мой муж не лю́бит сюрпри́зы.",
+"en": "Guys, my husband doesn't like surprises."
+},
+{
+"w": 0,
+"ru": "Все так говоря́т. А пото́м пла́чут от сча́стья.",
+"en": "Everybody says that. And then they cry with happiness."
+},
+{
+"w": 1,
+"ru": "Гла́вное, что́бы он ничего́ не узна́л.",
+"en": "The main thing is that he doesn't find out."
+},
+{
+"w": 2,
+"ru": "А кто написа́л в о́бщий чат: «В суббо́ту сюрпри́з»?",
+"en": "And who wrote \"Surprise on Saturday\" in the group chat?"
+},
+{
+"w": 1,
+"ru": "Я. А что?",
+"en": "Me. Why?"
+},
+{
+"w": 2,
+"ru": "Он то́же в э́том ча́те.",
+"en": "He's in that chat too."
+},
+{
+"w": 0,
+"ru": "Блин! И что он сказа́л?",
+"en": "Damn! And what did he say?"
+},
+{
+"w": 2,
+"ru": "Сказа́л, что бу́дет о́чень удивлён.",
+"en": "He said he'll be very surprised."
+},
+{
+"w": 1,
+"ru": "Ви́дишь? Всё норма́льно.",
+"en": "See? Everything's fine."
+},
+{
+"w": 2,
+"ru": "И попроси́л не пи́во, а вино́. И без пе́сен.",
+"en": "And he asked for wine, not beer. And no singing."
+}
+]
+},
+{
+"id": "cafe-t07",
+"place": "cafe",
+"kind": "table",
+"cast": [
+"m",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Что мы пода́рим ма́ме?",
+"en": "What are we giving Mom?"
+},
+{
+"w": 1,
+"ru": "Я спроси́ла. Она́ сказа́ла: «Ничего́ не на́до».",
+"en": "I asked. She said, \"I don't need anything.\""
+},
+{
+"w": 0,
+"ru": "Отли́чно. Зна́чит, ничего́.",
+"en": "Great. Nothing, then."
+},
+{
+"w": 1,
+"ru": "Ты что, пе́рвый день её зна́ешь?",
+"en": "What, did you meet her yesterday?"
+},
+{
+"w": 0,
+"ru": "А что не так?",
+"en": "What's wrong?"
+},
+{
+"w": 1,
+"ru": "В про́шлом году́ ты подари́л ей ничего́.",
+"en": "Last year you gave her nothing."
+},
+{
+"w": 0,
+"ru": "Она́ сама́ проси́ла!",
+"en": "She asked for it herself!"
+},
+{
+"w": 1,
+"ru": "И три ме́сяца расска́зывала об э́том тёте.",
+"en": "And she talked about it to our aunt for three months."
+},
+{
+"w": 0,
+"ru": "Ла́дно. Мо́жет, шарф?",
+"en": "Okay. Maybe a scarf?"
+},
+{
+"w": 1,
+"ru": "У неё девятна́дцать ша́рфов. И все от тебя́.",
+"en": "She has nineteen scarves. All from you."
+},
+{
+"w": 0,
+"ru": "Тогда́ что она́ лю́бит?",
+"en": "So what does she like?"
+},
+{
+"w": 1,
+"ru": "Когда́ ты звони́шь.",
+"en": "When you call."
+},
+{
+"w": 0,
+"ru": "Про́сто звони́ть? Беспла́тно?",
+"en": "Just call? For free?"
+},
+{
+"w": 1,
+"ru": "Да. Но шарф то́же купи́.",
+"en": "Yes. But buy a scarf too."
+}
+]
+},
+{
+"id": "cafe-t08",
+"place": "cafe",
+"kind": "table",
+"cast": [
+"f",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ну как собесе́дование? Взя́ли тебя́?",
+"en": "So how was the interview? Did you get the job?"
+},
+{
+"w": 1,
+"ru": "Не зна́ю. По-мо́ему, я сказа́ла ли́шнее.",
+"en": "I don't know. I think I said too much."
+},
+{
+"w": 0,
+"ru": "Что ты сказа́ла?",
+"en": "What did you say?"
+},
+{
+"w": 1,
+"ru": "Они́ спроси́ли, почему́ я хочу́ у них рабо́тать.",
+"en": "They asked why I want to work for them."
+},
+{
+"w": 0,
+"ru": "Норма́льный вопро́с. И?",
+"en": "Normal question. And?"
+},
+{
+"w": 1,
+"ru": "Я сказа́ла, что от до́ма бли́зко.",
+"en": "I said it was close to home."
+},
+{
+"w": 0,
+"ru": "О го́споди. А пото́м?",
+"en": "Oh God. And then?"
+},
+{
+"w": 1,
+"ru": "Пото́м спроси́ли про мой гла́вный ми́нус.",
+"en": "Then they asked about my main weakness."
+},
+{
+"w": 0,
+"ru": "На́до говори́ть: «Я сли́шком мно́го рабо́таю».",
+"en": "You have to say, \"I work too much.\""
+},
+{
+"w": 1,
+"ru": "А я сказа́ла: «Не люблю́ у́тро и люде́й».",
+"en": "And I said, \"I don't like mornings or people.\""
+},
+{
+"w": 0,
+"ru": "Всё, э́то коне́ц.",
+"en": "That's it, it's over."
+},
+{
+"w": 1,
+"ru": "Подожди́, они́ мне пи́шут. Меня́ взя́ли!",
+"en": "Wait, they're writing to me. I got it!"
+},
+{
+"w": 0,
+"ru": "Да ла́дно! Кем?",
+"en": "No way! As what?"
+},
+{
+"w": 1,
+"ru": "Ночны́м программи́стом.",
+"en": "As a night programmer."
+}
+]
+},
+{
+"id": "cafe-t09",
+"place": "cafe",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Мы сиди́м тут уже́ полчаса́. Поговори́ со мной.",
+"en": "We've been sitting here for half an hour. Talk to me."
+},
+{
+"w": 1,
+"ru": "Сейча́с, одну́ мину́ту. Я пишу́ сообще́ние.",
+"en": "Just a minute. I'm writing a message."
+},
+{
+"w": 0,
+"ru": "Ты всегда́ в телефо́не. Кому́ ты пи́шешь?",
+"en": "You're always on your phone. Who are you writing to?"
+},
+{
+"w": 1,
+"ru": "Одно́й же́нщине.",
+"en": "A woman."
+},
+{
+"w": 0,
+"ru": "Что? Како́й же́нщине?",
+"en": "What? What woman?"
+},
+{
+"w": 1,
+"ru": "Краси́вой. Но о́чень серди́той.",
+"en": "A beautiful one. But very angry."
+},
+{
+"w": 0,
+"ru": "Ты серьёзно мне э́то говори́шь?",
+"en": "Are you seriously telling me this?"
+},
+{
+"w": 1,
+"ru": "Посмотри́ в свой телефо́н.",
+"en": "Look at your phone."
+},
+{
+"w": 0,
+"ru": "«Дорога́я, хо́чешь медови́к?» Дура́к!",
+"en": "\"Darling, do you want honey cake?\" You idiot!"
+},
+{
+"w": 1,
+"ru": "Так хо́чешь и́ли нет?",
+"en": "So do you want some or not?"
+},
+{
+"w": 0,
+"ru": "Хочу́. А почему́ про́сто не спроси́ть?",
+"en": "I do. But why not just ask?"
+},
+{
+"w": 1,
+"ru": "Я спроси́л. Два ра́за. Ты была́ в телефо́не.",
+"en": "I did. Twice. You were on your phone."
+}
+]
+},
+{
+"id": "cafe-t10",
+"place": "cafe",
+"kind": "table",
+"cast": [
+"m",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ты всё ещё хо́дишь в спортза́л?",
+"en": "Do you still go to the gym?"
+},
+{
+"w": 1,
+"ru": "Коне́чно. Я купи́л абонеме́нт на год.",
+"en": "Of course. I bought a membership for a year."
+},
+{
+"w": 0,
+"ru": "Молоде́ц. И ча́сто хо́дишь?",
+"en": "Good for you. Do you go often?"
+},
+{
+"w": 1,
+"ru": "Оди́н раз был. В январе́.",
+"en": "I've been once. In January."
+},
+{
+"w": 0,
+"ru": "Сейча́с дека́брь!",
+"en": "It's December now!"
+},
+{
+"w": 1,
+"ru": "Я зна́ю. Я гото́влюсь мора́льно.",
+"en": "I know. I'm preparing myself mentally."
+},
+{
+"w": 0,
+"ru": "А ско́лько ты заплати́л?",
+"en": "How much did you pay?"
+},
+{
+"w": 1,
+"ru": "Два́дцать ты́сяч.",
+"en": "Twenty thousand."
+},
+{
+"w": 0,
+"ru": "Два́дцать ты́сяч за оди́н раз? И что ты де́лал?",
+"en": "Twenty thousand for one visit? What did you do?"
+},
+{
+"w": 1,
+"ru": "При́нял душ. До́ма отключи́ли горя́чую во́ду.",
+"en": "I took a shower. We had no hot water at home."
+},
+{
+"w": 0,
+"ru": "Са́мый дорого́й душ в Москве́.",
+"en": "The most expensive shower in Moscow."
+},
+{
+"w": 1,
+"ru": "Зато́ хоро́ший. Я до сих пор вспомина́ю.",
+"en": "It was a good one, though. I still think about it."
+}
+]
+},
+{
+"id": "cafe-t11",
+"place": "cafe",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"ages": [
+"o",
+"y"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Вну́чек, помоги́ мне с телефо́ном.",
+"en": "Help me with my phone, dear grandson."
+},
+{
+"w": 1,
+"ru": "Дава́й, ба́бушка. Что не рабо́тает?",
+"en": "Sure, Grandma. What isn't working?"
+},
+{
+"w": 0,
+"ru": "Он всё вре́мя шуми́т. Дзынь, дзынь. Весь день.",
+"en": "It makes noise all the time. Ding, ding. All day."
+},
+{
+"w": 1,
+"ru": "Э́то сообще́ния. Подожди́. Ба́бушка, что э́то?",
+"en": "Those are messages. Wait. Grandma, what is this?"
+},
+{
+"w": 0,
+"ru": "Э́то я суп варю́. Сосе́дка сняла́ ви́део.",
+"en": "That's me making soup. My neighbor filmed it."
+},
+{
+"w": 1,
+"ru": "Тут три́ста ты́сяч просмо́тров!",
+"en": "It has three hundred thousand views!"
+},
+{
+"w": 0,
+"ru": "Э́то мно́го и́ли ма́ло?",
+"en": "Is that a lot or a little?"
+},
+{
+"w": 1,
+"ru": "Ба́бушка, у меня́ со́рок. И все друзья́.",
+"en": "Grandma, I have forty. And they're all friends."
+},
+{
+"w": 0,
+"ru": "Бе́дный ма́льчик. Дава́й я тебя́ сниму́.",
+"en": "Poor boy. Let me film you."
+},
+{
+"w": 1,
+"ru": "И что я бу́ду де́лать?",
+"en": "And what will I do?"
+},
+{
+"w": 0,
+"ru": "Чи́стить карто́шку. Лю́ди лю́бят, когда́ молоды́е рабо́тают.",
+"en": "Peel potatoes. People like it when the young work."
+}
+]
+},
+{
+"id": "cafe-t12",
+"place": "cafe",
+"kind": "table",
+"cast": [
+"f",
+"m",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Мы нашли́ кварти́ру! Две ко́мнаты, бли́зко к метро́.",
+"en": "We found an apartment! Two rooms, close to the metro."
+},
+{
+"w": 2,
+"ru": "Поздравля́ю! Дорога́я?",
+"en": "Congratulations! Expensive?"
+},
+{
+"w": 1,
+"ru": "В э́том и де́ло, что нет. О́чень дешёвая.",
+"en": "That's the thing, it isn't. It's very cheap."
+},
+{
+"w": 2,
+"ru": "Стра́нно. А что с ней не так?",
+"en": "Strange. What's wrong with it?"
+},
+{
+"w": 0,
+"ru": "Ничего́. Про́сто там живёт кот.",
+"en": "Nothing. It's just that a cat lives there."
+},
+{
+"w": 2,
+"ru": "Чей кот?",
+"en": "Whose cat?"
+},
+{
+"w": 1,
+"ru": "Хозя́йки. Она́ уе́хала, а кот не захоте́л.",
+"en": "The landlady's. She left, but the cat didn't want to."
+},
+{
+"w": 0,
+"ru": "Кот там живёт двена́дцать лет. Э́то его́ кварти́ра.",
+"en": "The cat has lived there for twelve years. It's his apartment."
+},
+{
+"w": 2,
+"ru": "А ты ко́шек лю́бишь?",
+"en": "And do you like cats?"
+},
+{
+"w": 1,
+"ru": "У меня́ на них аллерги́я.",
+"en": "I'm allergic to them."
+},
+{
+"w": 2,
+"ru": "И что вы бу́дете де́лать?",
+"en": "So what will you do?"
+},
+{
+"w": 0,
+"ru": "Кот согла́сен. Муж бу́дет спать на ку́хне.",
+"en": "The cat has agreed. My husband will sleep in the kitchen."
+},
+{
+"w": 1,
+"ru": "Зато́ бли́зко к метро́.",
+"en": "At least it's close to the metro."
+}
+]
+},
+{
+"id": "shop-c01",
+"place": "shop",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте! Хлеб у вас све́жий?",
+"en": "Hello! Is your bread fresh?"
+},
+{
+"w": 1,
+"ru": "Све́жий, дорого́й. Вчера́шний.",
+"en": "It's fresh, dear. Yesterday's."
+},
+{
+"w": 0,
+"ru": "Как э́то? Вчера́шний и све́жий?",
+"en": "How's that? Yesterday's and fresh?"
+},
+{
+"w": 1,
+"ru": "Я то́же вчера́шняя. И ничего́, рабо́таю.",
+"en": "I'm from yesterday too. And I still work fine."
+},
+{
+"w": 0,
+"ru": "А сего́дняшний когда́ бу́дет?",
+"en": "When will you have today's?"
+},
+{
+"w": 1,
+"ru": "За́втра.",
+"en": "Tomorrow."
+},
+{
+"w": 0,
+"ru": "За́втра он бу́дет вчера́шний!",
+"en": "Tomorrow it'll be yesterday's!"
+},
+{
+"w": 1,
+"ru": "Вот ви́дишь, ты всё по́нял. Шестьдеся́т рубле́й.",
+"en": "There, you've got it. Sixty rubles."
+}
+]
+},
+{
+"id": "shop-c02",
+"place": "shop",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте. Мне мёд и колбасу́, пожа́луйста.",
+"en": "Hello. Honey and sausage, please."
+},
+{
+"w": 1,
+"ru": "В три часа́ но́чи? Вме́сте бу́дешь есть?",
+"en": "At three in the morning? Are you going to eat them together?"
+},
+{
+"w": 0,
+"ru": "Э́то не мне. Жена́ попроси́ла.",
+"en": "It's not for me. My wife asked for it."
+},
+{
+"w": 1,
+"ru": "А вчера́ что она́ проси́ла?",
+"en": "And what did she ask for yesterday?"
+},
+{
+"w": 0,
+"ru": "Сыр с варе́ньем. И пла́кала над рекла́мой.",
+"en": "Cheese with jam. And she cried at an advert."
+},
+{
+"w": 1,
+"ru": "Дорого́й мой, я тебя́ поздравля́ю!",
+"en": "My dear, congratulations!"
+},
+{
+"w": 0,
+"ru": "С чем? У меня́ день рожде́ния в ма́е.",
+"en": "What for? My birthday's in May."
+},
+{
+"w": 1,
+"ru": "Иди́ домо́й и спроси́ жену́. И возьми́ молоко́, приго́дится.",
+"en": "Go home and ask your wife. And take some milk, you'll need it."
+},
+{
+"w": 0,
+"ru": "Подожди́те. О го́споди. Подожди́те!",
+"en": "Wait. Oh God. Wait!"
+}
+]
+},
+{
+"id": "shop-c03",
+"place": "shop",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Молоко́, сыр и две па́чки пельме́ней, пожа́луйста.",
+"en": "Milk, cheese and two packs of pelmeni, please."
+},
+{
+"w": 1,
+"ru": "Паке́т ну́жен?",
+"en": "Do you need a bag?"
+},
+{
+"w": 0,
+"ru": "Нет, спаси́бо. У меня́ до́ма сто паке́тов.",
+"en": "No, thanks. I have a hundred bags at home."
+},
+{
+"w": 1,
+"ru": "До́ма. А здесь ско́лько?",
+"en": "At home. And how many here?"
+},
+{
+"w": 0,
+"ru": "Здесь ни одного́. Ничего́, я в рука́х.",
+"en": "None here. It's fine, I'll carry it."
+},
+{
+"w": 1,
+"ru": "Там лёд, ми́лая. Упадёшь.",
+"en": "It's icy out there, dear. You'll fall."
+},
+{
+"w": 0,
+"ru": "Не упаду́. Я осторо́жно.",
+"en": "I won't. I'll be careful."
+},
+{
+"w": 1,
+"ru": "Все так говоря́т. Вчера́ одна́ то́же так сказа́ла.",
+"en": "They all say that. A woman said the same thing yesterday."
+},
+{
+"w": 0,
+"ru": "Ла́дно, да́йте паке́т. Бу́дет сто оди́н.",
+"en": "All right, give me a bag. That'll make a hundred and one."
+}
+]
+},
+{
+"id": "shop-c04",
+"place": "shop",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Извини́те, а молоко́ до како́го числа́?",
+"en": "Excuse me, what's the date on this milk?"
+},
+{
+"w": 1,
+"ru": "До за́втра. Вот, напи́сано.",
+"en": "It's good until tomorrow. There, it says so."
+},
+{
+"w": 0,
+"ru": "А что бу́дет за́втра?",
+"en": "And what happens tomorrow?"
+},
+{
+"w": 1,
+"ru": "За́втра бу́дет кефи́р.",
+"en": "Tomorrow it'll be kefir."
+},
+{
+"w": 0,
+"ru": "А посвеже́е есть?",
+"en": "Do you have any fresher?"
+},
+{
+"w": 1,
+"ru": "Есть, сза́ди. Все у́мные беру́т сза́ди.",
+"en": "Yes, at the back. All the clever ones take from the back."
+},
+{
+"w": 0,
+"ru": "А кто берёт э́то?",
+"en": "So who takes this one?"
+},
+{
+"w": 1,
+"ru": "До́брые. Ты до́брый и́ли у́мный, дорого́й?",
+"en": "The kind ones. Are you kind or clever, dear?"
+},
+{
+"w": 0,
+"ru": "Чёрт с ва́ми. Дава́йте кефи́р.",
+"en": "Oh, to hell with it. Give me the kefir."
+}
+]
+},
+{
+"id": "shop-c05",
+"place": "shop",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Тётя Га́ля, я на мину́ту. Мне то́лько хлеб.",
+"en": "Aunt Galya, I'm just here for a minute. Only bread."
+},
+{
+"w": 1,
+"ru": "То́лько хлеб. Коне́чно, ми́лая.",
+"en": "Only bread. Of course, dear."
+},
+{
+"w": 0,
+"ru": "О, сыр! И чай ну́жен. И колбаса́ для му́жа.",
+"en": "Oh, cheese! And I need tea. And sausage for my husband."
+},
+{
+"w": 1,
+"ru": "Клади́, клади́. Ещё что́-нибудь?",
+"en": "Put it here, put it here. Anything else?"
+},
+{
+"w": 0,
+"ru": "Мёд и две воды́. Тепе́рь то́чно всё.",
+"en": "Honey and two waters. Now that's definitely all."
+},
+{
+"w": 1,
+"ru": "Ты́сяча четы́реста пятьдеся́т рубле́й.",
+"en": "One thousand four hundred and fifty rubles."
+},
+{
+"w": 0,
+"ru": "Ничего́ себе́ схо́дила за хле́бом! До свида́ния.",
+"en": "Some trip for bread that was! Goodbye."
+},
+{
+"w": 1,
+"ru": "Ми́лая, а хлеб?",
+"en": "Dear, what about the bread?"
+}
+]
+},
+{
+"id": "shop-c06",
+"place": "shop",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Вода́ и хлеб. Ско́лько с меня́?",
+"en": "Water and bread. How much is that?"
+},
+{
+"w": 1,
+"ru": "Сто де́сять рубле́й, дорого́й.",
+"en": "A hundred and ten rubles, dear."
+},
+{
+"w": 0,
+"ru": "Блин, у меня́ то́лько сто. Мо́жно за́втра отда́м?",
+"en": "Damn, I only have a hundred. Can I pay the rest tomorrow?"
+},
+{
+"w": 1,
+"ru": "Мо́жно. Сейча́с запишу́ в тетра́дь.",
+"en": "You can. I'll write it in the notebook."
+},
+{
+"w": 0,
+"ru": "Ра́ди десяти́ рубле́й? В тетра́дь?",
+"en": "For ten rubles? In the notebook?"
+},
+{
+"w": 1,
+"ru": "Смотри́. Ты́сяча девятьсо́т девяно́сто восьмо́й год. Во́семь рубле́й.",
+"en": "Look. Nineteen ninety-eight. Eight rubles."
+},
+{
+"w": 0,
+"ru": "А кто э́то?",
+"en": "Who's that?"
+},
+{
+"w": 1,
+"ru": "Твой па́па. Я ничего́ не забыва́ю.",
+"en": "Your dad. I never forget anything."
+},
+{
+"w": 0,
+"ru": "Поня́тно. За́втра принесу́ восемна́дцать.",
+"en": "I see. I'll bring eighteen tomorrow."
+}
+]
+},
+{
+"id": "shop-c07",
+"place": "shop",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Скажи́те, а э́та колбаса́ хоро́шая?",
+"en": "Tell me, is this sausage good?"
+},
+{
+"w": 1,
+"ru": "Норма́льная. Мой кот ест.",
+"en": "It's all right. My cat eats it."
+},
+{
+"w": 0,
+"ru": "А вы са́ми?",
+"en": "And you yourself?"
+},
+{
+"w": 1,
+"ru": "А я не ем. Я зна́ю, ско́лько сто́ит мя́со.",
+"en": "I don't. I know what meat costs."
+},
+{
+"w": 0,
+"ru": "А что вы посове́туете?",
+"en": "What would you recommend?"
+},
+{
+"w": 1,
+"ru": "Сыр возьми́, ми́лая. Сыр честне́е.",
+"en": "Take cheese, dear. Cheese is more honest."
+},
+{
+"w": 0,
+"ru": "Хорошо́. А како́й сыр ест ваш кот?",
+"en": "All right. And which cheese does your cat eat?"
+},
+{
+"w": 1,
+"ru": "Вот э́тот. Ему́ то́же мно́го колбасы́ нельзя́.",
+"en": "This one. He can't have too much sausage either."
+},
+{
+"w": 0,
+"ru": "Тогда́ и мне э́тот. Кот у вас у́мный.",
+"en": "Then I'll have that one too. Your cat is clever."
+}
+]
+},
+{
+"id": "shop-c08",
+"place": "shop",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте. У вас есть что́-нибудь от просту́ды?",
+"en": "Hello. Do you have anything for a cold?"
+},
+{
+"w": 1,
+"ru": "Тут магази́н, а не апте́ка. А где твоя́ ша́пка?",
+"en": "This is a shop, not a pharmacy. And where's your hat?"
+},
+{
+"w": 0,
+"ru": "До́ма. Я ду́мал, что тепло́.",
+"en": "At home. I thought it was warm."
+},
+{
+"w": 1,
+"ru": "Ми́нус пятна́дцать! Тепло́ ему́!",
+"en": "Minus fifteen! Warm, he says!"
+},
+{
+"w": 0,
+"ru": "Тётя Га́ля, не кричи́те. Голова́ боли́т.",
+"en": "Aunt Galya, don't shout. My head hurts."
+},
+{
+"w": 1,
+"ru": "Вот чай, вот мёд. Пей и лежи́.",
+"en": "Here's tea, here's honey. Drink and lie down."
+},
+{
+"w": 0,
+"ru": "Спаси́бо. Ско́лько с меня́?",
+"en": "Thank you. How much is it?"
+},
+{
+"w": 1,
+"ru": "Шестьсо́т пятьдеся́т. И возьми́ мою́ ша́пку.",
+"en": "Six hundred and fifty. And take my hat."
+},
+{
+"w": 0,
+"ru": "Она́ же ро́зовая!",
+"en": "But it's pink!"
+}
+]
+},
+{
+"id": "shop-c09",
+"place": "shop",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "До́брый ве́чер! Вы ра́зве не у́тром рабо́тали?",
+"en": "Good evening! Weren't you working this morning?"
+},
+{
+"w": 1,
+"ru": "У́тром, ми́лая. И днём. И сейча́с.",
+"en": "This morning, dear. And this afternoon. And now."
+},
+{
+"w": 0,
+"ru": "А когда́ вы спи́те?",
+"en": "So when do you sleep?"
+},
+{
+"w": 1,
+"ru": "Когда́ никто́ не ви́дит. Чего́ тебе́?",
+"en": "When nobody's looking. What do you want?"
+},
+{
+"w": 0,
+"ru": "Чай и молоко́. А вам не тяжело́?",
+"en": "Tea and milk. Isn't it hard for you?"
+},
+{
+"w": 1,
+"ru": "До́ма муж, дочь, зять и соба́ка. А тут тишина́.",
+"en": "At home there's my husband, daughter, son-in-law and a dog. Here it's quiet."
+},
+{
+"w": 0,
+"ru": "То есть вы тут отдыха́ете?",
+"en": "So you're here to rest?"
+},
+{
+"w": 1,
+"ru": "Коне́чно. То́лько никому́ не говори́.",
+"en": "Of course. Just don't tell anyone."
+}
+]
+},
+{
+"id": "shop-c10",
+"place": "shop",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Помоги́те! Ко мне че́рез час придёт де́вушка на у́жин.",
+"en": "Help! A girl is coming to my place for dinner in an hour."
+},
+{
+"w": 1,
+"ru": "Хорошо́. А что ты уме́ешь гото́вить?",
+"en": "Good. And what can you cook?"
+},
+{
+"w": 0,
+"ru": "Чай.",
+"en": "Tea."
+},
+{
+"w": 1,
+"ru": "Поня́тно. Бери́ пельме́ни, дорого́й.",
+"en": "I see. Take pelmeni, dear."
+},
+{
+"w": 0,
+"ru": "Но я сказа́л, что гото́влю сам!",
+"en": "But I told her I cook myself!"
+},
+{
+"w": 1,
+"ru": "А ты вари́ть бу́дешь сам? Сам. Па́чку вы́брось.",
+"en": "And will you boil them yourself? Yes. Throw away the pack."
+},
+{
+"w": 0,
+"ru": "А е́сли она́ спро́сит реце́пт?",
+"en": "What if she asks for the recipe?"
+},
+{
+"w": 1,
+"ru": "Скажи́, что ба́бушкин. Ба́бушка э́то я.",
+"en": "Say it's Grandma's. I'm Grandma."
+},
+{
+"w": 0,
+"ru": "Спаси́бо, ба́бушка!",
+"en": "Thank you, Grandma!"
+}
+]
+},
+{
+"id": "shop-c11",
+"place": "shop",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Почему́ сыр тако́й дорого́й? Три́ста рубле́й!",
+"en": "Why is the cheese so expensive? Three hundred rubles!"
+},
+{
+"w": 1,
+"ru": "Потому́ что вку́сный.",
+"en": "Because it's tasty."
+},
+{
+"w": 0,
+"ru": "Но тут одни́ ды́рки! Я плачу́ за ды́рки?",
+"en": "But it's all holes! Am I paying for holes?"
+},
+{
+"w": 1,
+"ru": "Ды́рки беспла́тно, ми́лая. Пода́рок.",
+"en": "The holes are free, dear. A gift."
+},
+{
+"w": 0,
+"ru": "А без ды́рок есть?",
+"en": "Do you have any without holes?"
+},
+{
+"w": 1,
+"ru": "Есть. Четы́реста рубле́й.",
+"en": "I do. Four hundred rubles."
+},
+{
+"w": 0,
+"ru": "Почему́ доро́же?",
+"en": "Why does it cost more?"
+},
+{
+"w": 1,
+"ru": "Так там сы́ра бо́льше!",
+"en": "Because there's more cheese in it!"
+},
+{
+"w": 0,
+"ru": "Ла́дно. Дава́йте с ды́рками.",
+"en": "Fine. Give me the one with holes."
+}
+]
+},
+{
+"id": "shop-c12",
+"place": "shop",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Воды́. Пожа́луйста. Мно́го воды́.",
+"en": "Water. Please. Lots of water."
+},
+{
+"w": 1,
+"ru": "Хорошо́ вчера́ посиде́ли, дорого́й?",
+"en": "Had a good time last night, dear?"
+},
+{
+"w": 0,
+"ru": "Не говори́те так гро́мко. Я слы́шу, как снег па́дает.",
+"en": "Don't talk so loud. I can hear the snow falling."
+},
+{
+"w": 1,
+"ru": "Держи́ две буты́лки. Втора́я для дру́га.",
+"en": "Take two bottles. The second is for your friend."
+},
+{
+"w": 0,
+"ru": "Для како́го дру́га?",
+"en": "What friend?"
+},
+{
+"w": 1,
+"ru": "Кото́рый сиди́т на скаме́йке. В твое́й ку́ртке.",
+"en": "The one sitting on the bench. In your jacket."
+},
+{
+"w": 0,
+"ru": "А я ду́мал, почему́ мне так хо́лодно!",
+"en": "I was wondering why I was so cold!"
+},
+{
+"w": 1,
+"ru": "Сто рубле́й. И забери́ его́, он поёт.",
+"en": "A hundred rubles. And take him away, he's singing."
+}
+]
+},
+{
+"id": "shop-c13",
+"place": "shop",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте. Мо́жно верну́ть колбасу́?",
+"en": "Hello. Can I return this sausage?"
+},
+{
+"w": 1,
+"ru": "А что с ней не так, ми́лая?",
+"en": "What's wrong with it, dear?"
+},
+{
+"w": 0,
+"ru": "С ней всё хорошо́. Муж купи́л не ту.",
+"en": "Nothing's wrong with it. My husband bought the wrong one."
+},
+{
+"w": 1,
+"ru": "А ты каку́ю проси́ла?",
+"en": "And which one did you ask for?"
+},
+{
+"w": 0,
+"ru": "Я проси́ла хлеб.",
+"en": "I asked for bread."
+},
+{
+"w": 1,
+"ru": "Да уж. Колбасу́ верну́. А му́жа обра́тно не беру́т.",
+"en": "Oh dear. I'll take the sausage. But they don't take husbands back."
+},
+{
+"w": 0,
+"ru": "Жаль. У меня́ и чек есть.",
+"en": "Pity. I even have the receipt."
+},
+{
+"w": 1,
+"ru": "По́здно. Гара́нтия ко́нчилась.",
+"en": "Too late. The warranty's over."
+}
+]
+},
+{
+"id": "shop-c14",
+"place": "shop",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Тётя Га́ля, мо́жно я тут постою́? Хо́лодно.",
+"en": "Aunt Galya, can I stand here for a bit? It's cold."
+},
+{
+"w": 1,
+"ru": "Стой, дорого́й. А почему́ не идёшь домо́й?",
+"en": "Of course, dear. Why aren't you going home?"
+},
+{
+"w": 0,
+"ru": "Ключи́ забы́л. А жена́ не берёт тру́бку.",
+"en": "I forgot my keys. And my wife isn't picking up."
+},
+{
+"w": 1,
+"ru": "Дава́й я чай налью́. Давно́ стои́шь?",
+"en": "Let me pour you some tea. Have you been standing long?"
+},
+{
+"w": 0,
+"ru": "Два часа́. Я уже́ всех сосе́дей зна́ю.",
+"en": "Two hours. I know all the neighbors by now."
+},
+{
+"w": 1,
+"ru": "А жена́ у тебя́ высо́кая, в зелёном пальто́?",
+"en": "Is your wife tall, in a green coat?"
+},
+{
+"w": 0,
+"ru": "Да! Вы её ви́дели?",
+"en": "Yes! Have you seen her?"
+},
+{
+"w": 1,
+"ru": "Она́ мне у́тром твои́ ключи́ оста́вила.",
+"en": "She left your keys with me this morning."
+},
+{
+"w": 0,
+"ru": "Два часа́, тётя Га́ля! Два часа́!",
+"en": "Two hours, Aunt Galya! Two hours!"
+}
+]
+},
+{
+"id": "shop-t01",
+"place": "shop",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Мы же договори́лись. Еди́м то́лько здоро́вую еду́.",
+"en": "We agreed. We only eat healthy food."
+},
+{
+"w": 1,
+"ru": "Я по́мню. Вот, я взял во́ду.",
+"en": "I remember. Look, I took water."
+},
+{
+"w": 0,
+"ru": "А что под водо́й?",
+"en": "And what's under the water?"
+},
+{
+"w": 1,
+"ru": "Где? А, э́то. Э́то пельме́ни.",
+"en": "Where? Oh, that. That's pelmeni."
+},
+{
+"w": 0,
+"ru": "Положи́ наза́д.",
+"en": "Put them back."
+},
+{
+"w": 1,
+"ru": "В них мя́со. Мя́со э́то бело́к.",
+"en": "There's meat in them. Meat is protein."
+},
+{
+"w": 0,
+"ru": "А те́сто?",
+"en": "And the dough?"
+},
+{
+"w": 1,
+"ru": "Те́сто его́ защища́ет.",
+"en": "The dough protects it."
+},
+{
+"w": 0,
+"ru": "Ты взро́слый челове́к. Как тебе́ не сты́дно?",
+"en": "You're a grown man. Aren't you ashamed?"
+},
+{
+"w": 1,
+"ru": "А что у тебя́ в карма́не?",
+"en": "And what's in your pocket?"
+},
+{
+"w": 0,
+"ru": "Ничего́.",
+"en": "Nothing."
+},
+{
+"w": 1,
+"ru": "Э́то чек. Колбаса́, сыр. Вчера́, де́сять ве́чера!",
+"en": "It's a receipt. Sausage, cheese. Yesterday, ten p.m.!"
+},
+{
+"w": 0,
+"ru": "Бери́ две па́чки. И никому́ ни сло́ва.",
+"en": "Take two packs. And not a word to anyone."
+}
+]
+},
+{
+"id": "shop-t02",
+"place": "shop",
+"kind": "table",
+"cast": [
+"f",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ви́дишь мужчи́ну у ка́ссы? Э́то наш но́вый сосе́д.",
+"en": "See the man at the till? That's our new neighbor."
+},
+{
+"w": 1,
+"ru": "Из тре́тьей кварти́ры? И что?",
+"en": "From apartment three? So what?"
+},
+{
+"w": 0,
+"ru": "Он живёт оди́н, а молока́ берёт три паке́та.",
+"en": "He lives alone, but he buys three cartons of milk."
+},
+{
+"w": 1,
+"ru": "Мо́жет, он лю́бит молоко́.",
+"en": "Maybe he likes milk."
+},
+{
+"w": 0,
+"ru": "Ка́ждый день? И но́чью у него́ кто́-то пла́чет.",
+"en": "Every day? And somebody cries at his place at night."
+},
+{
+"w": 1,
+"ru": "О го́споди. Ребёнок?",
+"en": "Oh God. A baby?"
+},
+{
+"w": 0,
+"ru": "И́ли же́нщина. И́ли он сам.",
+"en": "Or a woman. Or him."
+},
+{
+"w": 1,
+"ru": "А ты его́ спра́шивала?",
+"en": "Have you asked him?"
+},
+{
+"w": 0,
+"ru": "Заче́м? Так интере́снее.",
+"en": "Why? It's more interesting this way."
+},
+{
+"w": 1,
+"ru": "Я его́ вчера́ в ли́фте ви́дела. У него́ пять котя́т.",
+"en": "I saw him in the elevator yesterday. He has five kittens."
+},
+{
+"w": 0,
+"ru": "Котя́т? И всё?",
+"en": "Kittens? That's all?"
+},
+{
+"w": 1,
+"ru": "И всё. Он нашёл их во дворе́.",
+"en": "That's all. He found them in the yard."
+},
+{
+"w": 0,
+"ru": "Жаль. Така́я была́ хоро́шая исто́рия.",
+"en": "Pity. It was such a good story."
+}
+]
+},
+{
+"id": "shop-t03",
+"place": "shop",
+"kind": "table",
+"cast": [
+"m",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ско́лько у нас де́нег до пя́тницы?",
+"en": "How much money do we have until Friday?"
+},
+{
+"w": 1,
+"ru": "Пятьсо́т рубле́й. На двои́х.",
+"en": "Five hundred rubles. For the two of us."
+},
+{
+"w": 0,
+"ru": "А сего́дня что?",
+"en": "And what day is it today?"
+},
+{
+"w": 1,
+"ru": "Понеде́льник.",
+"en": "Monday."
+},
+{
+"w": 0,
+"ru": "Фи́гово. Ла́дно, дава́й ду́мать. Хлеб шестьдеся́т.",
+"en": "That sucks. Okay, let's think. Bread is sixty."
+},
+{
+"w": 1,
+"ru": "Пельме́ни три́ста пятьдеся́т. Оста́нется девяно́сто.",
+"en": "Pelmeni three hundred and fifty. That leaves ninety."
+},
+{
+"w": 0,
+"ru": "Зна́чит, ещё молоко́. И всё, ноль.",
+"en": "So milk too. And that's it, zero."
+},
+{
+"w": 1,
+"ru": "Одна́ па́чка на четы́ре дня? Дава́й счита́ть пельме́ни.",
+"en": "One pack for four days? Let's count the pelmeni."
+},
+{
+"w": 0,
+"ru": "По пять штук в день. Ка́ждому.",
+"en": "Five a day. Each."
+},
+{
+"w": 1,
+"ru": "Подожди́. А куда́ де́лась твоя́ зарпла́та?",
+"en": "Wait. Where did your salary go?"
+},
+{
+"w": 0,
+"ru": "Я купи́л приста́вку. Для нас!",
+"en": "I bought a games console. For us!"
+},
+{
+"w": 1,
+"ru": "Дура́к. Больша́я?",
+"en": "You idiot. A big one?"
+},
+{
+"w": 0,
+"ru": "Больша́я. С двумя́ джо́йстиками.",
+"en": "A big one. With two controllers."
+},
+{
+"w": 1,
+"ru": "Ла́дно. По четы́ре шту́ки в день.",
+"en": "All right. Four a day."
+}
+]
+},
+{
+"id": "shop-t04",
+"place": "shop",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"ages": [
+"o",
+"o"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Сыно́к, ты опя́ть похуде́л.",
+"en": "Son, you've lost weight again."
+},
+{
+"w": 1,
+"ru": "Мам, я попра́вился на пять кило́.",
+"en": "Mom, I've gained five kilos."
+},
+{
+"w": 0,
+"ru": "Я ма́ма, я лу́чше ви́жу. Возьми́ колбасу́.",
+"en": "I'm your mother, I see better. Take some sausage."
+},
+{
+"w": 1,
+"ru": "У меня́ есть колбаса́.",
+"en": "I have sausage."
+},
+{
+"w": 0,
+"ru": "Одна́? А е́сли го́сти?",
+"en": "One? What if you have guests?"
+},
+{
+"w": 1,
+"ru": "Каки́е го́сти? Ко мне то́лько ты хо́дишь.",
+"en": "What guests? You're the only one who visits me."
+},
+{
+"w": 0,
+"ru": "Вот! Потому́ что в холоди́льнике пу́сто.",
+"en": "There! Because your fridge is empty."
+},
+{
+"w": 1,
+"ru": "Мам, мне три́дцать шесть лет.",
+"en": "Mom, I'm thirty-six."
+},
+{
+"w": 0,
+"ru": "И до сих пор без ша́пки. Мёд бери́.",
+"en": "And still no hat. Take the honey."
+},
+{
+"w": 1,
+"ru": "Хорошо́, беру́ мёд. Дово́льна?",
+"en": "Fine, I'm taking the honey. Happy?"
+},
+{
+"w": 0,
+"ru": "Почти́. А тепе́рь плати́, я кошелёк забы́ла.",
+"en": "Almost. Now pay, I forgot my purse."
+}
+]
+},
+{
+"id": "shop-t05",
+"place": "shop",
+"kind": "table",
+"cast": [
+"f",
+"f",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Бы́стро! Го́сти приду́т че́рез час, а до́ма пу́сто.",
+"en": "Quick! The guests come in an hour and there's nothing at home."
+},
+{
+"w": 1,
+"ru": "Споко́йно. Чай, сыр, колбаса́. Что ещё?",
+"en": "Easy. Tea, cheese, sausage. What else?"
+},
+{
+"w": 2,
+"ru": "Пельме́ни! Все лю́бят пельме́ни.",
+"en": "Pelmeni! Everybody loves pelmeni."
+},
+{
+"w": 0,
+"ru": "А ско́лько челове́к придёт?",
+"en": "How many people are coming?"
+},
+{
+"w": 2,
+"ru": "Я ду́мал, ты зна́ешь.",
+"en": "I thought you knew."
+},
+{
+"w": 0,
+"ru": "Отку́да? Э́то же твои́ друзья́.",
+"en": "How would I? They're your friends."
+},
+{
+"w": 2,
+"ru": "Мои́? Я ду́мал, твои́.",
+"en": "Mine? I thought they were yours."
+},
+{
+"w": 1,
+"ru": "Подожди́те. А кто их пригласи́л?",
+"en": "Wait. Who invited them?"
+},
+{
+"w": 0,
+"ru": "Не я.",
+"en": "Not me."
+},
+{
+"w": 2,
+"ru": "И не я. Они́ про́сто написа́ли: «Бу́дем в семь».",
+"en": "Not me either. They just wrote, \"We'll be there at seven.\""
+},
+{
+"w": 1,
+"ru": "Ой. Ка́жется, э́то бы́ло мне.",
+"en": "Oh. I think that was meant for me."
+},
+{
+"w": 0,
+"ru": "Тебе́? А ты где живёшь?",
+"en": "You? And where do you live?"
+},
+{
+"w": 1,
+"ru": "У вас. Уже́ втору́ю неде́лю.",
+"en": "With you. For the second week now."
+}
+]
+},
+{
+"id": "shop-t06",
+"place": "shop",
+"kind": "table",
+"cast": [
+"m",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Заче́м нам мёд? У нас до́ма есть мёд.",
+"en": "Why do we need honey? We have honey at home."
+},
+{
+"w": 1,
+"ru": "Э́то ста́рый. А я боле́ю.",
+"en": "That's old. And I'm ill."
+},
+{
+"w": 0,
+"ru": "Мёд не быва́ет ста́рым. Его́ в пирами́дах нашли́.",
+"en": "Honey never gets old. They found some in the pyramids."
+},
+{
+"w": 1,
+"ru": "Вот и ешь мёд из пирами́ды. А я хочу́ э́тот.",
+"en": "Then you eat honey from a pyramid. I want this one."
+},
+{
+"w": 0,
+"ru": "Пятьсо́т рубле́й! За э́ти де́ньги я сам бу́ду жужжа́ть.",
+"en": "Five hundred rubles! For that money I'll buzz myself."
+},
+{
+"w": 1,
+"ru": "А ско́лько сто́ила твоя́ у́дочка?",
+"en": "And how much was your fishing rod?"
+},
+{
+"w": 0,
+"ru": "Кака́я у́дочка?",
+"en": "What fishing rod?"
+},
+{
+"w": 1,
+"ru": "Кото́рая стои́т за шка́фом. С ле́та.",
+"en": "The one behind the wardrobe. Since summer."
+},
+{
+"w": 0,
+"ru": "А, э́та. Она́ была́ со ски́дкой.",
+"en": "Oh, that one. It was on sale."
+},
+{
+"w": 1,
+"ru": "И ско́лько ры́бы ты пойма́л?",
+"en": "And how many fish have you caught?"
+},
+{
+"w": 0,
+"ru": "Зна́ешь что, бери́ два мёда. Здоро́вье важне́е.",
+"en": "You know what, take two honeys. Health matters more."
+}
+]
+},
+{
+"id": "food-c01",
+"place": "food",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "До́брый день! Ско́лько пельме́ней в по́рции?",
+"en": "Good afternoon! How many dumplings are in a portion?"
+},
+{
+"w": 1,
+"ru": "Двена́дцать. Со смета́ной и́ли с ма́слом?",
+"en": "Twelve. With sour cream or butter?"
+},
+{
+"w": 0,
+"ru": "Со смета́ной. А е́сли я о́чень голо́дный?",
+"en": "With sour cream. And if I'm very hungry?"
+},
+{
+"w": 1,
+"ru": "Тогда́ две по́рции.",
+"en": "Then two portions."
+},
+{
+"w": 0,
+"ru": "А е́сли я на дие́те?",
+"en": "And if I'm on a diet?"
+},
+{
+"w": 1,
+"ru": "Тогда́ то́же двена́дцать, но без хле́ба.",
+"en": "Then it's also twelve, but no bread."
+},
+{
+"w": 0,
+"ru": "Поня́тно. Две по́рции, пожа́луйста. И без хле́ба.",
+"en": "I see. Two portions, please. And no bread."
+},
+{
+"w": 1,
+"ru": "Пра́вильно. Здоро́вье на́до бере́чь. Семьсо́т рубле́й.",
+"en": "Quite right. You have to look after your health. Seven hundred rubles."
+}
+]
+},
+{
+"id": "food-c02",
+"place": "food",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте! Мо́жно борщ, то́лько без свёклы?",
+"en": "Hello! Can I have borscht, but without beetroot?"
+},
+{
+"w": 1,
+"ru": "Без свёклы э́то уже́ не борщ.",
+"en": "Without beetroot it's not borscht any more."
+},
+{
+"w": 0,
+"ru": "А что э́то?",
+"en": "What is it, then?"
+},
+{
+"w": 1,
+"ru": "Суп с капу́стой.",
+"en": "Cabbage soup."
+},
+{
+"w": 0,
+"ru": "О́чень хорошо́. А мо́жно ещё без капу́сты?",
+"en": "Very good. And could it be without cabbage too?"
+},
+{
+"w": 1,
+"ru": "Мо́жно. Э́то у нас чай.",
+"en": "You can. We call that tea."
+},
+{
+"w": 0,
+"ru": "Ла́дно, дава́йте чай. И блины́.",
+"en": "All right, tea then. And some blini."
+},
+{
+"w": 1,
+"ru": "Блины́ с мя́сом и́ли без блино́в?",
+"en": "Blini with meat, or without the blini?"
+}
+]
+},
+{
+"id": "food-c03",
+"place": "food",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Извини́те, у меня́ пробле́ма. Оди́н пельме́нь пусто́й.",
+"en": "Excuse me, I have a problem. One dumpling is empty."
+},
+{
+"w": 1,
+"ru": "Как пусто́й?",
+"en": "What do you mean, empty?"
+},
+{
+"w": 0,
+"ru": "Совсе́м. Те́сто есть, а мя́са нет.",
+"en": "Completely. There's dough, but no meat."
+},
+{
+"w": 1,
+"ru": "Э́то счастли́вый пельме́нь. Зна́чит, бу́дут де́ньги.",
+"en": "That's a lucky dumpling. It means money is coming."
+},
+{
+"w": 0,
+"ru": "Пра́вда? А когда́?",
+"en": "Really? When?"
+},
+{
+"w": 1,
+"ru": "Э́того я не зна́ю. Я то́лько на ку́хне рабо́таю.",
+"en": "That I don't know. I only work in the kitchen."
+},
+{
+"w": 0,
+"ru": "А мо́жно мне но́вый, с мя́сом?",
+"en": "Could I have a new one, with meat?"
+},
+{
+"w": 1,
+"ru": "Мо́жно. Но тогда́ без де́нег.",
+"en": "You can. But then there's no money."
+},
+{
+"w": 0,
+"ru": "Чёрт. Ла́дно, я подожду́.",
+"en": "Damn. All right, I'll wait."
+}
+]
+},
+{
+"id": "food-c04",
+"place": "food",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте! Что у вас есть без мя́са?",
+"en": "Hello! What do you have without meat?"
+},
+{
+"w": 1,
+"ru": "Сала́т, блины́ и компо́т.",
+"en": "Salad, blini and compote."
+},
+{
+"w": 0,
+"ru": "А в сала́те что?",
+"en": "And what's in the salad?"
+},
+{
+"w": 1,
+"ru": "Карто́шка, огурцы́, яйцо́ и немно́го колбасы́.",
+"en": "Potatoes, pickles, egg and a bit of sausage."
+},
+{
+"w": 0,
+"ru": "Но колбаса́ э́то же мя́со!",
+"en": "But sausage is meat!"
+},
+{
+"w": 1,
+"ru": "Де́вушка, вы э́ту колбасу́ не ви́дели.",
+"en": "Miss, you haven't seen this sausage."
+},
+{
+"w": 0,
+"ru": "Тогда́ то́лько блины́, пожа́луйста. Со смета́ной.",
+"en": "Just the blini then, please. With sour cream."
+},
+{
+"w": 1,
+"ru": "Сто во́семьдесят рубле́й. Сади́тесь, я принесу́.",
+"en": "A hundred and eighty rubles. Have a seat, I'll bring them."
+}
+]
+},
+{
+"id": "food-c05",
+"place": "food",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ой. Я, ка́жется, забы́л кошелёк до́ма.",
+"en": "Oh. I think I left my wallet at home."
+},
+{
+"w": 1,
+"ru": "А телефо́н?",
+"en": "And your phone?"
+},
+{
+"w": 0,
+"ru": "Телефо́н есть, но он сел.",
+"en": "I've got it, but the battery's dead."
+},
+{
+"w": 1,
+"ru": "Вы уже́ всё съе́ли?",
+"en": "Have you already eaten everything?"
+},
+{
+"w": 0,
+"ru": "Да. Бы́ло о́чень вку́сно.",
+"en": "Yes. It was delicious."
+},
+{
+"w": 1,
+"ru": "Ничего́, принесёте за́втра. Три́ста пятьдеся́т.",
+"en": "Never mind, bring it tomorrow. Three hundred and fifty."
+},
+{
+"w": 0,
+"ru": "Спаси́бо! Вы мне про́сто так ве́рите?",
+"en": "Thank you! You trust me, just like that?"
+},
+{
+"w": 1,
+"ru": "Нет. Ва́ша ша́пка у меня́. На у́лице ми́нус пятна́дцать.",
+"en": "No. I have your hat. It's minus fifteen outside."
+},
+{
+"w": 0,
+"ru": "Я верну́сь че́рез де́сять мину́т.",
+"en": "I'll be back in ten minutes."
+}
+]
+},
+{
+"id": "food-c06",
+"place": "food",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте! А мо́жно полпо́рции пельме́ней?",
+"en": "Hello! Can I get half a portion of dumplings?"
+},
+{
+"w": 1,
+"ru": "Мо́жно. Сто се́мьдесят пять рубле́й.",
+"en": "You can. A hundred and seventy-five rubles."
+},
+{
+"w": 0,
+"ru": "У меня́ то́лько сто пятьдеся́т. Стипе́ндия в пя́тницу.",
+"en": "I only have a hundred and fifty. My student grant comes on Friday."
+},
+{
+"w": 1,
+"ru": "А что вы у́чите?",
+"en": "What are you studying?"
+},
+{
+"w": 0,
+"ru": "Эконо́мику.",
+"en": "Economics."
+},
+{
+"w": 1,
+"ru": "Ви́жу, о́чень помога́ет.",
+"en": "I can see it's a great help."
+},
+{
+"w": 0,
+"ru": "Я то́лько на пе́рвом ку́рсе!",
+"en": "I'm only in my first year!"
+},
+{
+"w": 1,
+"ru": "Сади́тесь. Бу́дет вам це́лая по́рция. И компо́т.",
+"en": "Sit down. You'll get a whole portion. And a compote."
+},
+{
+"w": 0,
+"ru": "Спаси́бо большо́е! Я в пя́тницу всё верну́.",
+"en": "Thank you so much! I'll pay it all back on Friday."
+}
+]
+},
+{
+"id": "food-c07",
+"place": "food",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Помоги́те, пожа́луйста. У меня́ че́рез пять мину́т свида́ние.",
+"en": "Please help me. I have a date in five minutes."
+},
+{
+"w": 1,
+"ru": "Поздравля́ю. Что бу́дете есть?",
+"en": "Congratulations. What will you have?"
+},
+{
+"w": 0,
+"ru": "Что́-то краси́вое. И без чеснока́.",
+"en": "Something pretty. And without garlic."
+},
+{
+"w": 1,
+"ru": "В борще́ чесно́к. В пельме́нях лук.",
+"en": "There's garlic in the borscht. There's onion in the dumplings."
+},
+{
+"w": 0,
+"ru": "Блин. А она́ лю́бит борщ!",
+"en": "Shoot. And she loves borscht!"
+},
+{
+"w": 1,
+"ru": "Тогда́ и вы бери́те борщ. Бу́дете па́хнуть одина́ково.",
+"en": "Then you have borscht too. You'll smell the same."
+},
+{
+"w": 0,
+"ru": "Гениа́льно! Два борща́, пожа́луйста.",
+"en": "Brilliant! Two borschts, please."
+},
+{
+"w": 1,
+"ru": "Пятьсо́т рубле́й. И сними́те це́нник с руба́шки.",
+"en": "Five hundred rubles. And take the price tag off your shirt."
+}
+]
+},
+{
+"id": "food-c08",
+"place": "food",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте! Я вчера́ забы́ла у вас ша́пку.",
+"en": "Hello! I left my hat here yesterday."
+},
+{
+"w": 1,
+"ru": "У меня́ их пять. Кака́я ва́ша?",
+"en": "I have five of them. Which one is yours?"
+},
+{
+"w": 0,
+"ru": "Се́рая. Ста́рая така́я, просто́я.",
+"en": "A gray one. Old, nothing special."
+},
+{
+"w": 1,
+"ru": "Вот се́рая.",
+"en": "Here's a gray one."
+},
+{
+"w": 0,
+"ru": "Ой, а э́та бе́лая чья?",
+"en": "Oh, and whose is this white one?"
+},
+{
+"w": 1,
+"ru": "Не зна́ю. То́чно не ва́ша.",
+"en": "I don't know. Definitely not yours."
+},
+{
+"w": 0,
+"ru": "А мо́жет, я вчера́ была́ в бе́лой?",
+"en": "Maybe I was wearing a white one yesterday?"
+},
+{
+"w": 1,
+"ru": "Же́нщина, э́то моя́ ша́пка.",
+"en": "Ma'am, that's my hat."
+},
+{
+"w": 0,
+"ru": "Краси́вая. Дава́йте се́рую. И оди́н компо́т.",
+"en": "It's lovely. I'll take the gray one. And one compote."
+}
+]
+},
+{
+"id": "food-c09",
+"place": "food",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Скажи́те, а кто у вас де́лает пельме́ни?",
+"en": "Tell me, who makes the dumplings here?"
+},
+{
+"w": 1,
+"ru": "Я де́лаю. Ка́ждое у́тро, с пяти́ часо́в.",
+"en": "I do. Every morning, from five o'clock."
+},
+{
+"w": 0,
+"ru": "Сам я гото́влю то́лько яи́чницу. Вы за́мужем?",
+"en": "I can only cook fried eggs myself. Are you married?"
+},
+{
+"w": 1,
+"ru": "За́мужем. Он то́же снача́ла про пельме́ни спра́шивал.",
+"en": "I am. He also started by asking about the dumplings."
+},
+{
+"w": 0,
+"ru": "И что, он дово́лен?",
+"en": "And is he happy?"
+},
+{
+"w": 1,
+"ru": "Дово́лен. То́лько тепе́рь он встаёт в четы́ре.",
+"en": "He's happy. Only now he gets up at four."
+},
+{
+"w": 0,
+"ru": "Заче́м?",
+"en": "What for?"
+},
+{
+"w": 1,
+"ru": "Лук ре́жет.",
+"en": "He chops the onions."
+},
+{
+"w": 0,
+"ru": "Поня́тно. Тогда́ про́сто одну́ по́рцию, пожа́луйста.",
+"en": "I see. Just one portion then, please."
+}
+]
+},
+{
+"id": "food-c10",
+"place": "food",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "До́брый ве́чер! А сыры́е пельме́ни вы продаёте?",
+"en": "Good evening! Do you sell uncooked dumplings?"
+},
+{
+"w": 1,
+"ru": "Продаём. Килогра́мм семьсо́т рубле́й.",
+"en": "We do. Seven hundred rubles a kilo."
+},
+{
+"w": 0,
+"ru": "Отли́чно. То́лько без паке́та с ва́шим назва́нием.",
+"en": "Great. Just not in a bag with your name on it."
+},
+{
+"w": 1,
+"ru": "Мужу́ ска́жете, что са́ми де́лали?",
+"en": "Will you tell your husband you made them yourself?"
+},
+{
+"w": 0,
+"ru": "Ну да. Он ду́мает, что я хорошо́ гото́влю.",
+"en": "Well, yes. He thinks I'm a good cook."
+},
+{
+"w": 1,
+"ru": "Высо́кий, с бородо́й, в си́ней ку́ртке?",
+"en": "Tall, with a beard, in a blue jacket?"
+},
+{
+"w": 0,
+"ru": "Да. А отку́да вы зна́ете?",
+"en": "Yes. How do you know?"
+},
+{
+"w": 1,
+"ru": "Он тут обе́дает ка́ждый день. Говори́т, до́ма то́чно таки́е же.",
+"en": "He has lunch here every day. He says he gets exactly the same ones at home."
+}
+]
+},
+{
+"id": "food-t01",
+"place": "food",
+"kind": "table",
+"cast": [
+"m",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Приве́т! Э́то ты? Я тебя́ не сра́зу узна́л.",
+"en": "Hi! Is that you? I didn't recognize you right away."
+},
+{
+"w": 1,
+"ru": "А я тебя́ вообще́ не узна́ла. На фо́то у тебя́ во́лосы.",
+"en": "I didn't recognize you at all. You have hair in your photo."
+},
+{
+"w": 0,
+"ru": "Э́то ста́рое фо́то.",
+"en": "It's an old photo."
+},
+{
+"w": 1,
+"ru": "Наско́лько ста́рое?",
+"en": "How old?"
+},
+{
+"w": 0,
+"ru": "Ну, лет де́сять. А у тебя́ на фо́то мо́ре.",
+"en": "Well, about ten years. And your photo has the sea in it."
+},
+{
+"w": 1,
+"ru": "Мо́ре настоя́щее. То́лько я там не была́.",
+"en": "The sea is real. I just haven't been there."
+},
+{
+"w": 0,
+"ru": "Как э́то?",
+"en": "How come?"
+},
+{
+"w": 1,
+"ru": "Э́то стена́ у стомато́лога. Краси́вая, пра́вда?",
+"en": "It's the wall at my dentist's. Pretty, isn't it?"
+},
+{
+"w": 0,
+"ru": "Хорошо́. Дава́й че́стно. Я не дире́ктор, я води́тель.",
+"en": "Okay. Let's be honest. I'm not a director, I'm a driver."
+},
+{
+"w": 1,
+"ru": "А мне не три́дцать, а три́дцать во́семь.",
+"en": "And I'm not thirty, I'm thirty-eight."
+},
+{
+"w": 0,
+"ru": "Сла́ва бо́гу. Мне со́рок два.",
+"en": "Thank God. I'm forty-two."
+},
+{
+"w": 1,
+"ru": "Ну вот, норма́льное свида́ние. Ты пельме́ни бу́дешь?",
+"en": "There we go, a normal date. Are you having dumplings?"
+}
+]
+},
+{
+"id": "food-t02",
+"place": "food",
+"kind": "table",
+"cast": [
+"f",
+"m",
+"f"
+],
+"ages": [
+"y",
+"o",
+"o"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Мам, пап, то́лько не крича́те. Я ушла́ из университе́та.",
+"en": "Mom, Dad, just don't shout. I've left university."
+},
+{
+"w": 1,
+"ru": "Что зна́чит ушла́? Куда́?",
+"en": "What do you mean, left? To go where?"
+},
+{
+"w": 0,
+"ru": "На ку́рсы. Я хочу́ де́лать то́рты.",
+"en": "To a course. I want to make cakes."
+},
+{
+"w": 2,
+"ru": "Го́споди. Три го́да учи́ла пра́во!",
+"en": "Good Lord. Three years of studying law!"
+},
+{
+"w": 0,
+"ru": "Мам, я ненави́жу пра́во.",
+"en": "Mom, I hate law."
+},
+{
+"w": 1,
+"ru": "А кто бу́дет нам помога́ть с кварти́рой?",
+"en": "And who's going to help us with the apartment?"
+},
+{
+"w": 0,
+"ru": "Найдёте юри́ста. А торт на юбиле́й кто сде́лает?",
+"en": "You'll find a lawyer. But who'll make the cake for your anniversary?"
+},
+{
+"w": 2,
+"ru": "Подожди́. То есть торт в суббо́ту де́лала ты?",
+"en": "Wait. So it was you who made the cake on Saturday?"
+},
+{
+"w": 0,
+"ru": "Я. Вы сказа́ли, что он из дорого́го магази́на.",
+"en": "Me. You said it was from an expensive shop."
+},
+{
+"w": 1,
+"ru": "Я съел четы́ре куска́.",
+"en": "I ate four pieces."
+},
+{
+"w": 2,
+"ru": "Пять. Я счита́ла.",
+"en": "Five. I was counting."
+},
+{
+"w": 1,
+"ru": "Ну ла́дно. Юри́стов и так мно́го.",
+"en": "Oh, all right. There are plenty of lawyers already."
+}
+]
+},
+{
+"id": "food-t03",
+"place": "food",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ты ви́дел письмо́ от нача́льника?",
+"en": "Did you see the email from the boss?"
+},
+{
+"w": 1,
+"ru": "Како́е? Про но́вый ко́фе?",
+"en": "Which one? About the new coffee?"
+},
+{
+"w": 0,
+"ru": "Нет, про рабо́ту в суббо́ту. Я отве́тила Ле́не.",
+"en": "No, about working on Saturday. I replied to Lena."
+},
+{
+"w": 1,
+"ru": "И что ты написа́ла?",
+"en": "And what did you write?"
+},
+{
+"w": 0,
+"ru": "Что он ста́рый козёл и пусть сам рабо́тает.",
+"en": "That he's an old goat and can work himself."
+},
+{
+"w": 1,
+"ru": "Ну, норма́льно. Все так ду́мают.",
+"en": "Well, that's fine. Everyone thinks so."
+},
+{
+"w": 0,
+"ru": "Я отве́тила не Ле́не. Я отве́тила всем.",
+"en": "I didn't reply to Lena. I replied to everyone."
+},
+{
+"w": 1,
+"ru": "Всем? Блин! И ему́?",
+"en": "Everyone? Damn! Him too?"
+},
+{
+"w": 0,
+"ru": "И ему́. И дире́ктору. И како́му-то Па́влу.",
+"en": "Him too. And the director. And some Pavel."
+},
+{
+"w": 1,
+"ru": "И что они́ отве́тили?",
+"en": "And what did they say?"
+},
+{
+"w": 0,
+"ru": "Нача́льник молчи́т. А дире́ктор поста́вил серде́чко.",
+"en": "The boss is silent. But the director sent a heart."
+},
+{
+"w": 1,
+"ru": "Серде́чко? Слу́шай, проси́ повыше́ние.",
+"en": "A heart? Listen, ask for a raise."
+}
+]
+},
+{
+"id": "food-t04",
+"place": "food",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Серёжа! Не мо́жет быть! Ско́лько лет!",
+"en": "Seryozha! It can't be! It's been years!"
+},
+{
+"w": 1,
+"ru": "Приве́т! Да, вре́мя лети́т. Сади́сь!",
+"en": "Hi! Yes, time flies. Sit down!"
+},
+{
+"w": 0,
+"ru": "Ты совсе́м не измени́лся. То́лько у́ши други́е.",
+"en": "You haven't changed at all. Only your ears are different."
+},
+{
+"w": 1,
+"ru": "Спаси́бо. Ты то́же о́чень хорошо́ вы́глядишь.",
+"en": "Thanks. You look very good too."
+},
+{
+"w": 0,
+"ru": "А по́мнишь на́шу учи́тельницу по матема́тике?",
+"en": "Do you remember our maths teacher?"
+},
+{
+"w": 1,
+"ru": "Коне́чно. Тако́й стро́гий мужчи́на.",
+"en": "Of course. Such a strict man."
+},
+{
+"w": 0,
+"ru": "Э́то была́ же́нщина. Ты в како́й шко́ле учи́лся?",
+"en": "It was a woman. Which school did you go to?"
+},
+{
+"w": 1,
+"ru": "В две́сти второ́й. А ты?",
+"en": "Number two hundred and two. And you?"
+},
+{
+"w": 0,
+"ru": "В пя́той. Подожди́. Ты вообще́ Серёжа?",
+"en": "Number five. Wait. Are you even Seryozha?"
+},
+{
+"w": 1,
+"ru": "Серёжа. То́лько, ка́жется, не твой.",
+"en": "I am Seryozha. Just not yours, I think."
+},
+{
+"w": 0,
+"ru": "Чёрт. А почему́ ты молча́л?",
+"en": "Damn. Why didn't you say anything?"
+},
+{
+"w": 1,
+"ru": "Ты так обра́довалась. И я сего́дня оди́н обе́даю.",
+"en": "You were so happy. And I'm having lunch alone today."
+},
+{
+"w": 0,
+"ru": "Ла́дно, дава́й обе́дать. Расска́зывай, как жизнь.",
+"en": "Fine, let's have lunch. So tell me, how's life?"
+}
+]
+},
+{
+"id": "food-t05",
+"place": "food",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Нам на́до поговори́ть.",
+"en": "We need to talk."
+},
+{
+"w": 1,
+"ru": "Опя́ть про посу́ду?",
+"en": "About the dishes again?"
+},
+{
+"w": 0,
+"ru": "Нет. Я ду́маю, нам на́до расста́ться.",
+"en": "No. I think we should break up."
+},
+{
+"w": 1,
+"ru": "Что? Пря́мо сейча́с? Мне ещё борщ не принесли́.",
+"en": "What? Right now? They haven't even brought my borscht."
+},
+{
+"w": 0,
+"ru": "Вот ви́дишь! Я про нас, а ты про борщ.",
+"en": "You see! I'm talking about us, and you're talking about borscht."
+},
+{
+"w": 1,
+"ru": "Хорошо́, извини́. У тебя́ кто́-то есть?",
+"en": "Okay, sorry. Is there someone else?"
+},
+{
+"w": 0,
+"ru": "Нет. Я про́сто уста́ла. А тебе́ всё равно́.",
+"en": "No. I'm just tired. And you don't care."
+},
+{
+"w": 1,
+"ru": "Мне не всё равно́. А кот?",
+"en": "I do care. What about the cat?"
+},
+{
+"w": 0,
+"ru": "Кот живёт со мной.",
+"en": "The cat lives with me."
+},
+{
+"w": 1,
+"ru": "Но он спит то́лько на мне!",
+"en": "But he only sleeps on me!"
+},
+{
+"w": 0,
+"ru": "Хорошо́. По суббо́там мо́жешь приходи́ть к коту́.",
+"en": "All right. You can visit the cat on Saturdays."
+},
+{
+"w": 1,
+"ru": "А ты бу́дешь до́ма?",
+"en": "Will you be home?"
+},
+{
+"w": 0,
+"ru": "Посмо́трим. Е́сли помо́ешь посу́ду.",
+"en": "We'll see. If you do the dishes."
+}
+]
+},
+{
+"id": "food-t06",
+"place": "food",
+"kind": "table",
+"cast": [
+"m",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Спаси́бо, что пришла́. У меня́ непросто́й разгово́р.",
+"en": "Thanks for coming. This isn't an easy conversation."
+},
+{
+"w": 1,
+"ru": "Вы пе́рвый раз пригласи́ли меня́ на обе́д. Я уже́ бою́сь.",
+"en": "It's the first time you've invited me to lunch. I'm already scared."
+},
+{
+"w": 0,
+"ru": "Ты хоро́ший рабо́тник. Про́сто отли́чный.",
+"en": "You're a good worker. Simply excellent."
+},
+{
+"w": 1,
+"ru": "Так. Зна́чит, вы меня́ увольня́ете.",
+"en": "Right. So you're firing me."
+},
+{
+"w": 0,
+"ru": "Ну, у фи́рмы сейча́с нет де́нег.",
+"en": "Well, the company has no money right now."
+},
+{
+"w": 1,
+"ru": "А но́вая маши́на у вас отку́да?",
+"en": "So where did your new car come from?"
+},
+{
+"w": 0,
+"ru": "Э́то друго́е. Мы тебе́ запла́тим за три ме́сяца.",
+"en": "That's different. We'll pay you for three months."
+},
+{
+"w": 1,
+"ru": "За три? То́чно?",
+"en": "For three? Are you sure?"
+},
+{
+"w": 0,
+"ru": "То́чно. Вот докуме́нты.",
+"en": "Quite sure. Here are the papers."
+},
+{
+"w": 1,
+"ru": "Дава́йте ру́чку. Всё, подписа́ла.",
+"en": "Give me a pen. There, signed."
+},
+{
+"w": 0,
+"ru": "Ты так споко́йно! Я ду́мал, бу́дут слёзы.",
+"en": "You're so calm! I thought there'd be tears."
+},
+{
+"w": 1,
+"ru": "Я в понеде́льник выхожу́ на но́вую рабо́ту. Хоте́ла сказа́ть за́втра.",
+"en": "I start a new job on Monday. I was going to tell you tomorrow."
+}
+]
+},
+{
+"id": "food-t07",
+"place": "food",
+"kind": "table",
+"cast": [
+"f",
+"m",
+"m"
+],
+"ages": [
+"o",
+"o",
+"y"
+],
+"lines": [
+{
+"w": 0,
+"ru": "С днём рожде́ния! Со́рок лет, поду́мать то́лько!",
+"en": "Happy birthday! Forty years old, just think!"
+},
+{
+"w": 1,
+"ru": "Ти́хо ты. Не на́до так гро́мко.",
+"en": "Quiet. Not so loud."
+},
+{
+"w": 2,
+"ru": "Вот, э́то тебе́ от нас. Открыва́й!",
+"en": "Here, this is for you from us. Open it!"
+},
+{
+"w": 1,
+"ru": "Лёгкое. Де́ньги?",
+"en": "It's light. Money?"
+},
+{
+"w": 0,
+"ru": "Лу́чше! Абонеме́нт в спортза́л. На год!",
+"en": "Better! A gym membership. For a year!"
+},
+{
+"w": 1,
+"ru": "Поня́тно. Зна́чит, я то́лстый.",
+"en": "I see. So I'm fat."
+},
+{
+"w": 2,
+"ru": "Никто́ так не говори́л.",
+"en": "Nobody said that."
+},
+{
+"w": 0,
+"ru": "Ты сам говори́л, что хо́чешь бе́гать.",
+"en": "You said yourself that you want to run."
+},
+{
+"w": 1,
+"ru": "Я говори́л, что хочу́ убежа́ть.",
+"en": "I said I wanted to run away."
+},
+{
+"w": 2,
+"ru": "Ну, трениро́вка всё равно́ нужна́.",
+"en": "Well, you still need training for that."
+},
+{
+"w": 1,
+"ru": "А что вам на со́рок лет подари́ли?",
+"en": "And what did you two get when you turned forty?"
+},
+{
+"w": 0,
+"ru": "Ему́ то́же абонеме́нт. Э́то он и есть.",
+"en": "He got a membership too. This is that one."
+}
+]
+},
+{
+"id": "food-t08",
+"place": "food",
+"kind": "table",
+"cast": [
+"f",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ну как но́вая кварти́ра?",
+"en": "So how's the new apartment?"
+},
+{
+"w": 1,
+"ru": "Как сказа́ть. Горя́чая вода́ есть. По вто́рникам.",
+"en": "How shall I put it. There's hot water. On Tuesdays."
+},
+{
+"w": 0,
+"ru": "Ничего́ себе́. А сосе́ди?",
+"en": "Wow. And the neighbors?"
+},
+{
+"w": 1,
+"ru": "Наверху́ ма́льчик у́чится игра́ть на бараба́не.",
+"en": "Upstairs a boy is learning to play the drums."
+},
+{
+"w": 0,
+"ru": "Ужа́сно. А внизу́?",
+"en": "Awful. And downstairs?"
+},
+{
+"w": 1,
+"ru": "А внизу́ его́ учи́тель.",
+"en": "Downstairs is his teacher."
+},
+{
+"w": 0,
+"ru": "Но в объявле́нии бы́ло напи́сано: вид на парк!",
+"en": "But the ad said: view of the park!"
+},
+{
+"w": 1,
+"ru": "Парк есть. На карти́не в коридо́ре.",
+"en": "There is a park. In a picture in the hall."
+},
+{
+"w": 0,
+"ru": "И ско́лько ты пла́тишь?",
+"en": "And how much do you pay?"
+},
+{
+"w": 1,
+"ru": "Два́дцать ты́сяч.",
+"en": "Twenty thousand."
+},
+{
+"w": 0,
+"ru": "Два́дцать? В Москве́? А там ещё одна́ ко́мната есть?",
+"en": "Twenty? In Moscow? Is there another room there?"
+},
+{
+"w": 1,
+"ru": "Есть. Но в ней живёт хозя́ин.",
+"en": "There is. But the landlord lives in it."
+},
+{
+"w": 0,
+"ru": "А он жена́т?",
+"en": "Is he married?"
+}
+]
+},
+{
+"id": "food-t09",
+"place": "food",
+"kind": "table",
+"cast": [
+"m",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Мы взя́ли соба́ку.",
+"en": "We got a dog."
+},
+{
+"w": 1,
+"ru": "Да ты что! Каку́ю?",
+"en": "No way! What kind?"
+},
+{
+"w": 0,
+"ru": "Ма́ленькую. Ну, нам так сказа́ли.",
+"en": "A small one. Well, that's what they told us."
+},
+{
+"w": 1,
+"ru": "И что?",
+"en": "And?"
+},
+{
+"w": 0,
+"ru": "Прошло́ три ме́сяца. Она́ ест бо́льше меня́.",
+"en": "Three months have passed. She eats more than me."
+},
+{
+"w": 1,
+"ru": "А где она́ спит?",
+"en": "And where does she sleep?"
+},
+{
+"w": 0,
+"ru": "На крова́ти. А мы с жено́й на дива́не.",
+"en": "On the bed. My wife and I are on the sofa."
+},
+{
+"w": 1,
+"ru": "Ты ей скажи́: нельзя́!",
+"en": "You should tell her no!"
+},
+{
+"w": 0,
+"ru": "Я говори́л. Она́ смо́трит на меня́ и вздыха́ет.",
+"en": "I did. She looks at me and sighs."
+},
+{
+"w": 1,
+"ru": "А ветерина́р что говори́т?",
+"en": "And what does the vet say?"
+},
+{
+"w": 0,
+"ru": "Говори́т, хоро́ший щено́к. Ещё вы́растет.",
+"en": "He says she's a good puppy. She'll still grow."
+},
+{
+"w": 1,
+"ru": "Вы́растет? И что вы бу́дете де́лать?",
+"en": "Grow? So what are you going to do?"
+},
+{
+"w": 0,
+"ru": "И́щем кварти́ру побо́льше. Соба́ке те́сно.",
+"en": "We're looking for a bigger apartment. The dog needs more space."
+}
+]
+},
+{
+"id": "food-t10",
+"place": "food",
+"kind": "table",
+"cast": [
+"f",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ты слы́шала про Тама́ру с тре́тьего этажа́?",
+"en": "Have you heard about Tamara from the third floor?"
+},
+{
+"w": 1,
+"ru": "Нет! Что случи́лось?",
+"en": "No! What happened?"
+},
+{
+"w": 0,
+"ru": "К ней хо́дит мужчи́на. Молодо́й. Ка́ждую сре́ду.",
+"en": "A man comes to see her. A young one. Every Wednesday."
+},
+{
+"w": 1,
+"ru": "Да ла́дно! Ей же се́мьдесят лет!",
+"en": "Come on! She's seventy!"
+},
+{
+"w": 0,
+"ru": "Вот и́менно. И всегда́ с большо́й су́мкой.",
+"en": "Exactly. And always with a big bag."
+},
+{
+"w": 1,
+"ru": "А ско́лько он там сиди́т?",
+"en": "And how long does he stay?"
+},
+{
+"w": 0,
+"ru": "Ро́вно час. А пото́м она́ поёт.",
+"en": "Exactly one hour. And afterwards she sings."
+},
+{
+"w": 1,
+"ru": "Поёт? Подожди́. Тако́й в очка́х?",
+"en": "She sings? Wait. The one with glasses?"
+},
+{
+"w": 0,
+"ru": "Да! Ты его́ зна́ешь?",
+"en": "Yes! Do you know him?"
+},
+{
+"w": 1,
+"ru": "Э́то массажи́ст! Мне он то́же ну́жен, спина́ боли́т.",
+"en": "That's a masseur! I need him too, my back hurts."
+},
+{
+"w": 0,
+"ru": "А ско́лько сто́ит?",
+"en": "And how much does it cost?"
+},
+{
+"w": 1,
+"ru": "Ты́сяча пятьсо́т. Пенсионе́рам ски́дка.",
+"en": "One and a half thousand. Discount for pensioners."
+},
+{
+"w": 0,
+"ru": "Дай но́мер. То́лько никому́ не говори́.",
+"en": "Give me the number. Just don't tell anyone."
+}
+]
+},
+{
+"id": "food-t11",
+"place": "food",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Не спра́шивай.",
+"en": "Don't ask."
+},
+{
+"w": 1,
+"ru": "Опя́ть не сдала́ на права́?",
+"en": "Failed your driving test again?"
+},
+{
+"w": 0,
+"ru": "Пя́тый раз. Пя́тый!",
+"en": "The fifth time. Fifth!"
+},
+{
+"w": 1,
+"ru": "А что на э́тот раз?",
+"en": "And what was it this time?"
+},
+{
+"w": 0,
+"ru": "Я останови́лась и пропусти́ла ба́бушку.",
+"en": "I stopped and let an old lady cross."
+},
+{
+"w": 1,
+"ru": "Но э́то же пра́вильно!",
+"en": "But that's the right thing to do!"
+},
+{
+"w": 0,
+"ru": "Ба́бушка не хоте́ла переходи́ть. Она́ ждала́ авто́бус.",
+"en": "She didn't want to cross. She was waiting for the bus."
+},
+{
+"w": 1,
+"ru": "И до́лго ты стоя́ла?",
+"en": "And how long were you standing there?"
+},
+{
+"w": 0,
+"ru": "Мину́т семь. Мы о́бе бы́ли о́чень ве́жливые.",
+"en": "About seven minutes. We were both very polite."
+},
+{
+"w": 1,
+"ru": "А инстру́ктор что?",
+"en": "And the instructor?"
+},
+{
+"w": 0,
+"ru": "Вы́шел и пое́хал домо́й. На том авто́бусе.",
+"en": "He got out and went home. On that bus."
+},
+{
+"w": 1,
+"ru": "Слу́шай, а мо́жет, метро́?",
+"en": "Listen, how about the metro?"
+}
+]
+},
+{
+"id": "food-t12",
+"place": "food",
+"kind": "table",
+"cast": [
+"m",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "То́лько не серди́сь. Я купи́л одну́ вещь.",
+"en": "Just don't be angry. I bought something."
+},
+{
+"w": 1,
+"ru": "Каку́ю вещь?",
+"en": "What thing?"
+},
+{
+"w": 0,
+"ru": "О́чень поле́зную. Со ски́дкой.",
+"en": "A very useful one. On sale."
+},
+{
+"w": 1,
+"ru": "Говори́ уже́.",
+"en": "Just say it."
+},
+{
+"w": 0,
+"ru": "Ло́дку.",
+"en": "A boat."
+},
+{
+"w": 1,
+"ru": "Каку́ю ло́дку? Мы живём на девя́том этаже́!",
+"en": "What boat? We live on the ninth floor!"
+},
+{
+"w": 0,
+"ru": "Ле́том бу́дем е́здить на о́зеро.",
+"en": "In the summer we'll go to the lake."
+},
+{
+"w": 1,
+"ru": "На чём? Маши́ну мы про́дали.",
+"en": "How? We sold the car."
+},
+{
+"w": 0,
+"ru": "Вот на э́ти де́ньги я и купи́л.",
+"en": "Well, that's the money I used."
+},
+{
+"w": 1,
+"ru": "Го́споди. И где она́ сейча́с?",
+"en": "Good Lord. And where is it now?"
+},
+{
+"w": 0,
+"ru": "В ва́нной. Ты то́лько не мо́йся сего́дня.",
+"en": "In the bathroom. Just don't take a bath today."
+},
+{
+"w": 1,
+"ru": "Я сего́дня ночу́ю у ма́мы. А ты спи в ло́дке.",
+"en": "I'm sleeping at my mom's tonight. And you can sleep in the boat."
+}
+]
+},
+{
+"id": "food-t13",
+"place": "food",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"ages": [
+"o",
+"y"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ты мне две неде́ли не звони́л.",
+"en": "You haven't called me for two weeks."
+},
+{
+"w": 1,
+"ru": "Мам, я звони́л в воскресе́нье.",
+"en": "Mom, I called on Sunday."
+},
+{
+"w": 0,
+"ru": "Ты спроси́л, как стира́ть сви́тер. Э́то не звоно́к.",
+"en": "You asked how to wash a sweater. That's not a call."
+},
+{
+"w": 1,
+"ru": "А как ты живёшь, мам?",
+"en": "And how are you, Mom?"
+},
+{
+"w": 0,
+"ru": "Норма́льно. Ешь, ты тако́й худо́й.",
+"en": "Fine. Eat, you're so thin."
+},
+{
+"w": 1,
+"ru": "Я попра́вился на пять кило́.",
+"en": "I've put on five kilos."
+},
+{
+"w": 0,
+"ru": "Я и говорю́: лицо́ худо́е. А де́вушка у тебя́ есть?",
+"en": "That's what I'm saying: your face is thin. Do you have a girlfriend?"
+},
+{
+"w": 1,
+"ru": "Есть. Уже́ полго́да.",
+"en": "I do. For six months already."
+},
+{
+"w": 0,
+"ru": "Полго́да? И ты молчи́шь? Как её зову́т?",
+"en": "Six months? And you say nothing? What's her name?"
+},
+{
+"w": 1,
+"ru": "О́ля. Она́ зна́ет, как стира́ть сви́тер.",
+"en": "Olya. She knows how to wash a sweater."
+},
+{
+"w": 0,
+"ru": "Тогда́ заче́м ты мне звони́л?",
+"en": "Then why did you call me?"
+},
+{
+"w": 1,
+"ru": "Соску́чился. Про́сто не знал, как сказа́ть.",
+"en": "I missed you. I just didn't know how to say it."
+},
+{
+"w": 0,
+"ru": "Дурачо́к. Ешь, осты́нет.",
+"en": "Silly boy. Eat, it's getting cold."
+}
+]
+},
+{
+"id": "food-t14",
+"place": "food",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ма́ма встреча́ется с мужчи́ной.",
+"en": "Mom is seeing a man."
+},
+{
+"w": 1,
+"ru": "На́ша ма́ма? С каки́м мужчи́ной?",
+"en": "Our mom? What man?"
+},
+{
+"w": 0,
+"ru": "Они́ познако́мились на та́нцах.",
+"en": "They met at dancing."
+},
+{
+"w": 1,
+"ru": "Ма́ма хо́дит на та́нцы? С её коле́ном?",
+"en": "Mom goes dancing? With her knee?"
+},
+{
+"w": 0,
+"ru": "Говори́т, коле́но прошло́.",
+"en": "She says her knee is better."
+},
+{
+"w": 1,
+"ru": "И кто он? Ты его́ ви́дела?",
+"en": "And who is he? Have you seen him?"
+},
+{
+"w": 0,
+"ru": "Ви́дела. И ты его́ зна́ешь. Ви́ктор Петро́вич.",
+"en": "I have. And you know him. Viktor Petrovich."
+},
+{
+"w": 1,
+"ru": "Наш учи́тель физкульту́ры? Он мне дво́йку поста́вил!",
+"en": "Our PE teacher? He gave me an F!"
+},
+{
+"w": 0,
+"ru": "Он тебя́ по́мнит. Спра́шивал, на́чал ли ты бе́гать.",
+"en": "He remembers you. He asked if you've started running."
+},
+{
+"w": 1,
+"ru": "Кошма́р. И что, он придёт на Но́вый год?",
+"en": "What a nightmare. So is he coming for New Year's?"
+},
+{
+"w": 0,
+"ru": "Придёт. И принесёт лы́жи. Для всех.",
+"en": "He is. And he's bringing skis. For everyone."
+}
+]
+},
+{
+"id": "food-t15",
+"place": "food",
+"kind": "table",
+"cast": [
+"m",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Был вчера́ у врача́.",
+"en": "I saw the doctor yesterday."
+},
+{
+"w": 1,
+"ru": "И что он сказа́л?",
+"en": "And what did he say?"
+},
+{
+"w": 0,
+"ru": "Нельзя́ жи́рное, нельзя́ солёное, нельзя́ пи́во.",
+"en": "No fatty food, no salty food, no beer."
+},
+{
+"w": 1,
+"ru": "А что мо́жно?",
+"en": "So what can you have?"
+},
+{
+"w": 0,
+"ru": "Ка́шу. И гуля́ть.",
+"en": "Porridge. And walks."
+},
+{
+"w": 1,
+"ru": "А почему́ у тебя́ тогда́ две по́рции пельме́ней?",
+"en": "Then why do you have two portions of dumplings?"
+},
+{
+"w": 0,
+"ru": "Я же сюда́ пешко́м пришёл.",
+"en": "I walked here, didn't I?"
+},
+{
+"w": 1,
+"ru": "А пи́во?",
+"en": "And the beer?"
+},
+{
+"w": 0,
+"ru": "Врач сказа́л: пе́йте бо́льше.",
+"en": "The doctor said: drink more."
+},
+{
+"w": 1,
+"ru": "Он говори́л про во́ду!",
+"en": "He meant water!"
+},
+{
+"w": 0,
+"ru": "Он не уточни́л.",
+"en": "He didn't specify."
+},
+{
+"w": 1,
+"ru": "А жена́ зна́ет?",
+"en": "Does your wife know?"
+},
+{
+"w": 0,
+"ru": "Жена́ ду́мает, что я гуля́ю.",
+"en": "My wife thinks I'm out for a walk."
+}
+]
+},
+{
+"id": "food-t16",
+"place": "food",
+"kind": "table",
+"cast": [
+"f",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Смотри́, что пришло́. Приглаше́ние на сва́дьбу.",
+"en": "Look what came. A wedding invitation."
+},
+{
+"w": 1,
+"ru": "О! А кто же́нится?",
+"en": "Oh! Who's getting married?"
+},
+{
+"w": 0,
+"ru": "Мой бы́вший муж.",
+"en": "My ex-husband."
+},
+{
+"w": 1,
+"ru": "Да ла́дно! И он тебя́ пригласи́л?",
+"en": "No way! And he invited you?"
+},
+{
+"w": 0,
+"ru": "Не он. Его́ неве́ста. Мы с ней подру́ги.",
+"en": "Not him. His bride. We're friends."
+},
+{
+"w": 1,
+"ru": "Как э́то подру́ги?",
+"en": "What do you mean, friends?"
+},
+{
+"w": 0,
+"ru": "Она́ позвони́ла и спроси́ла: он всегда́ так храпи́т?",
+"en": "She called and asked: does he always snore like that?"
+},
+{
+"w": 1,
+"ru": "И что ты сказа́ла?",
+"en": "And what did you say?"
+},
+{
+"w": 0,
+"ru": "Пра́вду. Мы говори́ли три часа́.",
+"en": "The truth. We talked for three hours."
+},
+{
+"w": 1,
+"ru": "И она́ всё равно́ выхо́дит за́муж?",
+"en": "And she's still marrying him?"
+},
+{
+"w": 0,
+"ru": "Да. Говори́т, тепе́рь хотя́ бы есть кому́ звони́ть.",
+"en": "Yes. She says at least now she has someone to call."
+},
+{
+"w": 1,
+"ru": "А что пода́ришь?",
+"en": "And what will you give them?"
+},
+{
+"w": 0,
+"ru": "Ей беру́ши. А ему́ ничего́.",
+"en": "Earplugs for her. Nothing for him."
+}
+]
+},
+{
+"id": "food-t17",
+"place": "food",
+"kind": "table",
+"cast": [
+"m",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Дава́й перее́дем на мо́ре.",
+"en": "Let's move to the seaside."
+},
+{
+"w": 1,
+"ru": "Опя́ть? Ты э́то говори́шь ка́ждую зи́му.",
+"en": "Again? You say that every winter."
+},
+{
+"w": 0,
+"ru": "А в э́тот раз серьёзно. Там сейча́с плюс пятна́дцать.",
+"en": "This time I'm serious. It's plus fifteen there now."
+},
+{
+"w": 1,
+"ru": "И что мы там бу́дем де́лать?",
+"en": "And what would we do there?"
+},
+{
+"w": 0,
+"ru": "Откро́ем ма́ленькое кафе́. Ты гото́вишь, я говорю́ с людьми́.",
+"en": "We'll open a little café. You cook, I talk to people."
+},
+{
+"w": 1,
+"ru": "То есть я рабо́таю, а ты отдыха́ешь.",
+"en": "So I work and you relax."
+},
+{
+"w": 0,
+"ru": "Почему́? Говори́ть с людьми́ то́же тру́дно.",
+"en": "Why? Talking to people is hard too."
+},
+{
+"w": 1,
+"ru": "Ты с сосе́дом пять лет не здоро́ваешься.",
+"en": "You haven't said hello to our neighbor in five years."
+},
+{
+"w": 0,
+"ru": "Он моё ме́сто на парко́вке за́нял!",
+"en": "He took my parking space!"
+},
+{
+"w": 1,
+"ru": "Вчера́ он спра́шивал про на́шу кварти́ру. Хо́чет купи́ть.",
+"en": "Yesterday he asked about our apartment. He wants to buy it."
+},
+{
+"w": 0,
+"ru": "Ему́? Никогда́! Всё, никуда́ не е́дем.",
+"en": "Him? Never! That's it, we're not going anywhere."
+},
+{
+"w": 1,
+"ru": "Вот и хорошо́. Ешь блины́.",
+"en": "Good. Eat your blini."
+}
+]
+},
+{
+"id": "food-t18",
+"place": "food",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Меня́ сего́дня вы́звали в шко́лу.",
+"en": "I got called in to the school today."
+},
+{
+"w": 1,
+"ru": "Что он опя́ть сде́лал?",
+"en": "What did he do this time?"
+},
+{
+"w": 0,
+"ru": "Наш сын продаёт дома́шнее зада́ние.",
+"en": "Our son is selling homework."
+},
+{
+"w": 1,
+"ru": "Как продаёт? Он же сам его́ не де́лает!",
+"en": "Selling it how? He doesn't even do his own!"
+},
+{
+"w": 0,
+"ru": "И́менно. Он покупа́ет у отли́чницы и продаёт кла́ссу.",
+"en": "Exactly. He buys it from the top student and sells it to the class."
+},
+{
+"w": 1,
+"ru": "И почём?",
+"en": "For how much?"
+},
+{
+"w": 0,
+"ru": "Покупа́ет за пятьдеся́т, продаёт за сто.",
+"en": "He buys for fifty and sells for a hundred."
+},
+{
+"w": 1,
+"ru": "Ничего́ себе́. В де́сять лет!",
+"en": "Wow. At ten years old!"
+},
+{
+"w": 0,
+"ru": "Не улыба́йся! Э́то серьёзно.",
+"en": "Don't smile! This is serious."
+},
+{
+"w": 1,
+"ru": "Я не улыба́юсь. А что сказа́ла учи́тельница?",
+"en": "I'm not smiling. What did the teacher say?"
+},
+{
+"w": 0,
+"ru": "Что по матема́тике у него́ тепе́рь пятёрка.",
+"en": "That he now has top marks in maths."
+},
+{
+"w": 1,
+"ru": "Ви́дишь? А ско́лько он зарабо́тал?",
+"en": "You see? And how much has he made?"
+},
+{
+"w": 0,
+"ru": "Бо́льше, чем ты за э́ту неде́лю.",
+"en": "More than you did this week."
+}
+]
+},
+{
+"id": "bar-c01",
+"place": "bar",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "До́брый ве́чер! Како́е у вас есть пи́во?",
+"en": "Good evening! What beer do you have?"
+},
+{
+"w": 1,
+"ru": "Холо́дное.",
+"en": "Cold."
+},
+{
+"w": 0,
+"ru": "А ещё како́е?",
+"en": "And what else?"
+},
+{
+"w": 1,
+"ru": "Тёплое. Но его́ никто́ не берёт.",
+"en": "Warm. But nobody orders it."
+},
+{
+"w": 0,
+"ru": "Тогда́ холо́дное. А оно́ све́тлое и́ли тёмное?",
+"en": "Cold, then. Is it light or dark?"
+},
+{
+"w": 1,
+"ru": "Сейча́с све́тлое. Когда́ ла́мпа не рабо́тает, тёмное.",
+"en": "Light at the moment. When the lamp's broken, dark."
+},
+{
+"w": 0,
+"ru": "Поня́тно. Одно́ холо́дное, пожа́луйста.",
+"en": "I see. One cold one, please."
+},
+{
+"w": 1,
+"ru": "Сто во́семьдесят. Ви́дите, не так сло́жно.",
+"en": "A hundred and eighty. See, not so difficult."
+}
+]
+},
+{
+"id": "bar-c02",
+"place": "bar",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Пятьдеся́т грамм во́дки, пожа́луйста. И огуре́ц.",
+"en": "Fifty grams of vodka, please. And a pickle."
+},
+{
+"w": 1,
+"ru": "Плохо́й день?",
+"en": "Bad day?"
+},
+{
+"w": 0,
+"ru": "Наоборо́т! Я сего́дня развела́сь.",
+"en": "The opposite! I got divorced today."
+},
+{
+"w": 1,
+"ru": "Поздравля́ю. Две́сти два́дцать рубле́й.",
+"en": "Congratulations. Two hundred and twenty rubles."
+},
+{
+"w": 0,
+"ru": "А пода́рка от заведе́ния нет?",
+"en": "No present from the house?"
+},
+{
+"w": 1,
+"ru": "Есть. Я не бу́ду ничего́ спра́шивать.",
+"en": "There is. I won't ask any questions."
+},
+{
+"w": 0,
+"ru": "Лу́чший мужчи́на за де́сять лет!",
+"en": "The best man in ten years!"
+},
+{
+"w": 1,
+"ru": "Огурцы́ сле́ва. Возьми́те два.",
+"en": "The pickles are on the left. Take two."
+}
+]
+},
+{
+"id": "bar-c03",
+"place": "bar",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Приве́т! А кокте́йли у вас есть?",
+"en": "Hi! Do you have cocktails?"
+},
+{
+"w": 1,
+"ru": "Есть. Во́дка с со́ком.",
+"en": "We do. Vodka with juice."
+},
+{
+"w": 0,
+"ru": "А что́-нибудь поинтере́снее?",
+"en": "Anything more interesting?"
+},
+{
+"w": 1,
+"ru": "Сок с во́дкой.",
+"en": "Juice with vodka."
+},
+{
+"w": 0,
+"ru": "А с мя́той и со льдом мо́жно?",
+"en": "Could I have it with mint and ice?"
+},
+{
+"w": 1,
+"ru": "Лёд на у́лице. Мя́та ле́том.",
+"en": "The ice is outside. The mint is in summer."
+},
+{
+"w": 0,
+"ru": "Блин. Ну дава́йте пе́рвый. А тру́бочку дади́те?",
+"en": "Damn. Okay, the first one. Can I get a straw?"
+},
+{
+"w": 1,
+"ru": "Не на́до. Здесь лю́ди смо́трят.",
+"en": "Don't. People are watching."
+}
+]
+},
+{
+"id": "bar-c04",
+"place": "bar",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Мне я́блочный сок, пожа́луйста.",
+"en": "An apple juice for me, please."
+},
+{
+"w": 1,
+"ru": "И всё?",
+"en": "Is that all?"
+},
+{
+"w": 0,
+"ru": "И всё. Я сего́дня за рулём.",
+"en": "That's all. I'm driving tonight."
+},
+{
+"w": 1,
+"ru": "А те тро́е за столо́м, они́ с ва́ми?",
+"en": "And those three at the table, are they with you?"
+},
+{
+"w": 0,
+"ru": "К сожале́нию, да. Оди́н из них мой муж.",
+"en": "Unfortunately, yes. One of them is my husband."
+},
+{
+"w": 1,
+"ru": "Кото́рый поёт?",
+"en": "The one who's singing?"
+},
+{
+"w": 0,
+"ru": "Нет. Кото́рый пла́чет.",
+"en": "No. The one who's crying."
+},
+{
+"w": 1,
+"ru": "Девяно́сто рубле́й. Второ́й сок беспла́тно.",
+"en": "Ninety rubles. The second juice is free."
+}
+]
+},
+{
+"id": "bar-c05",
+"place": "bar",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Слу́шай, дай пи́во. А заплачу́ я за́втра.",
+"en": "Listen, give me a beer. I'll pay tomorrow."
+},
+{
+"w": 1,
+"ru": "Ты и вчера́ так говори́л.",
+"en": "You said that yesterday too."
+},
+{
+"w": 0,
+"ru": "Ну да. Вчера́ за́втра бы́ло сего́дня.",
+"en": "Well, yes. Yesterday, tomorrow was today."
+},
+{
+"w": 1,
+"ru": "Вот и плати́ сего́дня.",
+"en": "So pay today."
+},
+{
+"w": 0,
+"ru": "А сего́дня за́втра ещё не наступи́ло.",
+"en": "But today, tomorrow hasn't come yet."
+},
+{
+"w": 1,
+"ru": "Ты кто по профе́ссии?",
+"en": "What do you do for a living?"
+},
+{
+"w": 0,
+"ru": "Учи́тель филосо́фии.",
+"en": "I'm a philosophy teacher."
+},
+{
+"w": 1,
+"ru": "Тогда́ пи́во то́же бу́дет за́втра.",
+"en": "Then the beer will also come tomorrow."
+},
+{
+"w": 0,
+"ru": "Чёрт. Ла́дно, вот твои́ сто во́семьдесят.",
+"en": "Damn. All right, here's your hundred and eighty."
+}
+]
+},
+{
+"id": "bar-c06",
+"place": "bar",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте. Я ищу́ му́жа.",
+"en": "Hello. I'm looking for my husband."
+},
+{
+"w": 1,
+"ru": "Здесь его́ нет.",
+"en": "He's not here."
+},
+{
+"w": 0,
+"ru": "Я ещё не сказа́ла, как он вы́глядит.",
+"en": "I haven't said what he looks like yet."
+},
+{
+"w": 1,
+"ru": "Невысо́кий, в зелёном сви́тере. Проси́л сказа́ть, что его́ нет.",
+"en": "Short, in a green sweater. He asked me to say he isn't here."
+},
+{
+"w": 0,
+"ru": "Спаси́бо. А давно́ его́ нет?",
+"en": "Thank you. And how long has he not been here?"
+},
+{
+"w": 1,
+"ru": "Три пи́ва и оди́н бутербро́д.",
+"en": "Three beers and one sandwich."
+},
+{
+"w": 0,
+"ru": "Он заплати́л?",
+"en": "Did he pay?"
+},
+{
+"w": 1,
+"ru": "Сказа́л, жена́ запла́тит.",
+"en": "He said his wife would pay."
+},
+{
+"w": 0,
+"ru": "Скажи́те ему́, что меня́ то́же нет.",
+"en": "Tell him I'm not here either."
+}
+]
+},
+{
+"id": "bar-c07",
+"place": "bar",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Извини́те, э́тот бутербро́д све́жий?",
+"en": "Excuse me, is this sandwich fresh?"
+},
+{
+"w": 1,
+"ru": "Был.",
+"en": "It was."
+},
+{
+"w": 0,
+"ru": "В како́м смы́сле? Когда́ его́ сде́лали?",
+"en": "What do you mean? When was it made?"
+},
+{
+"w": 1,
+"ru": "А когда́ вам на́до?",
+"en": "When would you like it to be?"
+},
+{
+"w": 0,
+"ru": "Сего́дня!",
+"en": "Today!"
+},
+{
+"w": 1,
+"ru": "Зна́чит, сего́дня.",
+"en": "Then it was today."
+},
+{
+"w": 0,
+"ru": "Нет, спаси́бо. А огурцы́ когда́ де́лали?",
+"en": "No, thank you. And when were the pickles made?"
+},
+{
+"w": 1,
+"ru": "В а́вгусте. Но им э́то на по́льзу.",
+"en": "In August. But it does them good."
+},
+{
+"w": 0,
+"ru": "Тогда́ огурцы́ и пи́во.",
+"en": "Pickles and a beer, then."
+}
+]
+},
+{
+"id": "bar-c08",
+"place": "bar",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Мне, пожа́луйста, то́лько огурцы́. Я бо́льше не пью.",
+"en": "Just pickles for me, please. I don't drink any more."
+},
+{
+"w": 1,
+"ru": "Давно́?",
+"en": "Since when?"
+},
+{
+"w": 0,
+"ru": "С утра́. А рассо́л у вас есть? Голова́ боли́т жу́тко.",
+"en": "Since this morning. Do you have pickle brine? My head hurts like hell."
+},
+{
+"w": 1,
+"ru": "Рассо́л беспла́тно. Вчера́ вы то́же э́то говори́ли.",
+"en": "The brine is free. You said that yesterday too."
+},
+{
+"w": 0,
+"ru": "Что голова́ боли́т?",
+"en": "That my head hurts?"
+},
+{
+"w": 1,
+"ru": "Нет. Что вы бо́льше не пьёте.",
+"en": "No. That you don't drink any more."
+},
+{
+"w": 0,
+"ru": "Вот хрен! И что пото́м бы́ло?",
+"en": "Oh, hell! And what happened then?"
+},
+{
+"w": 1,
+"ru": "Вы пе́ли. До́лго.",
+"en": "You sang. For a long time."
+}
+]
+},
+{
+"id": "bar-t01",
+"place": "bar",
+"kind": "table",
+"cast": [
+"m",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ти́хо, жена́ звони́т. Я сейча́с в спортза́ле.",
+"en": "Quiet, my wife's calling. I'm at the gym right now."
+},
+{
+"w": 1,
+"ru": "Како́й спортза́л? У тебя́ пи́во в руке́.",
+"en": "What gym? You have a beer in your hand."
+},
+{
+"w": 0,
+"ru": "Она́ ду́мает, я хожу́ туда́ по четверга́м.",
+"en": "She thinks I go there on Thursdays."
+},
+{
+"w": 1,
+"ru": "И давно́?",
+"en": "For how long?"
+},
+{
+"w": 0,
+"ru": "С сентября́.",
+"en": "Since September."
+},
+{
+"w": 1,
+"ru": "А она́ не ви́дит, что у тебя́ живо́т растёт?",
+"en": "Doesn't she see your belly growing?"
+},
+{
+"w": 0,
+"ru": "Я сказа́л, что э́то мы́шцы.",
+"en": "I told her it's muscle."
+},
+{
+"w": 1,
+"ru": "И она́ пове́рила?",
+"en": "And she believed you?"
+},
+{
+"w": 0,
+"ru": "Чёрт. Она́ присла́ла фо́то.",
+"en": "Damn. She's sent a photo."
+},
+{
+"w": 1,
+"ru": "Како́е фо́то?",
+"en": "What photo?"
+},
+{
+"w": 0,
+"ru": "Она́ сама́ сейча́с в спортза́ле. Пи́шет: ты где?",
+"en": "She's at the gym herself. She writes: where are you?"
+},
+{
+"w": 1,
+"ru": "Напиши́, что ты в ду́ше.",
+"en": "Write that you're in the shower."
+},
+{
+"w": 0,
+"ru": "Три часа́?",
+"en": "For three hours?"
+}
+]
+},
+{
+"id": "bar-t02",
+"place": "bar",
+"kind": "table",
+"cast": [
+"m",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ну что, купи́л маши́ну?",
+"en": "So, did you buy the car?"
+},
+{
+"w": 1,
+"ru": "Купи́л. Почти́ но́вая. Две ты́сячи пя́того го́да.",
+"en": "I did. Almost new. From two thousand and five."
+},
+{
+"w": 0,
+"ru": "И как она́ е́здит?",
+"en": "And how does it drive?"
+},
+{
+"w": 1,
+"ru": "Напра́во отли́чно.",
+"en": "Right, it's excellent."
+},
+{
+"w": 0,
+"ru": "А нале́во?",
+"en": "And left?"
+},
+{
+"w": 1,
+"ru": "Нале́во я пока́ не е́зжу.",
+"en": "I don't go left for now."
+},
+{
+"w": 0,
+"ru": "Ты с ума́ сошёл! Кто тебе́ её про́дал?",
+"en": "You're out of your mind! Who sold it to you?"
+},
+{
+"w": 1,
+"ru": "О́чень че́стный челове́к. Он пла́кал, когда́ проща́лся.",
+"en": "A very honest man. He cried when he said goodbye."
+},
+{
+"w": 0,
+"ru": "От сча́стья он пла́кал, дура́к!",
+"en": "He was crying from joy, you idiot!"
+},
+{
+"w": 1,
+"ru": "Зато́ ра́дио хоро́шее.",
+"en": "But the radio is good."
+},
+{
+"w": 0,
+"ru": "А как ты сюда́ прие́хал?",
+"en": "And how did you get here?"
+},
+{
+"w": 1,
+"ru": "Четы́ре ра́за напра́во. Пото́м пешко́м.",
+"en": "Right four times. Then on foot."
+}
+]
+},
+{
+"id": "bar-t03",
+"place": "bar",
+"kind": "table",
+"cast": [
+"f",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Мне коне́ц. Мне про́сто коне́ц.",
+"en": "I'm finished. I'm just finished."
+},
+{
+"w": 1,
+"ru": "Что случи́лось?",
+"en": "What happened?"
+},
+{
+"w": 0,
+"ru": "Я написа́ла: люблю́ тебя́, ма́сик, купи́ хлеб.",
+"en": "I wrote: love you, sweetie, buy some bread."
+},
+{
+"w": 1,
+"ru": "Ну и что? Норма́льное сообще́ние.",
+"en": "So what? It's a normal message."
+},
+{
+"w": 0,
+"ru": "Я отпра́вила его́ нача́льнику.",
+"en": "I sent it to my boss."
+},
+{
+"w": 1,
+"ru": "О чёрт! И что он?",
+"en": "Oh hell! And him?"
+},
+{
+"w": 0,
+"ru": "Прочита́л. И полчаса́ молча́л.",
+"en": "He read it. And said nothing for half an hour."
+},
+{
+"w": 1,
+"ru": "А пото́м?",
+"en": "And then?"
+},
+{
+"w": 0,
+"ru": "Пото́м спроси́л: бе́лый и́ли чёрный?",
+"en": "Then he asked: white or rye?"
+},
+{
+"w": 1,
+"ru": "Да ла́дно! А ты что?",
+"en": "No way! And you?"
+},
+{
+"w": 0,
+"ru": "Я отве́тила: чёрный.",
+"en": "I answered: rye."
+},
+{
+"w": 1,
+"ru": "И он купи́л?",
+"en": "And did he buy it?"
+},
+{
+"w": 0,
+"ru": "Да. Лежи́т у меня́ на столе́. Вку́сный, зара́за.",
+"en": "Yes. It's sitting on my desk. Damn tasty, too."
+}
+]
+},
+{
+"id": "bar-t04",
+"place": "bar",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "У меня́ две но́вости. Хоро́шая и плоха́я.",
+"en": "I have two pieces of news. Good and bad."
+},
+{
+"w": 1,
+"ru": "Дава́й хоро́шую.",
+"en": "Give me the good one."
+},
+{
+"w": 0,
+"ru": "Меня́ повы́сили. Я тепе́рь нача́льница отде́ла.",
+"en": "I got promoted. I'm head of the department now."
+},
+{
+"w": 1,
+"ru": "Поздравля́ю! Наконе́ц-то! А како́го отде́ла?",
+"en": "Congratulations! At last! Which department?"
+},
+{
+"w": 0,
+"ru": "А э́то плоха́я но́вость. Твоего́.",
+"en": "That's the bad news. Yours."
+},
+{
+"w": 1,
+"ru": "Моего́? Так. А я тебе́ вчера́ что говори́л?",
+"en": "Mine? Right. And what did I tell you yesterday?"
+},
+{
+"w": 0,
+"ru": "Что ты на рабо́те спишь по́сле обе́да.",
+"en": "That you sleep at work after lunch."
+},
+{
+"w": 1,
+"ru": "Я шути́л.",
+"en": "I was joking."
+},
+{
+"w": 0,
+"ru": "У тебя́ в шкафу́ поду́шка.",
+"en": "You have a pillow in your cupboard."
+},
+{
+"w": 1,
+"ru": "И что тепе́рь бу́дет?",
+"en": "So what happens now?"
+},
+{
+"w": 0,
+"ru": "Ничего́. Но по́сле обе́да поду́шка моя́.",
+"en": "Nothing. But after lunch the pillow is mine."
+},
+{
+"w": 1,
+"ru": "Договори́лись, нача́льница. Пи́во за мой счёт.",
+"en": "Deal, boss. The beer's on me."
+}
+]
+},
+{
+"id": "bar-t05",
+"place": "bar",
+"kind": "table",
+"cast": [
+"m",
+"m",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ну что, как вчера́ порыба́чили?",
+"en": "So, how was the fishing yesterday?"
+},
+{
+"w": 1,
+"ru": "Отли́чно. Во́семь часо́в на льду.",
+"en": "Great. Eight hours on the ice."
+},
+{
+"w": 0,
+"ru": "И ско́лько пойма́ли?",
+"en": "And how many did you catch?"
+},
+{
+"w": 2,
+"ru": "Е́сли че́стно, ми́нус оди́н.",
+"en": "To be honest, minus one."
+},
+{
+"w": 0,
+"ru": "Как э́то ми́нус оди́н?",
+"en": "What do you mean, minus one?"
+},
+{
+"w": 1,
+"ru": "Мы взя́ли ры́бу с собо́й. На обе́д.",
+"en": "We took a fish with us. For lunch."
+},
+{
+"w": 2,
+"ru": "И он урони́л её в во́ду.",
+"en": "And he dropped it in the water."
+},
+{
+"w": 1,
+"ru": "У меня́ ру́ки замёрзли! А кто телефо́н утопи́л?",
+"en": "My hands were frozen! And who drowned the phone?"
+},
+{
+"w": 2,
+"ru": "Ну я. Я хоте́л сфотографи́ровать ры́бу.",
+"en": "Well, me. I wanted to take a picture of the fish."
+},
+{
+"w": 0,
+"ru": "То есть у ры́бы тепе́рь есть телефо́н.",
+"en": "So the fish has a phone now."
+},
+{
+"w": 1,
+"ru": "И обе́д. Мы бутербро́ды то́же урони́ли.",
+"en": "And lunch. We dropped the sandwiches too."
+},
+{
+"w": 0,
+"ru": "А в суббо́ту опя́ть пое́дете?",
+"en": "And are you going again on Saturday?"
+},
+{
+"w": 2,
+"ru": "Коне́чно! Там така́я ры́ба! С телефо́ном!",
+"en": "Of course! There's such a fish there! With a phone!"
+}
+]
+},
+{
+"id": "bar-t06",
+"place": "bar",
+"kind": "table",
+"cast": [
+"m",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "У меня́ сосе́д сверли́т. Ка́ждое воскресе́нье, в во́семь утра́!",
+"en": "My neighbor drills. Every Sunday, at eight in the morning!"
+},
+{
+"w": 1,
+"ru": "Вот сво́лочь. А что он там де́лает?",
+"en": "What a bastard. What's he doing in there?"
+},
+{
+"w": 0,
+"ru": "Хрен его́ зна́ет. Два го́да сверли́т.",
+"en": "Hell knows. He's been drilling for two years."
+},
+{
+"w": 1,
+"ru": "А ты с ним говори́л?",
+"en": "Have you talked to him?"
+},
+{
+"w": 0,
+"ru": "Нет. Я ему́ в отве́т му́зыку включа́ю.",
+"en": "No. I put on music in response."
+},
+{
+"w": 1,
+"ru": "Каку́ю?",
+"en": "What kind?"
+},
+{
+"w": 0,
+"ru": "О́перу. Гро́мко.",
+"en": "Opera. Loud."
+},
+{
+"w": 1,
+"ru": "Подожди́. Ты на како́й у́лице живёшь?",
+"en": "Wait. Which street do you live on?"
+},
+{
+"w": 0,
+"ru": "На Садо́вой, дом семь. А что?",
+"en": "Sadovaya, number seven. Why?"
+},
+{
+"w": 1,
+"ru": "Пя́тый эта́ж?",
+"en": "Fifth floor?"
+},
+{
+"w": 0,
+"ru": "Пя́тый. Отку́да ты зна́ешь?",
+"en": "Fifth. How do you know?"
+},
+{
+"w": 1,
+"ru": "Так э́то ты, гад, о́перу включа́ешь!",
+"en": "So it's you, you swine, playing the opera!"
+},
+{
+"w": 0,
+"ru": "А что ты там сверли́шь?",
+"en": "And what are you drilling in there?"
+},
+{
+"w": 1,
+"ru": "По́лку ве́шаю. Она́ от твое́й о́перы па́дает!",
+"en": "I'm putting up a shelf. It keeps falling down from your opera!"
+}
+]
+},
+{
+"id": "bar-t07",
+"place": "bar",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "На́до реши́ть, что де́лать с ба́бушкиной да́чей.",
+"en": "We have to decide what to do with Grandma's dacha."
+},
+{
+"w": 1,
+"ru": "Забира́й себе́. Мне не жа́лко.",
+"en": "You take it. I don't mind."
+},
+{
+"w": 0,
+"ru": "Нет, ты забира́й. Ты же ста́рший.",
+"en": "No, you take it. You're the eldest."
+},
+{
+"w": 1,
+"ru": "А почему́ ты не хо́чешь?",
+"en": "Why don't you want it?"
+},
+{
+"w": 0,
+"ru": "Там карто́шка. Ты по́мнишь э́ту карто́шку?",
+"en": "There are the potatoes. Do you remember those potatoes?"
+},
+{
+"w": 1,
+"ru": "По́мню. Ка́ждое ле́то. Моя́ спина́ то́же по́мнит.",
+"en": "I remember. Every summer. My back remembers too."
+},
+{
+"w": 0,
+"ru": "Дава́й продади́м.",
+"en": "Let's sell it."
+},
+{
+"w": 1,
+"ru": "Ба́бушка сказа́ла: кто прода́ст, к тому́ я приду́ но́чью.",
+"en": "Grandma said: whoever sells it, I'll come to them at night."
+},
+{
+"w": 0,
+"ru": "Она́ и живая́ приходи́ла но́чью. Проверя́ла, спим ли мы.",
+"en": "She came at night when she was alive too. To check if we were asleep."
+},
+{
+"w": 1,
+"ru": "Зна́ешь, а карто́шка была́ вку́сная.",
+"en": "You know, those potatoes were tasty."
+},
+{
+"w": 0,
+"ru": "О́чень. С укро́пом и ма́слом.",
+"en": "Very. With dill and butter."
+},
+{
+"w": 1,
+"ru": "Чёрт. Ну что, в ма́е копа́ем?",
+"en": "Damn. So, are we digging in May?"
+},
+{
+"w": 0,
+"ru": "Копа́ем. За ба́бушку!",
+"en": "We're digging. To Grandma!"
+}
+]
+},
+{
+"id": "bar-t08",
+"place": "bar",
+"kind": "table",
+"cast": [
+"m",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Со́рок лет мы с тобо́й игра́ем в ша́хматы.",
+"en": "You and I have been playing chess for forty years."
+},
+{
+"w": 1,
+"ru": "Со́рок два.",
+"en": "Forty-two."
+},
+{
+"w": 0,
+"ru": "И я до́лжен тебе́ ко́е-что сказа́ть.",
+"en": "And there's something I have to tell you."
+},
+{
+"w": 1,
+"ru": "Говори́. То́лько снача́ла вы́пьем.",
+"en": "Go ahead. But let's drink first."
+},
+{
+"w": 0,
+"ru": "По́мнишь, я вы́играл у тебя́ на юбиле́е?",
+"en": "Remember when I beat you at your anniversary party?"
+},
+{
+"w": 1,
+"ru": "По́мню. Краси́вая была́ игра́.",
+"en": "I remember. It was a beautiful game."
+},
+{
+"w": 0,
+"ru": "Я убра́л твоего́ коня́, когда́ ты вы́шел.",
+"en": "I took your knight away when you went out."
+},
+{
+"w": 1,
+"ru": "Я зна́ю.",
+"en": "I know."
+},
+{
+"w": 0,
+"ru": "Как зна́ешь? И два́дцать лет молча́л?",
+"en": "You know? And you kept quiet for twenty years?"
+},
+{
+"w": 1,
+"ru": "Ты был тако́й счастли́вый. И пото́м, я то́же не а́нгел.",
+"en": "You were so happy. Besides, I'm no angel either."
+},
+{
+"w": 0,
+"ru": "В како́м смы́сле?",
+"en": "What do you mean?"
+},
+{
+"w": 1,
+"ru": "А ты никогда́ не счита́л мои́ пе́шки?",
+"en": "Did you never count my pawns?"
+},
+{
+"w": 0,
+"ru": "Ах ты, ста́рый жук! Ско́лько их бы́ло?",
+"en": "Oh, you old fox! How many were there?"
+},
+{
+"w": 1,
+"ru": "По-ра́зному. Налива́й.",
+"en": "It varied. Pour."
+}
+]
+},
+{
+"id": "bar-t09",
+"place": "bar",
+"kind": "table",
+"cast": [
+"f",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ну и ночь была́. Я е́ле стою́.",
+"en": "What a night. I can barely stand."
+},
+{
+"w": 1,
+"ru": "Мно́го люде́й привезли́?",
+"en": "Did they bring in many people?"
+},
+{
+"w": 0,
+"ru": "Мно́го. Оди́н пришёл сам. С кастрю́лей на голове́.",
+"en": "A lot. One came in by himself. With a pot on his head."
+},
+{
+"w": 1,
+"ru": "С чем на голове́?",
+"en": "With what on his head?"
+},
+{
+"w": 0,
+"ru": "С кастрю́лей. Игра́л с сы́ном в ры́царей.",
+"en": "A pot. He was playing knights with his son."
+},
+{
+"w": 1,
+"ru": "У́жас како́й. И вы её сня́ли?",
+"en": "How awful. And did you get it off?"
+},
+{
+"w": 0,
+"ru": "Два часа́ снима́ли. С ма́слом.",
+"en": "It took two hours. With butter."
+},
+{
+"w": 1,
+"ru": "А сын?",
+"en": "And the son?"
+},
+{
+"w": 0,
+"ru": "А сын сиде́л ря́дом и ел я́блоко. О́чень дово́льный.",
+"en": "The son sat next to him eating an apple. Very pleased."
+},
+{
+"w": 1,
+"ru": "Бе́дный па́па.",
+"en": "Poor dad."
+},
+{
+"w": 0,
+"ru": "Подожди́, э́то не всё. У́тром он верну́лся.",
+"en": "Wait, that's not all. He came back in the morning."
+},
+{
+"w": 1,
+"ru": "С кастрю́лей?",
+"en": "With the pot?"
+},
+{
+"w": 0,
+"ru": "Нет, с жено́й. Она́ не ве́рила. И сама́ её наде́ла.",
+"en": "No, with his wife. She didn't believe it. And put it on herself."
+}
+]
+},
+{
+"id": "bar-t10",
+"place": "bar",
+"kind": "table",
+"cast": [
+"m",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ты бутербро́д уже́ ешь? Подожди́!",
+"en": "Are you eating the sandwich already? Wait!"
+},
+{
+"w": 1,
+"ru": "А что тако́е? Я голо́дная.",
+"en": "What's the matter? I'm hungry."
+},
+{
+"w": 0,
+"ru": "Ничего́. Про́сто ешь ме́дленно. О́чень ме́дленно.",
+"en": "Nothing. Just eat slowly. Very slowly."
+},
+{
+"w": 1,
+"ru": "Ты стра́нный сего́дня. И весь мо́крый.",
+"en": "You're strange today. And you're all sweaty."
+},
+{
+"w": 0,
+"ru": "Там внутри́ ничего́ нет? Твёрдого?",
+"en": "Is there nothing inside? Something hard?"
+},
+{
+"w": 1,
+"ru": "Нет. Колбаса́ и ма́сло. А что?",
+"en": "No. Sausage and butter. Why?"
+},
+{
+"w": 0,
+"ru": "Чёрт. А в како́м тогда́ кольцо́?",
+"en": "Damn. Then which one is the ring in?"
+},
+{
+"w": 1,
+"ru": "Како́е кольцо́?",
+"en": "What ring?"
+},
+{
+"w": 0,
+"ru": "Ну, я хоте́л краси́во. Как в кино́.",
+"en": "Well, I wanted to do it nicely. Like in a film."
+},
+{
+"w": 1,
+"ru": "Подожди́. А твой бутербро́д где?",
+"en": "Wait. Where's your sandwich?"
+},
+{
+"w": 0,
+"ru": "Я его́ съел. Бы́стро. Я не́рвничал.",
+"en": "I ate it. Fast. I was nervous."
+},
+{
+"w": 1,
+"ru": "Го́споди. Ты съел моё кольцо́?",
+"en": "Good Lord. You ate my ring?"
+},
+{
+"w": 0,
+"ru": "То есть ты согла́сна?",
+"en": "So that's a yes?"
+},
+{
+"w": 1,
+"ru": "Согла́сна. Но кольцо́ хочу́ но́вое.",
+"en": "Yes. But I want a new ring."
+}
+]
+},
+{
+"id": "bar-t11",
+"place": "bar",
+"kind": "table",
+"cast": [
+"m",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Слу́шай, мне нело́вко. Но ты по́мнишь про пять ты́сяч?",
+"en": "Listen, this is awkward. But do you remember the five thousand?"
+},
+{
+"w": 1,
+"ru": "Каки́е пять ты́сяч?",
+"en": "What five thousand?"
+},
+{
+"w": 0,
+"ru": "Кото́рые ты взял три го́да наза́д. На неде́лю.",
+"en": "The ones you borrowed three years ago. For a week."
+},
+{
+"w": 1,
+"ru": "А, э́ти! Коне́чно по́мню. Ка́ждый день о них ду́маю.",
+"en": "Oh, those! Of course I remember. I think about them every day."
+},
+{
+"w": 0,
+"ru": "И что ты ду́маешь?",
+"en": "And what do you think?"
+},
+{
+"w": 1,
+"ru": "Что у меня́ о́чень хоро́ший друг.",
+"en": "That I have a very good friend."
+},
+{
+"w": 0,
+"ru": "Друг хо́чет купи́ть зи́мние боти́нки.",
+"en": "The friend wants to buy winter boots."
+},
+{
+"w": 1,
+"ru": "По́нял. Дай мне ты́сячу, и за́втра всё верну́.",
+"en": "Got it. Give me a thousand and I'll pay it all back tomorrow."
+},
+{
+"w": 0,
+"ru": "Заче́м тебе́ ещё ты́сяча?",
+"en": "Why do you need another thousand?"
+},
+{
+"w": 1,
+"ru": "Тогда́ бу́дет ро́вно шесть. Краси́вая ци́фра.",
+"en": "Then it'll be exactly six. A nice number."
+},
+{
+"w": 0,
+"ru": "Иди́ ты в за́дницу.",
+"en": "Kiss my ass."
+},
+{
+"w": 1,
+"ru": "Ла́дно, ла́дно. Како́й у тебя́ разме́р?",
+"en": "All right, all right. What size are you?"
+},
+{
+"w": 0,
+"ru": "Со́рок три. А что?",
+"en": "Forty-three. Why?"
+},
+{
+"w": 1,
+"ru": "У меня́ таки́е же. Носи́ мои́ по чётным дням.",
+"en": "Same as mine. Wear mine on even days."
+}
+]
+},
+{
+"id": "bar-t12",
+"place": "bar",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Всё, бараба́нщик ушёл. Тре́тий за год.",
+"en": "That's it, the drummer has left. The third this year."
+},
+{
+"w": 1,
+"ru": "А что он сказа́л?",
+"en": "What did he say?"
+},
+{
+"w": 0,
+"ru": "Что мы говно́, а не гру́ппа.",
+"en": "That we're shit, not a band."
+},
+{
+"w": 1,
+"ru": "Оби́дно. А ещё что?",
+"en": "That hurts. What else?"
+},
+{
+"w": 0,
+"ru": "Что ты поёшь, как холоди́льник.",
+"en": "That you sing like a fridge."
+},
+{
+"w": 1,
+"ru": "Холоди́льник не поёт.",
+"en": "A fridge doesn't sing."
+},
+{
+"w": 0,
+"ru": "Вот и он так сказа́л.",
+"en": "That's exactly what he said."
+},
+{
+"w": 1,
+"ru": "Ла́дно. А конце́рт в пя́тницу? Без бараба́нщика?",
+"en": "Fine. What about the gig on Friday? With no drummer?"
+},
+{
+"w": 0,
+"ru": "Я уже́ ду́мала. Бу́дем игра́ть ти́хо и гру́стно.",
+"en": "I've thought about it. We'll play quietly and sadly."
+},
+{
+"w": 1,
+"ru": "Но э́то же де́тский пра́здник!",
+"en": "But it's a children's party!"
+},
+{
+"w": 0,
+"ru": "Зна́чит, де́ти наконе́ц усну́т.",
+"en": "Then the kids will finally fall asleep."
+},
+{
+"w": 1,
+"ru": "Слу́шай, а роди́тели нам за э́то ещё допла́тят.",
+"en": "You know, the parents will pay us extra for that."
+}
+]
+},
+{
+"id": "gym-c01",
+"place": "gym",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте! Я у вас пе́рвый раз.",
+"en": "Hello! It's my first time here."
+},
+{
+"w": 1,
+"ru": "О, но́вый челове́к! Отли́чно! Зал и́ли про́сто погре́ться?",
+"en": "Oh, a new face! Excellent! The gym, or just warming up?"
+},
+{
+"w": 0,
+"ru": "Зал. Ско́лько сто́ит оди́н день?",
+"en": "The gym. How much is one day?"
+},
+{
+"w": 1,
+"ru": "Пятьсо́т рубле́й. Занима́йтесь хоть до но́чи!",
+"en": "Five hundred rubles. Stay till night if you like!"
+},
+{
+"w": 0,
+"ru": "Мне часа́ хва́тит. А с чего́ лу́чше нача́ть?",
+"en": "An hour is enough for me. What should I start with?"
+},
+{
+"w": 1,
+"ru": "С разми́нки. Вон беговы́е доро́жки, де́сять мину́т.",
+"en": "With a warm-up. The treadmills are over there, ten minutes."
+},
+{
+"w": 0,
+"ru": "Я уже́ размя́лся. У вас ле́стница о́чень дли́нная.",
+"en": "I've already warmed up. Your stairs are very long."
+},
+{
+"w": 1,
+"ru": "Она́ же вниз идёт! Ла́дно, начнём с доро́жки.",
+"en": "But they go down! All right, we'll start with the treadmill."
+}
+]
+},
+{
+"id": "gym-c02",
+"place": "gym",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Приве́т! Я опя́ть забы́ла полоте́нце.",
+"en": "Hi! I forgot my towel again."
+},
+{
+"w": 1,
+"ru": "Опя́ть? Э́то уже́ тре́тий раз за неде́лю!",
+"en": "Again? That's the third time this week!"
+},
+{
+"w": 0,
+"ru": "Зна́ю, зна́ю. Да́йте одно́, пожа́луйста.",
+"en": "I know, I know. Give me one, please."
+},
+{
+"w": 1,
+"ru": "Три́ста рубле́й. Како́е хоти́те, си́нее и́ли бе́лое?",
+"en": "Three hundred rubles. Which one, blue or white?"
+},
+{
+"w": 0,
+"ru": "Си́нее. Бе́лых у меня́ до́ма уже́ пять.",
+"en": "Blue. I already have five white ones at home."
+},
+{
+"w": 1,
+"ru": "Послу́шайте, вы сюда́ хо́дите трениро́ваться и́ли за полоте́нцами?",
+"en": "Listen, do you come here to train or for the towels?"
+},
+{
+"w": 0,
+"ru": "Че́стно? Они́ у вас о́чень мя́гкие.",
+"en": "Honestly? They're very soft."
+}
+]
+},
+{
+"id": "gym-c03",
+"place": "gym",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Слу́шай, а му́зыку мо́жно поти́ше?",
+"en": "Listen, could you turn the music down?"
+},
+{
+"w": 1,
+"ru": "Что? Не слы́шу!",
+"en": "What? I can't hear you!"
+},
+{
+"w": 0,
+"ru": "Му́зыку, говорю́, поти́ше мо́жно?",
+"en": "The music, I said, can you turn it down?"
+},
+{
+"w": 1,
+"ru": "А, му́зыку! Без му́зыки лю́ди пла́чут, дружи́ще.",
+"en": "Ah, the music! Without music people cry, my friend."
+},
+{
+"w": 0,
+"ru": "Почему́ пла́чут?",
+"en": "Why do they cry?"
+},
+{
+"w": 1,
+"ru": "Потому́ что слы́шат, как у них коле́ни хрустя́т.",
+"en": "Because they hear their knees cracking."
+},
+{
+"w": 0,
+"ru": "Ла́дно, поня́л. Сде́лай погро́мче.",
+"en": "Okay, got it. Turn it up."
+}
+]
+},
+{
+"id": "gym-c04",
+"place": "gym",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"ages": [
+"o"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте, молодо́й челове́к. Мне то́лько доро́жку.",
+"en": "Hello, young man. I only need the treadmill."
+},
+{
+"w": 1,
+"ru": "Здра́вствуйте! Реши́ли бе́гать? Молоде́ц!",
+"en": "Hello! Decided to take up running? Good for you!"
+},
+{
+"w": 0,
+"ru": "Како́е бе́гать? Мне се́мьдесят лет. Я гуля́ю.",
+"en": "Running? I'm seventy. I go for walks."
+},
+{
+"w": 1,
+"ru": "А почему́ не на у́лице?",
+"en": "And why not outside?"
+},
+{
+"w": 0,
+"ru": "Там ско́льзко. А у вас тепло́, и соба́к нет.",
+"en": "It's slippery there. And here it's warm, and no dogs."
+},
+{
+"w": 1,
+"ru": "Логи́чно! А су́мку дава́йте сюда́, она́ тяжёлая.",
+"en": "Makes sense! Give me the bag, it's heavy."
+},
+{
+"w": 0,
+"ru": "Не на́до. Там карто́шка. Я с ней всегда́ хожу́.",
+"en": "No need. It's potatoes. I always walk with them."
+},
+{
+"w": 1,
+"ru": "Учи́тесь, мужики́! Вот э́то трениро́вка!",
+"en": "Learn from her, guys! Now that's a workout!"
+}
+]
+},
+{
+"id": "gym-c05",
+"place": "gym",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "До́брый день. Я хочу́ верну́ть де́ньги за абонеме́нт.",
+"en": "Good afternoon. I want a refund on my membership."
+},
+{
+"w": 1,
+"ru": "Как верну́ть? Что случи́лось?",
+"en": "A refund? What happened?"
+},
+{
+"w": 0,
+"ru": "Не рабо́тает. Я купи́л его́ в январе́ и не похуде́л.",
+"en": "It doesn't work. I bought it in January and haven't lost weight."
+},
+{
+"w": 1,
+"ru": "А ско́лько раз вы приходи́ли?",
+"en": "And how many times did you come?"
+},
+{
+"w": 0,
+"ru": "С сего́дняшним? Оди́н.",
+"en": "Counting today? Once."
+},
+{
+"w": 1,
+"ru": "Так вы уже́ здесь! Иди́те, ганте́ли ждут!",
+"en": "Well, you're here now! Go on, the dumbbells are waiting!"
+},
+{
+"w": 0,
+"ru": "У меня́ фо́рмы нет. Я про́сто поговори́ть.",
+"en": "I don't have my gym clothes. I just came to talk."
+},
+{
+"w": 1,
+"ru": "За́втра в де́вять. С фо́рмой. Я бу́ду ждать!",
+"en": "Tomorrow at nine. With clothes. I'll be waiting!"
+},
+{
+"w": 0,
+"ru": "Блин. Лу́чше бы я позвони́л.",
+"en": "Damn. I should have just called."
+}
+]
+},
+{
+"id": "gym-c06",
+"place": "gym",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Скажи́те, а э́ти бато́нчики вку́сные?",
+"en": "Tell me, are these bars any good?"
+},
+{
+"w": 1,
+"ru": "Поле́зные!",
+"en": "They're healthy!"
+},
+{
+"w": 0,
+"ru": "Я спроси́ла, вку́сные и́ли нет.",
+"en": "I asked whether they taste good."
+},
+{
+"w": 1,
+"ru": "Два́дцать гра́ммов белка́! Бу́дете си́льная, как медве́дь!",
+"en": "Twenty grams of protein! You'll be strong as a bear!"
+},
+{
+"w": 0,
+"ru": "Поня́тно. Зна́чит, невку́сные.",
+"en": "I see. So they taste bad."
+},
+{
+"w": 1,
+"ru": "Как карто́н. Но шокола́дный карто́н!",
+"en": "Like cardboard. But chocolate cardboard!"
+},
+{
+"w": 0,
+"ru": "Хорошо́, оди́н бато́нчик и во́ду. Запи́ть карто́н.",
+"en": "Fine, one bar and a water. To wash down the cardboard."
+},
+{
+"w": 1,
+"ru": "Две́сти пятьдеся́т. Прия́тного аппети́та!",
+"en": "Two hundred and fifty. Enjoy!"
+}
+]
+},
+{
+"id": "gym-c07",
+"place": "gym",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Гру́ша свобо́дна?",
+"en": "Is the punching bag free?"
+},
+{
+"w": 1,
+"ru": "Свобо́дна! А вы ра́ньше занима́лись бо́ксом?",
+"en": "It is! Have you done boxing before?"
+},
+{
+"w": 0,
+"ru": "Нет. У меня́ про́сто был тяжёлый день.",
+"en": "No. I've just had a hard day."
+},
+{
+"w": 1,
+"ru": "Нача́льник?",
+"en": "The boss?"
+},
+{
+"w": 0,
+"ru": "Нача́льник, пото́м сосе́д, пото́м ма́ма позвони́ла.",
+"en": "The boss, then the neighbor, then my mom called."
+},
+{
+"w": 1,
+"ru": "Ого́. Вот перча́тки. Сего́дня беспла́тно.",
+"en": "Wow. Here are the gloves. Free today."
+},
+{
+"w": 0,
+"ru": "Спаси́бо. А гру́ша кре́пкая?",
+"en": "Thanks. Is the bag strong?"
+},
+{
+"w": 1,
+"ru": "Гру́ша кре́пкая. Но я на вся́кий слу́чай отойду́.",
+"en": "The bag's strong. But I'll step back, just in case."
+}
+]
+},
+{
+"id": "gym-c08",
+"place": "gym",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Помоги́те! У меня́ шка́фчик не открыва́ется.",
+"en": "Help! My locker won't open."
+},
+{
+"w": 1,
+"ru": "Споко́йно! Како́й но́мер?",
+"en": "Easy! What number?"
+},
+{
+"w": 0,
+"ru": "Шестна́дцать. Там ключи́, телефо́н и штаны́!",
+"en": "Sixteen. My keys, phone and trousers are in there!"
+},
+{
+"w": 1,
+"ru": "Покажи́те ваш ключ. Так. Тут напи́сано «девятна́дцать».",
+"en": "Show me your key. Right. It says \"nineteen\" here."
+},
+{
+"w": 0,
+"ru": "Не мо́жет быть. А кто тогда́ в шестна́дцатом?",
+"en": "That can't be. Then who's in sixteen?"
+},
+{
+"w": 1,
+"ru": "Я. Э́то вы мой шка́фчик слома́ли?",
+"en": "Me. Was it you who broke my locker?"
+},
+{
+"w": 0,
+"ru": "Чуть-чу́ть. Извини́те. Мо́жно мне во́ду? И вам то́же.",
+"en": "Just a bit. Sorry. Can I get a water? And one for you too."
+}
+]
+},
+{
+"id": "gym-t01",
+"place": "gym",
+"kind": "table",
+"cast": [
+"m",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Дава́й, ещё два ра́за!",
+"en": "Come on, two more!"
+},
+{
+"w": 1,
+"ru": "Ты два ра́за наза́д сказа́л «ещё два ра́за»!",
+"en": "You said \"two more\" two reps ago!"
+},
+{
+"w": 0,
+"ru": "Не говори́, дыши́!",
+"en": "Don't talk, breathe!"
+},
+{
+"w": 1,
+"ru": "Держи́! Держи́ шта́нгу, чёрт!",
+"en": "Hold it! Hold the bar, damn it!"
+},
+{
+"w": 0,
+"ru": "Держу́, держу́. Всё. Молоде́ц.",
+"en": "I've got it, I've got it. Done. Well done."
+},
+{
+"w": 1,
+"ru": "Ско́лько там бы́ло?",
+"en": "How much was on there?"
+},
+{
+"w": 0,
+"ru": "Сто килогра́ммов.",
+"en": "A hundred kilos."
+},
+{
+"w": 1,
+"ru": "Серьёзно? Сто? Я пожа́л сто?",
+"en": "Seriously? A hundred? I benched a hundred?"
+},
+{
+"w": 0,
+"ru": "Ну, не совсе́м. Во́семьдесят. Я тебе́ навра́л.",
+"en": "Well, not quite. Eighty. I lied to you."
+},
+{
+"w": 1,
+"ru": "Вот гад. А я уже́ хоте́л жене́ позвони́ть.",
+"en": "You rat. I was about to call my wife."
+},
+{
+"w": 0,
+"ru": "Позвони́. Скажи́ «сто». Она́ же не счита́ла.",
+"en": "Call her. Say \"a hundred\". She wasn't counting."
+}
+]
+},
+{
+"id": "gym-t02",
+"place": "gym",
+"kind": "table",
+"cast": [
+"f",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Я сего́дня опя́ть не спала́.",
+"en": "I didn't sleep again last night."
+},
+{
+"w": 1,
+"ru": "Что случи́лось?",
+"en": "What happened?"
+},
+{
+"w": 0,
+"ru": "Сосе́д све́рху. Ка́ждую ночь хо́дит туда-сюда́.",
+"en": "The upstairs neighbor. Walks back and forth every night."
+},
+{
+"w": 1,
+"ru": "Мо́жет, у него́ пробле́мы?",
+"en": "Maybe he's got problems?"
+},
+{
+"w": 0,
+"ru": "У него́ та́почки! Деревя́нные, наве́рное.",
+"en": "He's got slippers! Wooden ones, probably."
+},
+{
+"w": 1,
+"ru": "А ты с ним говори́ла?",
+"en": "Have you talked to him?"
+},
+{
+"w": 0,
+"ru": "Нет. Я стучу́ шва́брой в потоло́к.",
+"en": "No. I bang on the ceiling with a mop."
+},
+{
+"w": 1,
+"ru": "И как, помога́ет?",
+"en": "And does it help?"
+},
+{
+"w": 0,
+"ru": "Он стучи́т в отве́т. Ка́жется, ему́ нра́вится.",
+"en": "He bangs back. I think he likes it."
+},
+{
+"w": 1,
+"ru": "Подожди́. Он высо́кий, с бородо́й?",
+"en": "Wait. Is he tall, with a beard?"
+},
+{
+"w": 0,
+"ru": "Да. А что?",
+"en": "Yes. Why?"
+},
+{
+"w": 1,
+"ru": "Он на сосе́дней доро́жке. И он тебе́ ма́шет.",
+"en": "He's on the next treadmill. And he's waving at you."
+}
+]
+},
+{
+"id": "gym-t03",
+"place": "gym",
+"kind": "table",
+"cast": [
+"m",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Дава́й я тебе́ помогу́. Э́то тяжело́.",
+"en": "Let me help you. That's heavy."
+},
+{
+"w": 1,
+"ru": "Не на́до, я сама́.",
+"en": "No need, I'll do it myself."
+},
+{
+"w": 0,
+"ru": "Ты уве́рена? Тут шестьдеся́т килогра́ммов.",
+"en": "Are you sure? This is sixty kilos."
+},
+{
+"w": 1,
+"ru": "Я зна́ю. Доба́вь ещё де́сять, пожа́луйста.",
+"en": "I know. Put on ten more, please."
+},
+{
+"w": 0,
+"ru": "Ещё де́сять? Я сам то́лько шестьдеся́т жму!",
+"en": "Ten more? I only bench sixty myself!"
+},
+{
+"w": 1,
+"ru": "Я ви́дела. Ты о́чень стара́лся.",
+"en": "I saw. You tried very hard."
+},
+{
+"w": 0,
+"ru": "И давно́ ты так?",
+"en": "How long have you been doing this?"
+},
+{
+"w": 1,
+"ru": "Два го́да. Я же говори́ла, что хожу́ в зал.",
+"en": "Two years. I told you I go to the gym."
+},
+{
+"w": 0,
+"ru": "Я ду́мал, ты там с подру́гами болта́ешь.",
+"en": "I thought you were chatting with your friends there."
+},
+{
+"w": 1,
+"ru": "А кто, по-тво́ему, дива́н дви́гал?",
+"en": "And who do you think moved the sofa?"
+},
+{
+"w": 0,
+"ru": "Я ду́мал, он лёгкий.",
+"en": "I thought it was light."
+}
+]
+},
+{
+"id": "gym-t04",
+"place": "gym",
+"kind": "table",
+"cast": [
+"m",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ты до́лго ещё на э́той скамье́?",
+"en": "Will you be much longer on that bench?"
+},
+{
+"w": 1,
+"ru": "Я отдыха́ю.",
+"en": "I'm resting."
+},
+{
+"w": 0,
+"ru": "Ты отдыха́ешь уже́ два́дцать мину́т.",
+"en": "You've been resting for twenty minutes."
+},
+{
+"w": 1,
+"ru": "Му́скулы расту́т во вре́мя о́тдыха. Э́то нау́ка.",
+"en": "Muscles grow during rest. It's science."
+},
+{
+"w": 0,
+"ru": "А что ты там смо́тришь?",
+"en": "What are you watching there?"
+},
+{
+"w": 1,
+"ru": "Ви́део. Как пра́вильно жать лёжа.",
+"en": "A video. How to bench press properly."
+},
+{
+"w": 0,
+"ru": "Так встань и пожми́!",
+"en": "Then get up and bench!"
+},
+{
+"w": 1,
+"ru": "Не могу́. Там ещё втора́я часть.",
+"en": "I can't. There's a second part."
+},
+{
+"w": 0,
+"ru": "Слу́шай, мы сюда́ прие́хали час наза́д.",
+"en": "Listen, we got here an hour ago."
+},
+{
+"w": 1,
+"ru": "И что? Я чу́вствую себя́ отли́чно.",
+"en": "So what? I feel great."
+},
+{
+"w": 0,
+"ru": "Коне́чно! Ты же лежи́шь!",
+"en": "Of course you do! You're lying down!"
+},
+{
+"w": 1,
+"ru": "Вот ви́дишь. Спорт помога́ет.",
+"en": "There you go. Sport helps."
+}
+]
+},
+{
+"id": "gym-t05",
+"place": "gym",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Всё, с понеде́льника я на дие́те.",
+"en": "That's it, I'm on a diet from Monday."
+},
+{
+"w": 1,
+"ru": "Сего́дня вто́рник.",
+"en": "It's Tuesday."
+},
+{
+"w": 0,
+"ru": "Вот и́менно. У меня́ ещё почти́ неде́ля.",
+"en": "Exactly. I've got almost a week."
+},
+{
+"w": 1,
+"ru": "И что ты бу́дешь есть на дие́те?",
+"en": "And what will you eat on the diet?"
+},
+{
+"w": 0,
+"ru": "Гре́чку, ку́рицу и огурцы́.",
+"en": "Buckwheat, chicken and cucumbers."
+},
+{
+"w": 1,
+"ru": "А торт? У твое́й ма́мы в суббо́ту день рожде́ния.",
+"en": "And cake? It's your mom's birthday on Saturday."
+},
+{
+"w": 0,
+"ru": "Суббо́та до понеде́льника. Всё че́стно.",
+"en": "Saturday is before Monday. It's all fair."
+},
+{
+"w": 1,
+"ru": "А у моего́ бра́та сва́дьба че́рез две неде́ли.",
+"en": "And my brother's wedding is in two weeks."
+},
+{
+"w": 0,
+"ru": "Чёрт. Зна́чит, по́сле сва́дьбы.",
+"en": "Damn. After the wedding, then."
+},
+{
+"w": 1,
+"ru": "А пото́м Но́вый год.",
+"en": "And then it's New Year."
+},
+{
+"w": 0,
+"ru": "Ла́дно. Дава́й про́сто быстре́е побежи́м.",
+"en": "Fine. Let's just run faster."
+}
+]
+},
+{
+"id": "gym-t06",
+"place": "gym",
+"kind": "table",
+"cast": [
+"m",
+"m",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ай! Спина́!",
+"en": "Ow! My back!"
+},
+{
+"w": 1,
+"ru": "Что тако́е? Со шта́нгой переборщи́л?",
+"en": "What is it? Overdid it with the barbell?"
+},
+{
+"w": 0,
+"ru": "Да нет. Я носки́ надева́л.",
+"en": "No. I was putting on my socks."
+},
+{
+"w": 2,
+"ru": "Носки́? Серьёзно?",
+"en": "Socks? Seriously?"
+},
+{
+"w": 0,
+"ru": "Не сме́йся. Тебе́ то́же ско́ро со́рок.",
+"en": "Don't laugh. You'll be forty soon too."
+},
+{
+"w": 2,
+"ru": "Мне три́дцать два!",
+"en": "I'm thirty-two!"
+},
+{
+"w": 1,
+"ru": "А вы́глядишь на со́рок. Без оби́д.",
+"en": "You look forty, though. No offence."
+},
+{
+"w": 0,
+"ru": "Ребя́та, я встать не могу́.",
+"en": "Guys, I can't get up."
+},
+{
+"w": 2,
+"ru": "Дава́й ру́ку. Раз, два, три!",
+"en": "Give me your hand. One, two, three!"
+},
+{
+"w": 1,
+"ru": "Ой! Тепе́рь у меня́ спина́!",
+"en": "Oh! Now it's my back!"
+},
+{
+"w": 2,
+"ru": "Сади́тесь, де́душки. Я принесу́ во́ду.",
+"en": "Sit down, grandpas. I'll bring some water."
+}
+]
+},
+{
+"id": "gym-t07",
+"place": "gym",
+"kind": "table",
+"cast": [
+"f",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Не повора́чивайся. Там мой бы́вший.",
+"en": "Don't turn around. My ex is there."
+},
+{
+"w": 1,
+"ru": "Где? У зе́ркала?",
+"en": "Where? By the mirror?"
+},
+{
+"w": 0,
+"ru": "Я же сказа́ла, не повора́чивайся!",
+"en": "I said don't turn around!"
+},
+{
+"w": 1,
+"ru": "Э́то тот, кото́рый себя́ фотографи́рует?",
+"en": "The one taking pictures of himself?"
+},
+{
+"w": 0,
+"ru": "Да. Он всегда́ люби́л то́лько одного́ челове́ка.",
+"en": "Yes. He only ever loved one person."
+},
+{
+"w": 1,
+"ru": "Тебя́?",
+"en": "You?"
+},
+{
+"w": 0,
+"ru": "Себя́!",
+"en": "Himself!"
+},
+{
+"w": 1,
+"ru": "Ой, он сюда́ идёт. Что де́лать?",
+"en": "Oh, he's coming here. What do we do?"
+},
+{
+"w": 0,
+"ru": "Улыба́йся. Как бу́дто у нас всё прекра́сно.",
+"en": "Smile. As if everything's wonderful."
+},
+{
+"w": 1,
+"ru": "Подожди́. Он прошёл ми́мо.",
+"en": "Wait. He walked past."
+},
+{
+"w": 0,
+"ru": "Как ми́мо? Он меня́ не узна́л?",
+"en": "What do you mean, past? He didn't recognize me?"
+},
+{
+"w": 1,
+"ru": "Там второ́е зе́ркало. Бо́льше.",
+"en": "There's a second mirror. A bigger one."
+}
+]
+},
+{
+"id": "gym-t08",
+"place": "gym",
+"kind": "table",
+"cast": [
+"m",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Слу́шай, ты мне пять ты́сяч до́лжен. По́мнишь?",
+"en": "Listen, you owe me five thousand. Remember?"
+},
+{
+"w": 1,
+"ru": "По́мню, по́мню. По́сле трениро́вки поговори́м.",
+"en": "I remember, I remember. Let's talk after training."
+},
+{
+"w": 0,
+"ru": "Ты э́то говори́шь с ле́та.",
+"en": "You've been saying that since summer."
+},
+{
+"w": 1,
+"ru": "Дава́й так: я подтяну́сь де́сять раз, и ты забу́дешь.",
+"en": "How about this. I do ten pull-ups, and you forget it."
+},
+{
+"w": 0,
+"ru": "Де́сять? Ты? Дава́й!",
+"en": "Ten? You? Go on!"
+},
+{
+"w": 1,
+"ru": "Раз. Два. Три.",
+"en": "One. Two. Three."
+},
+{
+"w": 0,
+"ru": "Ну? Что останови́лся?",
+"en": "Well? Why did you stop?"
+},
+{
+"w": 1,
+"ru": "Ду́маю. Мо́жет, за три ски́нешь полови́ну?",
+"en": "I'm thinking. Maybe half off for three?"
+},
+{
+"w": 0,
+"ru": "Нет. Тепе́рь ты мне до́лжен шесть.",
+"en": "No. Now you owe me six."
+},
+{
+"w": 1,
+"ru": "За что ещё ты́сяча?",
+"en": "What's the extra thousand for?"
+},
+{
+"w": 0,
+"ru": "За цирк.",
+"en": "For the circus."
+}
+]
+},
+{
+"id": "gym-t09",
+"place": "gym",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"ages": [
+"y",
+"o"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Пап, осторо́жно! Не спеши́.",
+"en": "Dad, careful! Don't rush."
+},
+{
+"w": 1,
+"ru": "Я в твоём во́зрасте пиани́но носи́л.",
+"en": "At your age I was carrying pianos."
+},
+{
+"w": 0,
+"ru": "Да, и пото́м ме́сяц лежа́л.",
+"en": "Yes, and then you were in bed for a month."
+},
+{
+"w": 1,
+"ru": "Кто тебе́ э́то сказа́л?",
+"en": "Who told you that?"
+},
+{
+"w": 0,
+"ru": "Ма́ма, коне́чно. А заче́м тебе́ вообще́ ганте́ли?",
+"en": "Mom, of course. Why do you need dumbbells anyway?"
+},
+{
+"w": 1,
+"ru": "На́до. У меня́ есть цель.",
+"en": "I need them. I've got a goal."
+},
+{
+"w": 0,
+"ru": "Кака́я цель, пап?",
+"en": "What goal, Dad?"
+},
+{
+"w": 1,
+"ru": "Внук растёт. Ска́жет «на ру́чки», а я не смогу́.",
+"en": "My grandson's growing. He'll say \"pick me up\", and I won't be able to."
+},
+{
+"w": 0,
+"ru": "Ой, пап. Я сейча́с запла́чу.",
+"en": "Oh, Dad. I'm going to cry."
+},
+{
+"w": 1,
+"ru": "Не плачь. Лу́чше дай вон те, по пять.",
+"en": "Don't cry. Pass me those ones, the fives."
+},
+{
+"w": 0,
+"ru": "А он уже́ ве́сит пятна́дцать.",
+"en": "He already weighs fifteen, though."
+},
+{
+"w": 1,
+"ru": "Ничего́ себе́. Чем вы его́ ко́рмите?",
+"en": "Good grief. What are you feeding him?"
+}
+]
+},
+{
+"id": "gym-t10",
+"place": "gym",
+"kind": "table",
+"cast": [
+"m",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Бей! Ещё! Ле́вой!",
+"en": "Hit it! Again! Left!"
+},
+{
+"w": 1,
+"ru": "Подожди́. Дыша́ть не могу́.",
+"en": "Wait. I can't breathe."
+},
+{
+"w": 0,
+"ru": "Э́то всё сигаре́ты. Ты же бро́сил?",
+"en": "It's the cigarettes. Didn't you quit?"
+},
+{
+"w": 1,
+"ru": "Бро́сил. Три ра́за.",
+"en": "I did. Three times."
+},
+{
+"w": 0,
+"ru": "За год?",
+"en": "In a year?"
+},
+{
+"w": 1,
+"ru": "За э́ту неде́лю.",
+"en": "This week."
+},
+{
+"w": 0,
+"ru": "Ну ты даёшь. А жена́ зна́ет?",
+"en": "You're something else. Does your wife know?"
+},
+{
+"w": 1,
+"ru": "Жена́ ду́мает, что я соба́ку выгу́ливаю.",
+"en": "My wife thinks I'm walking the dog."
+},
+{
+"w": 0,
+"ru": "Пять раз в день?",
+"en": "Five times a day?"
+},
+{
+"w": 1,
+"ru": "Да. Соба́ка уже́ от меня́ пря́чется.",
+"en": "Yes. The dog hides from me now."
+},
+{
+"w": 0,
+"ru": "Зна́чит, хоть соба́ка в фо́рме. Дава́й, ле́вой!",
+"en": "So at least the dog's in shape. Come on, left!"
+}
+]
+},
+{
+"id": "gym-t11",
+"place": "gym",
+"kind": "table",
+"cast": [
+"f",
+"f",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Кто приду́мал прийти́ сюда́ в семь утра́?",
+"en": "Whose idea was it to come here at seven in the morning?"
+},
+{
+"w": 1,
+"ru": "Не я. Я в э́то вре́мя обы́чно сплю.",
+"en": "Not mine. I'm usually asleep at this time."
+},
+{
+"w": 2,
+"ru": "Э́то я приду́мал. Мы же одна́ кома́нда!",
+"en": "It was mine. We're one team!"
+},
+{
+"w": 0,
+"ru": "Мы бухгалте́рия.",
+"en": "We're the accounts department."
+},
+{
+"w": 2,
+"ru": "И что? Бухгалте́рия то́же должна́ быть си́льной!",
+"en": "So what? Accounts has to be strong too!"
+},
+{
+"w": 1,
+"ru": "Я вчера́ при́нтер подняла́. Мне хва́тит.",
+"en": "I lifted a printer yesterday. That's enough for me."
+},
+{
+"w": 2,
+"ru": "Де́вочки, ну ещё пять мину́т.",
+"en": "Come on, girls, five more minutes."
+},
+{
+"w": 0,
+"ru": "А ты сам почему́ сиди́шь?",
+"en": "And why are you sitting down?"
+},
+{
+"w": 2,
+"ru": "Я руковожу́.",
+"en": "I'm managing."
+},
+{
+"w": 1,
+"ru": "Поня́тно. Всё как на рабо́те.",
+"en": "I see. Just like at work."
+},
+{
+"w": 0,
+"ru": "Пошли́ за ко́фе. Он пла́тит.",
+"en": "Let's get coffee. He's paying."
+},
+{
+"w": 2,
+"ru": "Почему́ я?",
+"en": "Why me?"
+},
+{
+"w": 1,
+"ru": "Потому́ что мы одна́ кома́нда!",
+"en": "Because we're one team!"
+}
+]
+},
+{
+"id": "gym-t12",
+"place": "gym",
+"kind": "table",
+"cast": [
+"m",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Зна́ешь, я хочу́ пробежа́ть марафо́н.",
+"en": "You know, I want to run a marathon."
+},
+{
+"w": 1,
+"ru": "Ты? Ты вчера́ на ли́фте на второ́й эта́ж е́хал.",
+"en": "You? You took the elevator one floor up yesterday."
+},
+{
+"w": 0,
+"ru": "Э́то друго́е. Я уста́л.",
+"en": "That's different. I was tired."
+},
+{
+"w": 1,
+"ru": "От чего́?",
+"en": "From what?"
+},
+{
+"w": 0,
+"ru": "Я чита́л про марафо́н.",
+"en": "I was reading about marathons."
+},
+{
+"w": 1,
+"ru": "Поня́тно. И ско́лько ты сейча́с пробежа́л?",
+"en": "I see. And how far have you run now?"
+},
+{
+"w": 0,
+"ru": "Почти́ киломе́тр.",
+"en": "Almost a kilometer."
+},
+{
+"w": 1,
+"ru": "А ско́лько в марафо́не?",
+"en": "And how long is a marathon?"
+},
+{
+"w": 0,
+"ru": "Со́рок два. Но я то́лько на́чал!",
+"en": "Forty-two. But I've only just started!"
+},
+{
+"w": 1,
+"ru": "Хорошо́. Я в тебя́ ве́рю. Беги́.",
+"en": "All right. I believe in you. Run."
+},
+{
+"w": 0,
+"ru": "А мо́жно пешко́м?",
+"en": "Can I walk?"
+},
+{
+"w": 1,
+"ru": "Мо́жно. Че́рез неде́лю встре́тимся на фи́нише.",
+"en": "You can. See you at the finish in a week."
+}
+]
+},
+{
+"id": "tools-c01",
+"place": "tools",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"ages": [
+"y"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте. Мне ну́жна ла́мпочка.",
+"en": "Hello. I need a light bulb."
+},
+{
+"w": 1,
+"ru": "Кака́я? Больша́я, ма́ленькая, тёплая, холо́дная?",
+"en": "What kind? Big, small, warm, cold?"
+},
+{
+"w": 0,
+"ru": "Обы́чная. Что́бы свети́ла.",
+"en": "An ordinary one. One that shines."
+},
+{
+"w": 1,
+"ru": "Обы́чных не быва́ет, молодо́й челове́к. Цо́коль како́й?",
+"en": "There's no such thing as ordinary, young man. What fitting?"
+},
+{
+"w": 0,
+"ru": "А что тако́е цо́коль?",
+"en": "What's a fitting?"
+},
+{
+"w": 1,
+"ru": "Эх. Э́то то, чем она́ вкру́чивается.",
+"en": "Oh dear. It's the part that screws in."
+},
+{
+"w": 0,
+"ru": "Поня́л. Не зна́ю. У меня́ до́ма темно́.",
+"en": "Got it. I don't know. It's dark at home."
+},
+{
+"w": 1,
+"ru": "Тогда́ возьми́те две ра́зные. Одна́ то́чно подойдёт.",
+"en": "Then take two different ones. One will definitely fit."
+},
+{
+"w": 0,
+"ru": "Гениа́льно. Беру́ две.",
+"en": "Brilliant. I'll take two."
+}
+]
+},
+{
+"id": "tools-c02",
+"place": "tools",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "До́брый день! Мне ну́жен оди́н гвоздь.",
+"en": "Good afternoon! I need one nail."
+},
+{
+"w": 1,
+"ru": "Оди́н? Мы гво́зди на вес продаём.",
+"en": "One? We sell nails by weight."
+},
+{
+"w": 0,
+"ru": "Но мне то́лько карти́ну пове́сить.",
+"en": "But I only need to hang a picture."
+},
+{
+"w": 1,
+"ru": "А е́сли он согнётся? Все гну́тся, пове́рьте мне.",
+"en": "And if it bends? They all bend, believe me."
+},
+{
+"w": 0,
+"ru": "Хорошо́, да́йте два.",
+"en": "All right, give me two."
+},
+{
+"w": 1,
+"ru": "Стена́ у вас кака́я? Бето́н?",
+"en": "What kind of wall do you have? Concrete?"
+},
+{
+"w": 0,
+"ru": "Ка́жется, бето́н.",
+"en": "Concrete, I think."
+},
+{
+"w": 1,
+"ru": "Тогда́ гвоздь не помо́жет. Возьми́те двусторо́нний скотч.",
+"en": "Then a nail won't help. Take some double-sided tape."
+},
+{
+"w": 0,
+"ru": "И заче́м мы пять мину́т говори́ли о гвоздя́х?",
+"en": "So why did we talk about nails for five minutes?"
+}
+]
+},
+{
+"id": "tools-c03",
+"place": "tools",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте! Мне бе́лую кра́ску, пожа́луйста.",
+"en": "Hello! White paint, please."
+},
+{
+"w": 1,
+"ru": "Каку́ю бе́лую? У меня́ их семь.",
+"en": "Which white? I've got seven."
+},
+{
+"w": 0,
+"ru": "Семь бе́лых? А в чём ра́зница?",
+"en": "Seven whites? What's the difference?"
+},
+{
+"w": 1,
+"ru": "Вот «снег», вот «молоко́», а вот «о́блако».",
+"en": "This is \"snow\", this is \"milk\", and this is \"cloud\"."
+},
+{
+"w": 0,
+"ru": "По-мо́ему, они́ одина́ковые.",
+"en": "They look the same to me."
+},
+{
+"w": 1,
+"ru": "Вас жена́ посла́ла?",
+"en": "Did your wife send you?"
+},
+{
+"w": 0,
+"ru": "Да. Сказа́ла: про́сто бе́лую.",
+"en": "Yes. She said: just white."
+},
+{
+"w": 1,
+"ru": "Позвони́те жене́. Пове́рьте, я со́рок лет тут рабо́таю.",
+"en": "Call your wife. Trust me, I've worked here for forty years."
+},
+{
+"w": 0,
+"ru": "Звоню́. Алло́, ми́лая? Ты сиди́шь?",
+"en": "I'm calling. Hello, darling? Are you sitting down?"
+}
+]
+},
+{
+"id": "tools-c04",
+"place": "tools",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте. Мне ну́жен но́вый замо́к на дверь.",
+"en": "Hello. I need a new lock for my door."
+},
+{
+"w": 1,
+"ru": "Ста́рый слома́лся?",
+"en": "Did the old one break?"
+},
+{
+"w": 0,
+"ru": "Нет, рабо́тает. Сли́шком хорошо́. Муж все ключи́ потеря́л.",
+"en": "No, it works. Too well. My husband lost all the keys."
+},
+{
+"w": 1,
+"ru": "Все? А ско́лько их бы́ло?",
+"en": "All of them? How many were there?"
+},
+{
+"w": 0,
+"ru": "Четы́ре. По одно́му в ме́сяц.",
+"en": "Four. One a month."
+},
+{
+"w": 1,
+"ru": "Тогда́ вот э́тот. В компле́кте пять ключе́й.",
+"en": "Then this one. It comes with five keys."
+},
+{
+"w": 0,
+"ru": "Прекра́сно. Ему́ я дам оди́н. На верёвочке.",
+"en": "Wonderful. I'll give him one. On a string."
+},
+{
+"w": 1,
+"ru": "Ты́сяча двести́. И верёвочка в пода́рок.",
+"en": "One thousand two hundred. And the string's a gift."
+}
+]
+},
+{
+"id": "tools-c05",
+"place": "tools",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте. Мо́жно сде́лать ключ без ключа́?",
+"en": "Hello. Can you make a key without a key?"
+},
+{
+"w": 1,
+"ru": "Без ключа́? Э́то как суп без воды́.",
+"en": "Without a key? That's like soup without water."
+},
+{
+"w": 0,
+"ru": "Жена́ поменя́ла замо́к. А я свой ключ уже́ потеря́л.",
+"en": "My wife changed the lock. And I've already lost my key."
+},
+{
+"w": 1,
+"ru": "Он был на верёвочке?",
+"en": "Was it on a string?"
+},
+{
+"w": 0,
+"ru": "Да! А отку́да вы зна́ете?",
+"en": "Yes! How do you know?"
+},
+{
+"w": 1,
+"ru": "Так я ей э́тот замо́к и про́дал.",
+"en": "I'm the one who sold her that lock."
+},
+{
+"w": 0,
+"ru": "То́лько ей не говори́те, что я здесь был.",
+"en": "Just don't tell her I was here."
+},
+{
+"w": 1,
+"ru": "Не скажу́. Верёвочка у вас из карма́на торчи́т.",
+"en": "I won't. The string is sticking out of your pocket."
+},
+{
+"w": 0,
+"ru": "Ой. И ключ на ней. Спаси́бо, вы волше́бник.",
+"en": "Oh. And the key's on it. Thank you, you're a wizard."
+}
+]
+},
+{
+"id": "tools-c06",
+"place": "tools",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Лопа́ты для сне́га ещё есть?",
+"en": "Do you still have snow shovels?"
+},
+{
+"w": 1,
+"ru": "После́дняя. Вам повезло́.",
+"en": "The last one. You're lucky."
+},
+{
+"w": 0,
+"ru": "Отли́чно! Я сего́дня два часа́ маши́ну отка́пывал.",
+"en": "Great! I spent two hours digging out my car today."
+},
+{
+"w": 1,
+"ru": "Без лопа́ты? А чем?",
+"en": "Without a shovel? With what?"
+},
+{
+"w": 0,
+"ru": "Сковоро́дкой.",
+"en": "A frying pan."
+},
+{
+"w": 1,
+"ru": "Поня́тно. И как, откопа́ли?",
+"en": "I see. And did you dig it out?"
+},
+{
+"w": 0,
+"ru": "Откопа́л. Но маши́на оказа́лась чужа́я.",
+"en": "I did. But it turned out to be someone else's car."
+},
+{
+"w": 1,
+"ru": "Быва́ет. Восемьсо́т рубле́й. Ва́ша маши́на како́го цве́та?",
+"en": "It happens. Eight hundred rubles. What color is your car?"
+},
+{
+"w": 0,
+"ru": "Бе́лая. В э́том вся пробле́ма.",
+"en": "White. That's the whole problem."
+}
+]
+},
+{
+"id": "tools-c07",
+"place": "tools",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Скажи́те, у вас есть батаре́йки для часо́в?",
+"en": "Tell me, do you have batteries for a clock?"
+},
+{
+"w": 1,
+"ru": "Есть. Часы́ больши́е и́ли ма́ленькие?",
+"en": "We do. A big clock or a small one?"
+},
+{
+"w": 0,
+"ru": "Больши́е, на стене́. Они́ стоя́т с октября́.",
+"en": "A big one, on the wall. It's been stopped since October."
+},
+{
+"w": 1,
+"ru": "С октября́? И как же вы живёте?",
+"en": "Since October? How do you manage?"
+},
+{
+"w": 0,
+"ru": "Хорошо́. У нас всегда́ полчетвёртого.",
+"en": "Fine. It's always half past three at ours."
+},
+{
+"w": 1,
+"ru": "И заче́м тогда́ батаре́йки?",
+"en": "So why do you want batteries?"
+},
+{
+"w": 0,
+"ru": "Му́жу надое́ло. Он всё вре́мя ждёт у́жина.",
+"en": "My husband's fed up. He's always waiting for dinner."
+},
+{
+"w": 1,
+"ru": "Вот две штуки́, сто рубле́й. Накорми́те его́.",
+"en": "Here's two, a hundred rubles. Feed the man."
+}
+]
+},
+{
+"id": "tools-c08",
+"place": "tools",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Мне ну́жен скотч. Са́мый си́льный.",
+"en": "I need tape. The strongest one."
+},
+{
+"w": 1,
+"ru": "А что бу́дем кле́ить?",
+"en": "And what are we taping?"
+},
+{
+"w": 0,
+"ru": "Холоди́льник.",
+"en": "A fridge."
+},
+{
+"w": 1,
+"ru": "Две́рца не закрыва́ется?",
+"en": "The door won't close?"
+},
+{
+"w": 0,
+"ru": "Закрыва́ется. Но я но́чью её открыва́ю.",
+"en": "It closes. But I open it at night."
+},
+{
+"w": 1,
+"ru": "А, вы на дие́те. Тогда́ скотч не помо́жет.",
+"en": "Ah, you're on a diet. Then tape won't help."
+},
+{
+"w": 0,
+"ru": "А что помо́жет?",
+"en": "What will?"
+},
+{
+"w": 1,
+"ru": "Замо́к. А ключ отда́йте жене́.",
+"en": "A lock. And give the key to your wife."
+},
+{
+"w": 0,
+"ru": "Нет, э́то уже́ сли́шком. Да́йте скотч.",
+"en": "No, that's too much. Give me the tape."
+}
+]
+},
+{
+"id": "tools-c09",
+"place": "tools",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Я хочу́ верну́ть молото́к. Он не рабо́тает.",
+"en": "I want to return this hammer. It doesn't work."
+},
+{
+"w": 1,
+"ru": "Как молото́к мо́жет не рабо́тать?",
+"en": "How can a hammer not work?"
+},
+{
+"w": 0,
+"ru": "Он бьёт не туда́. Вот, посмотри́те на па́лец.",
+"en": "It hits the wrong place. Look at my finger."
+},
+{
+"w": 1,
+"ru": "Ого́. Краси́вый цвет. А гвоздь?",
+"en": "Wow. Lovely color. And the nail?"
+},
+{
+"w": 0,
+"ru": "А гвоздь как но́вый.",
+"en": "The nail's as good as new."
+},
+{
+"w": 1,
+"ru": "Держи́те молото́к бли́же к концу́. И не бо́йтесь.",
+"en": "Hold the hammer nearer the end. And don't be afraid."
+},
+{
+"w": 0,
+"ru": "А па́лец куда́?",
+"en": "And where does the finger go?"
+},
+{
+"w": 1,
+"ru": "Па́лец в карма́н. Гвоздь пусть жена́ де́ржит.",
+"en": "In your pocket. Let your wife hold the nail."
+},
+{
+"w": 0,
+"ru": "Вы мою́ жену́ не зна́ете. Да́йте лу́чше скотч.",
+"en": "You don't know my wife. Better give me some tape."
+}
+]
+},
+{
+"id": "tools-t01",
+"place": "tools",
+"kind": "table",
+"cast": [
+"m",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Дава́й возьмём се́рую. Норма́льный цвет.",
+"en": "Let's get the gray. It's a decent color."
+},
+{
+"w": 1,
+"ru": "Се́рую? На ку́хню? Там и так темно́.",
+"en": "Gray? For the kitchen? It's dark there as it is."
+},
+{
+"w": 0,
+"ru": "Хорошо́. А каку́ю ты хо́чешь?",
+"en": "Fine. Which one do you want?"
+},
+{
+"w": 1,
+"ru": "Жёлтую. Как со́лнце.",
+"en": "Yellow. Like the sun."
+},
+{
+"w": 0,
+"ru": "В про́шлом году́ ты хоте́ла зелёную.",
+"en": "Last year you wanted green."
+},
+{
+"w": 1,
+"ru": "И мы купи́ли зелёную. Где она́?",
+"en": "And we bought green. Where is it?"
+},
+{
+"w": 0,
+"ru": "На балко́не. Стои́т.",
+"en": "On the balcony. Just standing there."
+},
+{
+"w": 1,
+"ru": "А си́няя?",
+"en": "And the blue?"
+},
+{
+"w": 0,
+"ru": "То́же на балко́не.",
+"en": "Also on the balcony."
+},
+{
+"w": 1,
+"ru": "Мо́жет, нам покра́сить балко́н?",
+"en": "Maybe we should paint the balcony?"
+},
+{
+"w": 0,
+"ru": "Не полу́чится. Туда́ уже́ не войти́.",
+"en": "Won't work. You can't get in there any more."
+}
+]
+},
+{
+"id": "tools-t02",
+"place": "tools",
+"kind": "table",
+"cast": [
+"m",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Так, что нам ну́жно для по́лки?",
+"en": "Right, what do we need for the shelf?"
+},
+{
+"w": 1,
+"ru": "Гво́зди, молото́к, кра́ска. И доска́.",
+"en": "Nails, a hammer, paint. And a board."
+},
+{
+"w": 0,
+"ru": "Доска́ у меня́ есть. От ста́рой по́лки.",
+"en": "I've got a board. From the old shelf."
+},
+{
+"w": 1,
+"ru": "А что случи́лось со ста́рой по́лкой?",
+"en": "What happened to the old shelf?"
+},
+{
+"w": 0,
+"ru": "Упа́ла. Мы её вме́сте де́лали, по́мнишь?",
+"en": "It fell. We made it together, remember?"
+},
+{
+"w": 1,
+"ru": "По́мню. Хоро́шая была́ по́лка.",
+"en": "I remember. It was a good shelf."
+},
+{
+"w": 0,
+"ru": "Два дня висе́ла.",
+"en": "It hung for two days."
+},
+{
+"w": 1,
+"ru": "Два дня! А пе́рвая то́лько час.",
+"en": "Two days! The first one lasted only an hour."
+},
+{
+"w": 0,
+"ru": "Зна́чит, мы у́чимся.",
+"en": "So we're learning."
+},
+{
+"w": 1,
+"ru": "Коне́чно. Тре́тья бу́дет висе́ть неде́лю.",
+"en": "Of course. The third one will last a week."
+},
+{
+"w": 0,
+"ru": "А жена́ говори́т: купи́ гото́вую.",
+"en": "My wife says: buy a ready-made one."
+},
+{
+"w": 1,
+"ru": "Же́нщины ничего́ не понима́ют в по́лках.",
+"en": "Women don't understand anything about shelves."
+}
+]
+},
+{
+"id": "tools-t03",
+"place": "tools",
+"kind": "table",
+"cast": [
+"f",
+"f"
+],
+"ages": [
+"y",
+"o"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Мам, что мы пода́рим па́пе?",
+"en": "Mom, what are we giving Dad?"
+},
+{
+"w": 1,
+"ru": "Молото́к. Он лю́бит молотки́.",
+"en": "A hammer. He loves hammers."
+},
+{
+"w": 0,
+"ru": "У него́ их уже́ пять!",
+"en": "He's already got five!"
+},
+{
+"w": 1,
+"ru": "Вот ви́дишь. Зна́чит, лю́бит.",
+"en": "You see. So he loves them."
+},
+{
+"w": 0,
+"ru": "А он и́ми когда́-нибудь по́льзовался?",
+"en": "Has he ever used them?"
+},
+{
+"w": 1,
+"ru": "Оди́н раз. Откры́л оре́х.",
+"en": "Once. He cracked a nut."
+},
+{
+"w": 0,
+"ru": "Мо́жет, лу́чше ла́мпочку? В кладо́вку.",
+"en": "Maybe a light bulb instead? For the storeroom."
+},
+{
+"w": 1,
+"ru": "А заче́м ему́ там ла́мпочка?",
+"en": "Why does he need a bulb in there?"
+},
+{
+"w": 0,
+"ru": "Что́бы найти́ свои́ молотки́.",
+"en": "To find his hammers."
+},
+{
+"w": 1,
+"ru": "Зна́ешь, а э́то хоро́шая иде́я.",
+"en": "You know, that's a good idea."
+},
+{
+"w": 0,
+"ru": "Так что, берём ла́мпочку?",
+"en": "So, we're taking the bulb?"
+},
+{
+"w": 1,
+"ru": "Берём. И молото́к. Ма́ленький.",
+"en": "We are. And a hammer. A small one."
+}
+]
+},
+{
+"id": "tools-t04",
+"place": "tools",
+"kind": "table",
+"cast": [
+"f",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Дава́й про́сто вы́зовем са́нтехника.",
+"en": "Let's just call a plumber."
+},
+{
+"w": 1,
+"ru": "Заче́м? Я сам всё сде́лаю.",
+"en": "What for? I'll do it all myself."
+},
+{
+"w": 0,
+"ru": "Ты так и про ро́зетку говори́л.",
+"en": "You said that about the socket too."
+},
+{
+"w": 1,
+"ru": "И что? Розе́тка рабо́тает.",
+"en": "So what? The socket works."
+},
+{
+"w": 0,
+"ru": "Да, то́лько свет в туале́те пропа́л.",
+"en": "Yes, but the light in the toilet has gone."
+},
+{
+"w": 1,
+"ru": "Зато́ со свеча́ми романти́чно.",
+"en": "But it's romantic with candles."
+},
+{
+"w": 0,
+"ru": "В туале́те?",
+"en": "In the toilet?"
+},
+{
+"w": 1,
+"ru": "Ну ла́дно. Кран — э́то про́сто. Ну́жен то́лько скотч.",
+"en": "Okay, okay. A tap is easy. You just need tape."
+},
+{
+"w": 0,
+"ru": "Скотч. От воды́.",
+"en": "Tape. Against water."
+},
+{
+"w": 1,
+"ru": "Мно́го ско́тча.",
+"en": "A lot of tape."
+},
+{
+"w": 0,
+"ru": "Я звоню́ ма́ме. Поживём пока́ у неё.",
+"en": "I'm calling Mom. We'll stay with her for now."
+},
+{
+"w": 1,
+"ru": "Не на́до! Дай телефо́н. Где твой са́нтехник?",
+"en": "No, don't! Give me the phone. Where's that plumber of yours?"
+}
+]
+},
+{
+"id": "bank-c01",
+"place": "bank",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте! Я потеря́л ка́рту. Помоги́те!",
+"en": "Hello! I've lost my card. Help!"
+},
+{
+"w": 1,
+"ru": "До́брый день. Не волну́йтесь. Ка́рту на́до заблоки́ровать.",
+"en": "Good afternoon. Don't worry. The card has to be blocked."
+},
+{
+"w": 0,
+"ru": "Блоки́руйте! Скоре́е!",
+"en": "Block it! Quickly!"
+},
+{
+"w": 1,
+"ru": "Ва́шу фами́лию и па́спорт, пожа́луйста.",
+"en": "Your surname and passport, please."
+},
+{
+"w": 0,
+"ru": "Вот па́спорт. Ой.",
+"en": "Here's the passport. Oh."
+},
+{
+"w": 1,
+"ru": "Что тако́е?",
+"en": "What is it?"
+},
+{
+"w": 0,
+"ru": "Ка́рта. Она́ была́ в па́спорте.",
+"en": "The card. It was in the passport."
+},
+{
+"w": 1,
+"ru": "О́чень хорошо́. Но я её уже́ заблоки́ровала.",
+"en": "Very good. But I have already blocked it."
+},
+{
+"w": 0,
+"ru": "Блин. А но́вая когда́ бу́дет?",
+"en": "Damn. And when will the new one be ready?"
+}
+]
+},
+{
+"id": "bank-c02",
+"place": "bank",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "До́брый день. Я хочу́ откры́ть счёт.",
+"en": "Good afternoon. I'd like to open an account."
+},
+{
+"w": 1,
+"ru": "Коне́чно. Запо́лните, пожа́луйста, э́ту анке́ту.",
+"en": "Of course. Please fill in this form."
+},
+{
+"w": 0,
+"ru": "Гото́во. Вот, пожа́луйста.",
+"en": "Done. Here you are."
+},
+{
+"w": 1,
+"ru": "Извини́те, вы писа́ли чёрной ру́чкой. Ну́жно си́ней.",
+"en": "Excuse me, you wrote in black pen. It has to be blue."
+},
+{
+"w": 0,
+"ru": "Но э́то ва́ша ру́чка! Она́ на верёвочке!",
+"en": "But it's your pen! It's on a string!"
+},
+{
+"w": 1,
+"ru": "Да. Э́та ру́чка для друго́й анке́ты.",
+"en": "Yes. That pen is for a different form."
+},
+{
+"w": 0,
+"ru": "Хорошо́. А где си́няя ру́чка?",
+"en": "All right. And where's the blue pen?"
+},
+{
+"w": 1,
+"ru": "Си́нюю унесли́. Поэ́тому тепе́рь верёвочка.",
+"en": "Someone took the blue one. That's why there's a string now."
+}
+]
+},
+{
+"id": "bank-c03",
+"place": "bank",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте. Мо́жно поменя́ть е́вро?",
+"en": "Hello. Can I change some euros?"
+},
+{
+"w": 1,
+"ru": "Мо́жно. Ско́лько у вас?",
+"en": "You can. How much do you have?"
+},
+{
+"w": 0,
+"ru": "Две́сти. Они́ лежа́ли у ба́бушки в носке́.",
+"en": "Two hundred. They were in my grandmother's sock."
+},
+{
+"w": 1,
+"ru": "Я чу́вствую. Одну́ мину́ту, я откро́ю окно́.",
+"en": "I can tell. One moment, I'll open the window."
+},
+{
+"w": 0,
+"ru": "Извини́те. Но де́ньги настоя́щие?",
+"en": "Sorry. But is the money real?"
+},
+{
+"w": 1,
+"ru": "Настоя́щие. Вот ва́ши рубли́. Пересчита́йте, пожа́луйста.",
+"en": "It is. Here are your rubles. Please count them."
+},
+{
+"w": 0,
+"ru": "Всё пра́вильно. Спаси́бо большо́е!",
+"en": "It's all correct. Thank you very much!"
+},
+{
+"w": 1,
+"ru": "Подожди́те. Носо́к возьми́те, пожа́луйста.",
+"en": "Wait. Please take the sock."
+}
+]
+},
+{
+"id": "bank-c04",
+"place": "bank",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ваш банкома́т съел мою́ ка́рту!",
+"en": "Your cash machine ate my card!"
+},
+{
+"w": 1,
+"ru": "До́брый день. Вы пра́вильно ввели́ код?",
+"en": "Good afternoon. Did you enter the right code?"
+},
+{
+"w": 0,
+"ru": "Коне́чно! Э́то день рожде́ния мое́й жены́.",
+"en": "Of course! It's my wife's birthday."
+},
+{
+"w": 1,
+"ru": "А когда́ у неё день рожде́ния?",
+"en": "And when is her birthday?"
+},
+{
+"w": 0,
+"ru": "Пя́того ма́рта. И́ли шесто́го.",
+"en": "The fifth of March. Or the sixth."
+},
+{
+"w": 1,
+"ru": "Вы ввели́ три ра́зных дня.",
+"en": "You entered three different days."
+},
+{
+"w": 0,
+"ru": "Чёрт. То́лько жене́ не говори́те.",
+"en": "Damn. Just don't tell my wife."
+},
+{
+"w": 1,
+"ru": "Не скажу́. Но да́ту лу́чше вы́учить. Не то́лько для ба́нка.",
+"en": "I won't. But you'd better learn the date. Not just for the bank."
+}
+]
+},
+{
+"id": "bank-c05",
+"place": "bank",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте. Я хочу́ снять все де́ньги.",
+"en": "Hello. I want to withdraw all my money."
+},
+{
+"w": 1,
+"ru": "Все? Что́-то случи́лось?",
+"en": "All of it? Has something happened?"
+},
+{
+"w": 0,
+"ru": "Нет. Я начина́ю но́вую жизнь. Уезжа́ю к мо́рю!",
+"en": "No. I'm starting a new life. I'm moving to the sea!"
+},
+{
+"w": 1,
+"ru": "Поздравля́ю. На ва́шем счёте четы́реста рубле́й.",
+"en": "Congratulations. You have four hundred rubles in your account."
+},
+{
+"w": 0,
+"ru": "Четы́реста ты́сяч?",
+"en": "Four hundred thousand?"
+},
+{
+"w": 1,
+"ru": "Нет. Про́сто четы́реста.",
+"en": "No. Just four hundred."
+},
+{
+"w": 0,
+"ru": "Поня́тно. А до мо́ря э́того хва́тит?",
+"en": "I see. Is that enough to get to the sea?"
+},
+{
+"w": 1,
+"ru": "То́лько до бассе́йна. Он на сосе́дней у́лице.",
+"en": "Only to the swimming pool. It's one street over."
+}
+]
+},
+{
+"id": "bank-c06",
+"place": "bank",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Помоги́те, я отпра́вила де́ньги не тому́ челове́ку!",
+"en": "Help, I sent money to the wrong person!"
+},
+{
+"w": 1,
+"ru": "Споко́йно. Кому́ вы хоте́ли отпра́вить?",
+"en": "Calm down. Who did you want to send it to?"
+},
+{
+"w": 0,
+"ru": "Сестре́. А отпра́вила бы́вшему му́жу!",
+"en": "My sister. And I sent it to my ex-husband!"
+},
+{
+"w": 1,
+"ru": "Поня́тно. Каку́ю су́мму?",
+"en": "I see. What amount?"
+},
+{
+"w": 0,
+"ru": "Три ты́сячи. И написа́ла: «Целу́ю, ску́чаю».",
+"en": "Three thousand. And I wrote: \"Kisses, miss you\"."
+},
+{
+"w": 1,
+"ru": "Де́ньги он мо́жет верну́ть сам. Попроси́те его́.",
+"en": "He can return the money himself. Ask him."
+},
+{
+"w": 0,
+"ru": "Ой, он уже́ верну́л. И то́же что́-то написа́л.",
+"en": "Oh, he's already returned it. And he wrote something too."
+},
+{
+"w": 1,
+"ru": "Извини́те, э́то не моё де́ло. А что он написа́л?",
+"en": "Excuse me, it's none of my business. But what did he write?"
+},
+{
+"w": 0,
+"ru": "«Не на́до».",
+"en": "\"Please don't.\""
+}
+]
+},
+{
+"id": "bank-c07",
+"place": "bank",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте, мне то́лько спроси́ть.",
+"en": "Hello, I just have a question."
+},
+{
+"w": 1,
+"ru": "До́брый день. Ваш но́мер, пожа́луйста.",
+"en": "Good afternoon. Your number, please."
+},
+{
+"w": 0,
+"ru": "Но здесь же никого́ нет.",
+"en": "But there's nobody here."
+},
+{
+"w": 1,
+"ru": "Поря́док есть поря́док. Возьми́те но́мер в автома́те.",
+"en": "Rules are rules. Take a number from the machine."
+},
+{
+"w": 0,
+"ru": "Вот. Но́мер со́рок семь.",
+"en": "Here. Number forty-seven."
+},
+{
+"w": 1,
+"ru": "Спаси́бо. Сади́тесь и подожди́те. Но́мер со́рок семь!",
+"en": "Thank you. Take a seat and wait. Number forty-seven!"
+},
+{
+"w": 0,
+"ru": "Э́то я! Скажи́те, где у вас туале́т?",
+"en": "That's me! Tell me, where's your toilet?"
+},
+{
+"w": 1,
+"ru": "Туале́та у нас нет. Сле́дующий!",
+"en": "We don't have a toilet. Next!"
+}
+]
+},
+{
+"id": "bank-c08",
+"place": "bank",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"ages": [
+"o"
+],
+"lines": [
+{
+"w": 0,
+"ru": "До́брый день, ми́лая. Я пришла́ за проце́нтами.",
+"en": "Good afternoon, dear. I've come for my interest."
+},
+{
+"w": 1,
+"ru": "Здра́вствуйте. Сейча́с посмотрю́. За год у вас семь рубле́й.",
+"en": "Hello. Let me look. For the year you have seven rubles."
+},
+{
+"w": 0,
+"ru": "Семь? А я коту́ обеща́ла ры́бу!",
+"en": "Seven? And I promised the cat fish!"
+},
+{
+"w": 1,
+"ru": "Мо́жно откры́ть вклад. Там проце́нт вы́ше.",
+"en": "You can open a savings deposit. The rate is higher."
+},
+{
+"w": 0,
+"ru": "И ско́лько бу́дет че́рез год?",
+"en": "And how much will it be in a year?"
+},
+{
+"w": 1,
+"ru": "Приме́рно две ты́сячи рубле́й.",
+"en": "About two thousand rubles."
+},
+{
+"w": 0,
+"ru": "Две ты́сячи! Открыва́йте. Кот подождёт.",
+"en": "Two thousand! Open it. The cat can wait."
+},
+{
+"w": 1,
+"ru": "Распиши́тесь здесь, пожа́луйста. Вы, а не кот.",
+"en": "Sign here, please. You, not the cat."
+}
+]
+},
+{
+"id": "bank-t01",
+"place": "bank",
+"kind": "table",
+"cast": [
+"m",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Како́й у нас но́мер?",
+"en": "What number are we?"
+},
+{
+"w": 1,
+"ru": "Со́рок три. А сейча́с три́дцать во́семь.",
+"en": "Forty-three. And now it's thirty-eight."
+},
+{
+"w": 0,
+"ru": "Э́то на час. Я же говори́л, на́до бы́ло у́тром.",
+"en": "That's an hour. I told you we should have come in the morning."
+},
+{
+"w": 1,
+"ru": "У́тром ты спал.",
+"en": "In the morning you were asleep."
+},
+{
+"w": 0,
+"ru": "Я не спал. Я ду́мал.",
+"en": "I wasn't sleeping. I was thinking."
+},
+{
+"w": 1,
+"ru": "С закры́тыми глаза́ми. И храпе́л.",
+"en": "With your eyes closed. And snoring."
+},
+{
+"w": 0,
+"ru": "Ла́дно. А па́спорт ты взяла́?",
+"en": "All right. Did you bring the passport?"
+},
+{
+"w": 1,
+"ru": "Мой взяла́. А твой ты сам до́лжен был взять.",
+"en": "I brought mine. You were supposed to bring yours."
+},
+{
+"w": 0,
+"ru": "Мой лежи́т на столе́. До́ма.",
+"en": "Mine is on the table. At home."
+},
+{
+"w": 1,
+"ru": "Чуде́сно. Беги́. У тебя́ пять челове́к.",
+"en": "Wonderful. Run. You've got five people."
+},
+{
+"w": 0,
+"ru": "А ключи́ ты взяла́?",
+"en": "And did you bring the keys?"
+},
+{
+"w": 1,
+"ru": "Я ду́мала, ты взял.",
+"en": "I thought you did."
+}
+]
+},
+{
+"id": "bank-t02",
+"place": "bank",
+"kind": "table",
+"cast": [
+"f",
+"f"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Ты зна́ешь, что Петро́вна за́муж выхо́дит?",
+"en": "Did you know Petrovna's getting married?"
+},
+{
+"w": 1,
+"ru": "Кака́я Петро́вна? С пя́того этажа́?",
+"en": "Which Petrovna? From the fifth floor?"
+},
+{
+"w": 0,
+"ru": "Да! Ей се́мьдесят четы́ре, ему́ шестьдеся́т.",
+"en": "Yes! She's seventy-four, he's sixty."
+},
+{
+"w": 1,
+"ru": "Молодо́й совсе́м! И где она́ его́ нашла́?",
+"en": "So young! And where did she find him?"
+},
+{
+"w": 0,
+"ru": "Здесь. В э́той са́мой о́череди.",
+"en": "Here. In this very line."
+},
+{
+"w": 1,
+"ru": "Не мо́жет быть! В ба́нке?",
+"en": "No way! At the bank?"
+},
+{
+"w": 0,
+"ru": "Он спроси́л: «Кто после́дний?» Она́ сказа́ла: «Я».",
+"en": "He asked, \"Who's last?\" She said, \"Me.\""
+},
+{
+"w": 1,
+"ru": "Как в кино́. А о́чередь была́ дли́нная?",
+"en": "Like in a film. Was the line long?"
+},
+{
+"w": 0,
+"ru": "Два часа́. Вре́мя бы́ло, поговори́ли.",
+"en": "Two hours. They had time, they talked."
+},
+{
+"w": 1,
+"ru": "Поня́тно. Слу́шай, а на́ша о́чередь сли́шком бы́стро идёт.",
+"en": "I see. Listen, our line is moving too fast."
+},
+{
+"w": 0,
+"ru": "Вот и я ду́маю. Дава́й пропу́стим того́ мужчи́ну.",
+"en": "That's what I think. Let's let that man go ahead."
+},
+{
+"w": 1,
+"ru": "Нет! Пусть за на́ми стои́т!",
+"en": "No! Let him stand behind us!"
+}
+]
+},
+{
+"id": "bank-t03",
+"place": "bank",
+"kind": "table",
+"cast": [
+"m",
+"m"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Я беру́ креди́т. На маши́ну.",
+"en": "I'm taking out a loan. For a car."
+},
+{
+"w": 1,
+"ru": "У тебя́ же нет прав.",
+"en": "You don't have a licence."
+},
+{
+"w": 0,
+"ru": "Снача́ла маши́на, пото́м права́.",
+"en": "First the car, then the licence."
+},
+{
+"w": 1,
+"ru": "А где ты бу́дешь её ста́вить?",
+"en": "And where will you park it?"
+},
+{
+"w": 0,
+"ru": "Во дворе́, как все.",
+"en": "In the courtyard, like everyone."
+},
+{
+"w": 1,
+"ru": "Во дворе́ мест нет с про́шлого го́да.",
+"en": "There've been no spaces in the courtyard since last year."
+},
+{
+"w": 0,
+"ru": "Тогда́ куплю́ ма́ленькую.",
+"en": "Then I'll buy a small one."
+},
+{
+"w": 1,
+"ru": "А рабо́та у тебя́ где?",
+"en": "And where's your work?"
+},
+{
+"w": 0,
+"ru": "В сосе́днем до́ме. А что?",
+"en": "In the next building. Why?"
+},
+{
+"w": 1,
+"ru": "Ничего́. Про́сто ду́маю, куда́ ты бу́дешь е́здить.",
+"en": "Nothing. Just wondering where you'll drive."
+},
+{
+"w": 0,
+"ru": "В банк. Плати́ть креди́т.",
+"en": "To the bank. To pay the loan."
+}
+]
+},
+{
+"id": "bank-t04",
+"place": "bank",
+"kind": "table",
+"cast": [
+"f",
+"m",
+"m"
+],
+"ages": [
+"o",
+"y",
+"o"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Сыно́к, э́то ва́жный день. Твоя́ пе́рвая ка́рта.",
+"en": "Son, this is an important day. Your first card."
+},
+{
+"w": 1,
+"ru": "Мам, все смо́трят.",
+"en": "Mom, everyone's looking."
+},
+{
+"w": 2,
+"ru": "Пусть смо́трят. Гла́вное, де́ньги на́до бере́чь.",
+"en": "Let them look. The main thing is to save your money."
+},
+{
+"w": 1,
+"ru": "Пап, ты вчера́ купи́л втору́ю у́дочку.",
+"en": "Dad, you bought a second fishing rod yesterday."
+},
+{
+"w": 0,
+"ru": "Каку́ю у́дочку?",
+"en": "What fishing rod?"
+},
+{
+"w": 2,
+"ru": "Никаку́ю. Он шу́тит.",
+"en": "No fishing rod. He's joking."
+},
+{
+"w": 1,
+"ru": "Она́ в шкафу́, за пальто́.",
+"en": "It's in the wardrobe, behind the coats."
+},
+{
+"w": 0,
+"ru": "И ско́лько она́ сто́ила?",
+"en": "And how much did it cost?"
+},
+{
+"w": 2,
+"ru": "Недо́рого. Почти́ беспла́тно.",
+"en": "Not much. Practically free."
+},
+{
+"w": 1,
+"ru": "Де́вять ты́сяч.",
+"en": "Nine thousand."
+},
+{
+"w": 0,
+"ru": "Сыно́к, тебе́ ка́рту дади́м. А у па́пы заберём.",
+"en": "Son, you'll get a card. And we'll take Dad's away."
+},
+{
+"w": 2,
+"ru": "Спаси́бо, сыно́к. Большо́е спаси́бо.",
+"en": "Thanks, son. Thanks a lot."
+}
+]
+},
+{
+"id": "grill-c01",
+"place": "grill",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "До́брый ве́чер! Одну́ шаурму́, пожа́луйста.",
+"en": "Good evening! One shawarma, please."
+},
+{
+"w": 1,
+"ru": "До́брый, брат! Большу́ю и́ли о́чень большу́ю?",
+"en": "Evening, brother! Big or very big?"
+},
+{
+"w": 0,
+"ru": "А ма́ленькая есть?",
+"en": "Is there a small one?"
+},
+{
+"w": 1,
+"ru": "Ма́ленькая — э́то для голубе́й, брат.",
+"en": "Small is for pigeons, brother."
+},
+{
+"w": 0,
+"ru": "Тогда́ большу́ю. И не о́чень о́струю.",
+"en": "Then a big one. And not too spicy."
+},
+{
+"w": 1,
+"ru": "Сде́лаю нео́струю, как для ма́мы. Три́ста рубле́й.",
+"en": "I'll make it mild, like for my mom. Three hundred rubles."
+},
+{
+"w": 0,
+"ru": "Вот, держи́те. Ой! Она́ же о́страя!",
+"en": "Here you go. Ow! But it's spicy!"
+},
+{
+"w": 1,
+"ru": "Моя́ ма́ма лю́бит о́строе, брат.",
+"en": "My mom likes it spicy, brother."
+}
+]
+},
+{
+"id": "grill-c02",
+"place": "grill",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Здра́вствуйте! Мне шаурму́, но без лу́ка.",
+"en": "Hello! A shawarma for me, but no onion."
+},
+{
+"w": 1,
+"ru": "Без лу́ка. Хорошо́, брат.",
+"en": "No onion. Okay, brother."
+},
+{
+"w": 0,
+"ru": "И без чеснока́. И без со́уса. И без капу́сты.",
+"en": "And no garlic. And no sauce. And no cabbage."
+},
+{
+"w": 1,
+"ru": "Подожди́. А что остаётся?",
+"en": "Wait. What's left?"
+},
+{
+"w": 0,
+"ru": "Мя́со и лава́ш.",
+"en": "Meat and flatbread."
+},
+{
+"w": 1,
+"ru": "Э́то не шаурма́, брат. Э́то гру́стный бутербро́д.",
+"en": "That's not a shawarma, brother. That's a sad sandwich."
+},
+{
+"w": 0,
+"ru": "У меня́ че́рез час свида́ние!",
+"en": "I've got a date in an hour!"
+},
+{
+"w": 1,
+"ru": "А! Так бы и сказа́ла! Держи́ ещё мя́ту.",
+"en": "Ah! You should have said so! Have some mint too."
+}
+]
+},
+{
+"id": "grill-c03",
+"place": "grill",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Скажи́те, а у вас есть шаурма́ без мя́са?",
+"en": "Tell me, do you have shawarma without meat?"
+},
+{
+"w": 1,
+"ru": "Без мя́са? Ты заболе́ла, брат?",
+"en": "Without meat? Are you ill, brother?"
+},
+{
+"w": 0,
+"ru": "Нет, я про́сто не ем мя́со.",
+"en": "No, I just don't eat meat."
+},
+{
+"w": 1,
+"ru": "Поня́л. Карто́шка, сыр, о́вощи, со́ус. Пойдёт?",
+"en": "Got it. Potatoes, cheese, vegetables, sauce. Will that do?"
+},
+{
+"w": 0,
+"ru": "Отли́чно! Ско́лько с меня́?",
+"en": "Great! How much do I owe you?"
+},
+{
+"w": 1,
+"ru": "Две́сти. За мя́со де́нег не беру́.",
+"en": "Two hundred. I don't charge for the meat."
+},
+{
+"w": 0,
+"ru": "М-м, как вку́сно! Как она́ называ́ется?",
+"en": "Mm, that's delicious! What's it called?"
+},
+{
+"w": 1,
+"ru": "Пока́ ника́к. Но за тобо́й уже́ о́чередь, брат.",
+"en": "Nothing yet. But there's already a line behind you, brother."
+}
+]
+},
+{
+"id": "grill-c04",
+"place": "grill",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Руста́м, приве́т! Дай что́-нибудь горя́чее. Я замёрз.",
+"en": "Rustam, hi! Give me something hot. I'm frozen."
+},
+{
+"w": 1,
+"ru": "Приве́т, брат! Вот морс. Горя́чий, из я́год.",
+"en": "Hi, brother! Here's berry drink. Hot, made from berries."
+},
+{
+"w": 0,
+"ru": "Спаси́бо. А ты сам не мёрзнешь? Весь день на у́лице.",
+"en": "Thanks. Don't you get cold? Outside all day."
+},
+{
+"w": 1,
+"ru": "У меня́ тут гриль, брат. У меня́ всегда́ ле́то.",
+"en": "I've got a grill here, brother. It's always summer for me."
+},
+{
+"w": 0,
+"ru": "Мо́жно я тут постою́? Пять мину́т.",
+"en": "Can I stand here a bit? Five minutes."
+},
+{
+"w": 1,
+"ru": "Стой, коне́чно. То́лько вот нож, вот капу́ста.",
+"en": "Stand, of course. Only here's a knife, and here's the cabbage."
+},
+{
+"w": 0,
+"ru": "Я же про́сто погре́ться!",
+"en": "I only came to warm up!"
+},
+{
+"w": 1,
+"ru": "Рабо́та гре́ет лу́чше всего́, брат.",
+"en": "Work warms you best of all, brother."
+}
+]
+},
+{
+"id": "grill-c05",
+"place": "grill",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Руста́м, мне как обы́чно. И побыстре́е.",
+"en": "Rustam, the usual for me. And make it quick."
+},
+{
+"w": 1,
+"ru": "Что тако́е, брат? Куда́ спеши́шь?",
+"en": "What's up, brother? Where are you rushing?"
+},
+{
+"w": 0,
+"ru": "Жена́ ду́мает, что я в спортза́ле.",
+"en": "My wife thinks I'm at the gym."
+},
+{
+"w": 1,
+"ru": "Опя́ть? Ты уже́ ме́сяц «в спортза́ле».",
+"en": "Again? You've been \"at the gym\" for a month."
+},
+{
+"w": 0,
+"ru": "Да. Она́ не понима́ет, почему́ я толсте́ю.",
+"en": "Yes. She doesn't understand why I'm getting fatter."
+},
+{
+"w": 1,
+"ru": "Скажи́ ей, что э́то му́скулы.",
+"en": "Tell her it's muscle."
+},
+{
+"w": 0,
+"ru": "Уже́ сказа́л. Всё, дава́й, я побежа́л.",
+"en": "I already did. Right, give it here, I'm off."
+},
+{
+"w": 1,
+"ru": "Вот ви́дишь, брат! Уже́ бе́гаешь!",
+"en": "There you go, brother! You're running already!"
+}
+]
+},
+{
+"id": "grill-c06",
+"place": "grill",
+"kind": "counter",
+"cast": [
+"f",
+"clerk"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Одну́ шаурму́ и морс. Ка́ртой мо́жно?",
+"en": "One shawarma and a berry drink. Can I pay by card?"
+},
+{
+"w": 1,
+"ru": "Мо́жно, брат. То́лько термина́л замёрз.",
+"en": "You can, brother. Only the terminal has frozen."
+},
+{
+"w": 0,
+"ru": "Как замёрз? Совсе́м?",
+"en": "Frozen? Completely?"
+},
+{
+"w": 1,
+"ru": "Сейча́с, я его́ погре́ю. Подыши́ на него́.",
+"en": "Hang on, I'll warm it up. Breathe on it."
+},
+{
+"w": 0,
+"ru": "Я? Ла́дно. Ху! Ой, рабо́тает!",
+"en": "Me? All right. Hooo! Oh, it works!"
+},
+{
+"w": 1,
+"ru": "Ты волше́бница, брат! Приходи́ ка́ждый день.",
+"en": "You're magic, brother! Come every day."
+},
+{
+"w": 0,
+"ru": "А почему́ «брат»? Я же же́нщина.",
+"en": "Why \"brother\"? I'm a woman."
+},
+{
+"w": 1,
+"ru": "Кто помо́г Руста́му, тот брат. Морс беспла́тно!",
+"en": "Whoever helps Rustam is a brother. The drink's free!"
+}
+]
+},
+{
+"id": "grill-c07",
+"place": "grill",
+"kind": "counter",
+"cast": [
+"m",
+"clerk"
+],
+"ages": [
+"y"
+],
+"lines": [
+{
+"w": 0,
+"ru": "Да́йте одну́ шаурму́. Нет, две. Тяжёлый день.",
+"en": "Give me one shawarma. No, two. It's been a hard day."
+},
+{
+"w": 1,
+"ru": "Расска́зывай, брат. Что случи́лось?",
+"en": "Tell me, brother. What happened?"
+},
+{
+"w": 0,
+"ru": "Экза́мен. Я всю ночь учи́л биле́ты.",
+"en": "An exam. I studied the questions all night."
+},
+{
+"w": 1,
+"ru": "И что, не сдал?",
+"en": "And you failed?"
+},
+{
+"w": 0,
+"ru": "Я проспа́л. Просну́лся час наза́д.",
+"en": "I overslept. I woke up an hour ago."
+},
+{
+"w": 1,
+"ru": "Ничего́, брат. Зато́ вы́спался. Пе́рвая беспла́тно.",
+"en": "Never mind, brother. At least you got some sleep. The first one's free."
+},
+{
+"w": 0,
+"ru": "Спаси́бо! А втора́я?",
+"en": "Thanks! And the second?"
+},
+{
+"w": 1,
+"ru": "А втору́ю отнеси́ преподава́телю.",
+"en": "The second one, take to your teacher."
+}
+]
+}
+],
+"labels": {
+"man": {
+"ru": "Мужчи́на",
+"en": "a man"
+},
+"woman": {
+"ru": "Же́нщина",
+"en": "a woman"
+},
+"lad": {
+"ru": "Па́рень",
+"en": "a young man"
+},
+"girl": {
+"ru": "Де́вушка",
+"en": "a young woman"
+},
+"grandpa": {
+"ru": "Де́душка",
+"en": "an older man"
+},
+"food": {
+"ru": "Хозя́йка",
+"en": "the woman who runs the dumpling restaurant"
+},
+"bar": {
+"ru": "Ба́рмен",
+"en": "the bartender"
+},
+"gym": {
+"ru": "Тре́нер",
+"en": "the trainer"
+},
+"tools": {
+"ru": "Продаве́ц",
+"en": "the hardware store clerk"
+},
+"bank": {
+"ru": "Касси́р",
+"en": "the bank teller"
+}
+},
+"jobs": {
+"food": "the calm, unhurried middle-aged woman who runs a small dumpling restaurant and serves at its counter. Motherly, dry, feeds people whether they like it or not",
+"bar": "the bartender of a small shot bar, a man of few words and very dry humour who has heard every story",
+"gym": "the trainer at a scruffy neighbourhood gym, loud, cheerful and proud of everybody who shows up",
+"tools": "the older man behind the counter of a hardware store, patient, knows everything about locks, shovels and light bulbs and has an opinion on how you do it at home",
+"bank": "a very correct, polite woman who is the only teller in a small savings bank and secretly enjoys the odd customers"
+},
+"react": {
+"close": [
+{
+"ru": "Вам что́-то ну́жно?",
+"en": "Do you need something?"
+},
+{
+"ru": "Мы вообще́-то разгова́риваем.",
+"en": "We are actually having a conversation."
+},
+{
+"ru": "Вы что, подслу́шиваете?",
+"en": "Are you listening in?"
+},
+{
+"ru": "Сади́тесь к нам, е́сли интере́сно!",
+"en": "Come and sit with us if it is that interesting!"
+}
+],
+"gun": [
+{
+"ru": "Ой, у вас пистоле́т! Уходи́м!",
+"en": "Oh, you have a pistol! Come on, we are leaving!"
+},
+{
+"ru": "Убери́те пистоле́т, пожа́луйста!",
+"en": "Put the pistol away, please!"
+}
+],
+"shot": [
+{
+"ru": "Ложи́сь! Стреля́ют!",
+"en": "Get down! Somebody is shooting!"
+},
+{
+"ru": "Помоги́те! Бежи́м отсю́да!",
+"en": "Help! Run!"
+},
+{
+"ru": "Вы с ума́ сошли́?!",
+"en": "Have you lost your mind?!"
+}
+],
+"food": [
+{
+"ru": "До́брый день! Проходи́те, сади́тесь.",
+"en": "Good afternoon! Come in, sit down."
+},
+{
+"ru": "Здра́вствуйте! Борщ сего́дня о́чень вку́сный.",
+"en": "Hello! The borscht is very good today."
+}
+],
+"bar": [
+{
+"ru": "До́брый ве́чер. Что нальём?",
+"en": "Good evening. What are you having?"
+},
+{
+"ru": "Проходи́. Хо́лодно?",
+"en": "Come in. Cold out there?"
+}
+],
+"gym": [
+{
+"ru": "Приве́т! Ну что, рабо́таем?",
+"en": "Hi! So, are we working?"
+},
+{
+"ru": "О, но́вые лю́ди! Заходи́!",
+"en": "Oh, new people! Come in!"
+}
+],
+"tools": [
+{
+"ru": "Здра́вствуйте. Что слома́лось?",
+"en": "Hello. What broke?"
+},
+{
+"ru": "До́брый день. Лопа́ты ещё есть.",
+"en": "Good afternoon. We still have shovels."
+}
+],
+"bank": [
+{
+"ru": "Здра́вствуйте. Чем могу́ помо́чь?",
+"en": "Hello. How can I help you?"
+},
+{
+"ru": "До́брый день. Слу́шаю вас.",
+"en": "Good afternoon. Go ahead."
+}
+],
+"done": [
+{
+"ru": "Молоде́ц! Хва́тит на сего́дня.",
+"en": "Well done! That is enough for today."
+}
+]
+},
+"numbers": [
+{
+"ru": "оди́н",
+"tr": "adín",
+"en": "one"
+},
+{
+"ru": "два",
+"tr": "dva",
+"en": "two"
+},
+{
+"ru": "три",
+"tr": "tri",
+"en": "three"
+},
+{
+"ru": "четы́ре",
+"tr": "chitýri",
+"en": "four"
+},
+{
+"ru": "пять",
+"tr": "pyat",
+"en": "five"
+},
+{
+"ru": "шесть",
+"tr": "shest",
+"en": "six"
+},
+{
+"ru": "семь",
+"tr": "syem",
+"en": "seven"
+},
+{
+"ru": "во́семь",
+"tr": "vósim",
+"en": "eight"
+},
+{
+"ru": "де́вять",
+"tr": "dyévit",
+"en": "nine"
+},
+{
+"ru": "де́сять",
+"tr": "dyésit",
+"en": "ten"
+},
+{
+"ru": "оди́ннадцать",
+"tr": "adínatsat",
+"en": "eleven"
+},
+{
+"ru": "двена́дцать",
+"tr": "dvinátsat",
+"en": "twelve"
+},
+{
+"ru": "трина́дцать",
+"tr": "trinátsat",
+"en": "thirteen"
+},
+{
+"ru": "четы́рнадцать",
+"tr": "chitýrnatsat",
+"en": "fourteen"
+},
+{
+"ru": "пятна́дцать",
+"tr": "pitnátsat",
+"en": "fifteen"
+},
+{
+"ru": "шестна́дцать",
+"tr": "shisnátsat",
+"en": "sixteen"
+},
+{
+"ru": "семна́дцать",
+"tr": "simnátsat",
+"en": "seventeen"
+},
+{
+"ru": "восемна́дцать",
+"tr": "vasimnátsat",
+"en": "eighteen"
+},
+{
+"ru": "девятна́дцать",
+"tr": "divitnátsat",
+"en": "nineteen"
+},
+{
+"ru": "два́дцать",
+"tr": "dvátsat",
+"en": "twenty"
+}
+],
+"words": {
+"barbell": {
+"ru": "шта́нга",
+"tr": "shtánga",
+"en": "barbell"
+},
+"dumbbells": {
+"ru": "ганте́ли",
+"tr": "gantyéli",
+"en": "dumbbells"
+},
+"treadmill": {
+"ru": "бегова́я доро́жка",
+"tr": "bigaváya darózhka",
+"en": "treadmill"
+},
+"bag": {
+"ru": "гру́ша",
+"tr": "grúsha",
+"en": "punching bag"
+},
+"mirror": {
+"ru": "зе́ркало",
+"tr": "zyérkala",
+"en": "mirror"
+},
+"bench": {
+"ru": "скамья́",
+"tr": "skamyá",
+"en": "bench"
+},
+"changing": {
+"ru": "раздева́лка",
+"tr": "razdiválka",
+"en": "changing room"
+},
+"table": {
+"ru": "стол",
+"tr": "stol",
+"en": "table"
+},
+"chair": {
+"ru": "стул",
+"tr": "stul",
+"en": "chair"
+},
+"samovar": {
+"ru": "самова́р",
+"tr": "samavár",
+"en": "samovar"
+},
+"menu": {
+"ru": "меню́",
+"tr": "minyú",
+"en": "menu"
+},
+"kitchen": {
+"ru": "ку́хня",
+"tr": "kúkhnya",
+"en": "kitchen"
+},
+"taps": {
+"ru": "кра́ны",
+"tr": "krány",
+"en": "beer taps"
+},
+"bottles": {
+"ru": "буты́лки",
+"tr": "butýlki",
+"en": "bottles"
+},
+"darts": {
+"ru": "дартс",
+"tr": "darts",
+"en": "darts"
+},
+"pool": {
+"ru": "билья́рд",
+"tr": "bilyárt",
+"en": "pool table"
+},
+"shelf": {
+"ru": "по́лка",
+"tr": "pólka",
+"en": "shelf"
+},
+"paint": {
+"ru": "кра́ска",
+"tr": "kráska",
+"en": "paint"
+},
+"atm": {
+"ru": "банкома́т",
+"tr": "bankamát",
+"en": "cash machine"
+},
+"safe": {
+"ru": "сейф",
+"tr": "seyf",
+"en": "safe"
+},
+"till": {
+"ru": "ка́сса",
+"tr": "kássa",
+"en": "counter"
+},
+"restaurant": {
+"ru": "пельме́нная",
+"tr": "pilményaya",
+"en": "dumpling restaurant"
+},
+"gym": {
+"ru": "кача́лка",
+"tr": "kachálka",
+"en": "gym"
+}
+}
+}

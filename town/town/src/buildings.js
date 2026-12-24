@@ -116,7 +116,7 @@ export function business(kit, b, atlas, out) {
   // gutters/downspouts on the corners
   for (const [x, z] of [[x0, z0], [x1, z0], [x0, z1], [x1, z1]]) kit.box('metal', 0.1, h, 0.1, x + (x === x0 ? -0.06 : 0.06), g + h / 2, z + (z === z0 ? -0.06 : 0.06), { col: 0x8e9294 });
   // the sign
-  const lit = ['diner', 'gas', 'bar', 'hardware', 'bank'].includes(b.kind);
+  const lit = ['diner', 'gas', 'bar', 'hardware', 'bank', 'gym', 'food'].includes(b.kind);
   const slot = atlas.slots['sign_' + b.id]; const ratio = slot.w / slot.h; const sw = Math.min(len(df) - 1.0, b.sign.length * 0.62 + 1, 1.3 * ratio); const sh = sw / ratio;
   const sy = b.kind === 'hardware' ? g + h + 0.75 : g + h - sh / 2 - 0.2;
   if (b.kind !== 'church' && b.kind !== 'gas') signOn(kit, lit ? 'signLit' : 'signPaint', slot, R, df, b.kind === 'industrial' || b.kind === 'grain' ? (b.door.at + (b.rollups?.[0]?.at ?? b.door.at)) / 2 : (df === 'n' || df === 's' ? cx : cz), sy, sw, sh);

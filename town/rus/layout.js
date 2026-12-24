@@ -1,4 +1,4 @@
-// Where the words on the screen sit and how big they are (drag them, size them, saved in the browser), and whether Dasha is shown.
+// Where the words on the screen sit and how big they are (drag them, size them, saved in the browser).
 const $ = (s) => document.querySelector(s); const KEY = 'town.layout';
 const PARTS = [
   ['subs', 'Subtitles', '<small>Да́ша</small><div class="ru" lang="ru">Приве́т! Ну что, пойдём?</div><div>Hi! So, are we going?</div>'], ['over', 'Other people talking', '<small>Kostya to Rustam</small><div class="ru" lang="ru">Слы́шишь, баритон?</div><div>You hear that, baritone?</div>'],
@@ -22,9 +22,5 @@ function edit(done) {
   function go() { apply(); save(); for (const [b, e] of boxes) { const r = e.getBoundingClientRect(); Object.assign(b.style, { left: `${Math.max(4, Math.min(r.left - 6, innerWidth - 162))}px`, top: `${r.top - 6}px`, width: `${Math.max(150, r.width + 12)}px`, height: `${Math.max(44, r.height + 12)}px` }); const t = b.firstChild.style; const low = r.top < 50; t.top = low ? '100%' : 'auto'; t.bottom = low ? 'auto' : '100%'; const far = r.left + 260 > innerWidth; t.right = far ? '0' : 'auto'; t.left = far ? 'auto' : '0'; } }
   $('#lreset').onclick = () => { L = {}; go(); }; const end = () => { for (const [e, h, hid] of kept) { if (e.tagName !== 'INPUT') e.innerHTML = h; e.hidden = hid; } pane.remove(); removeEventListener('resize', go); removeEventListener('keydown', esc, true); done(); }; const esc = (k) => { k.stopPropagation(); if (k.key === 'Escape') end(); }; $('#ldone').onclick = end; addEventListener('keydown', esc, false); addEventListener('resize', go); go(); $('#ldone').focus();
 }
-/** the menu's part: a button for the layout and a tick for Dasha; B does the same while walking around */
-export function layoutMenu({ fairy, said, walking }) {
-  apply(); const tick = $('#dvis'); const show = (v) => { localStorage['town.dasha'] = v ? 1 : 0; tick.checked = v; fairy().g.visible = v; }; show(localStorage['town.dasha'] !== '0'); tick.onchange = () => show(tick.checked);
-  const say = $('#dnames'); say.checked = localStorage['town.names'] !== '0'; say.onchange = () => { localStorage['town.names'] = say.checked ? 1 : 0; };
-  $('#lgo').onclick = () => { $('#rmenu').hidden = true; edit(() => { $('#rmenu').hidden = false; $('#lgo').focus(); }); }; addEventListener('keydown', (e) => { if (e.code !== 'KeyB' || e.repeat || !walking()) return; show(!tick.checked); said(tick.checked ? 'Dasha is back.' : 'Dasha is out of sight. She still hears you: hold Q.', 3); });
-}
+/** the menu's part: a button for the layout */
+export function layoutMenu() { apply(); $('#lgo').onclick = () => { $('#rmenu').hidden = true; edit(() => { $('#rmenu').hidden = false; $('#lgo').focus(); }); }; }

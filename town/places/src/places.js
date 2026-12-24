@@ -202,7 +202,7 @@ export function makePlaces(G, P) {
       const s = findSun(); if (s) { s.intensity *= here.kind === 'bar' ? 0.12 : 0.25; s.castShadow = false; }
       // fill for people / dishes (baked surfaces have a black base colour, so this only lights the dynamic things)
       if (!fill) { fill = new THREE.HemisphereLight(0xfff0dc, 0x3a2a20, 0); fill.name = 'places:fill'; G.scene.add(fill); }
-      fill.intensity = { bar: 1.1, diner: 1.4, gas: 1.6, hardware: 1.5, bank: 1.4 }[here.kind] ?? 1.4;
+      fill.intensity = { bar: 1.7, diner: 1.4, gas: 1.6, hardware: 1.5, bank: 1.4, food: 2.1, gym: 2.1 }[here.kind] ?? 1.4;
       here.env ||= interiorEnv(G.renderer, here.envCfg);
       if (G.scene.environment !== here.env.texture) { if (!list.some((p) => p.env?.texture === G.scene.environment)) coreEnv = G.scene.environment; G.scene.environment = here.env.texture; envOn = here.id; }
     } else if (fill) fill.intensity = 0; /* stays in the scene: no shader recompiles on enter/exit */ if (!here?.built && envOn) { if (G.scene.environment && list.some((p) => p.env?.texture === G.scene.environment)) G.scene.environment = coreEnv; envOn = null; }

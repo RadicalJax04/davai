@@ -88,6 +88,33 @@ Reply with JSON only: {"memories":[{"text":"","from":<number of the old item it 
   const timer = setInterval(() => { for (const id of Object.keys(people)) { const m = mind(id); if (m.pending >= 4 && Date.now() - (touched[id] || 0) > 60000) { touched[id] = Date.now(); reflect(id); } } }, 15000); timer.unref();
   const voices = () => Object.fromEntries(Object.entries(people).map(([k, v]) => [k === 'dasha' ? 'fairy' : k, v.voice]));
   const names = () => Object.fromEntries(Object.entries(people).map(([k, v]) => [k, v.name]));
-  return { has, talk, between, saw, reflect, mind, voices, names, places: PLACES };
+  /** what the user has just been told, by Dasha and by whoever they are talking to: it tells the listener what words to expect */
+  const told = (id) => [...new Set(['dasha', id])].filter(has).map((k) => mind(k).recent.filter((r) => r.who === k && Date.now() - r.at < 240000).at(-1)).filter(Boolean).sort((a, b) => a.at - b.at).map((r) => r.text.replace(/\u0301/g, '').replace(/\s+/g, ' ').slice(0, 220));
+  return { has, told, talk, between, saw, reflect, mind, voices, names, places: PLACES };
+};
+return module.exports; };
+window.EXTRAS = (require) => { const module = {};
+'use strict';
+// Talking to the people who only come and go: customers, and the staff of the bar, the dumpling place, the gym, the hardware store and the bank.
+// They have no memory of their own; the page sends along what was just said.
+const fs = require('node:fs'); const path = require('node:path');
+module.exports = function extras({ root, ask, items, level, lang, stress, fix = (s) => s }) {
+  const data = () => JSON.parse(fs.readFileSync(path.join(root, 'content/extras.json'), 'utf8')); const { jobs } = data(); const str = (x, n) => String(x ?? '').slice(0, n); const plain = (s) => String(s).replace(/\u0301/g, '');
+  /** x: { id, who, at, doing, log: [{ who, text }] } as the page knows them */
+  async function talk(x, text, st, like = [], early = null) {
+    const id = String(x.id); const staff = Object.hasOwn(jobs, id); const sells = staff ? items().filter((i) => i.seller === id) : []; const now = new Date(); let sent = false;
+    const watch = early && ((s) => { if (sent) return; const m = /"ru"\s*:\s*("(?:[^"\\]|\\.)*")/.exec(s); if (!m) return; let ru = ''; try { ru = fix(JSON.parse(m[1])); } catch { return; } if (ru) { sent = true; early(ru); } });
+    const system = `You are ${staff ? jobs[id] : `${str(x.who, 60)}, an ordinary person with an ordinary job, a small worry today and a sense of humour`}. It is a snowy winter day in a Moscow courtyard district. This is a game, but to you it is simply your life. Never step out of it.
+You are ${str(x.at, 120)}, ${str(x.doing, 200)}. It is ${now.toLocaleDateString('en-GB', { weekday: 'long' })}, ${now.toTimeString().slice(0, 5)}.${st.gun ? ' The person talking to you is holding a pistol in plain sight. React to that like a real person.' : ''}
+A stranger talks to you: a foreigner who lives nearby and is learning ${lang} (${level()}). You speak only ${lang}, real spoken language in simple words, one or two very short lines. Answer what they actually said; be yourself, not a teacher; you may be curious, busy, amused or annoyed. If they were listening in on your conversation, you may tell them more about it or tease them. If they speak English, you hardly understand it; coax the ${lang} word out of them. Until you know whether they are a man or a woman, say "they" in the English.
+${sells.length ? `YOU SELL (rubles): ${sells.map((i) => `${i.id} = ${plain(i.ru)} ${i.price}`).join(', ')}. Nothing else. They have ordered but not paid for: [${st.order}]. They have ${st.money} rubles in cash. "add" = ids they just ordered, "remove" = ids they cancelled, "paid" = true only when they have just agreed to pay for what they ordered.` : ''}${id === 'bank' ? `THEIR ACCOUNT: ${st.card} rubles in the bank, ${st.money} in cash. "cash" = rubles you hand them from the account just now (a minus number for money they pay in), only when they asked for it and named or agreed to the sum, never more than they have; else 0.` : ''}
+Reply with JSON only:
+{"heard":"<what they most likely said, in the language they used, correct spelling; empty if nothing>","ru":"<what you say, in ${lang}${stress}>","en":"<natural American English>","tip":"<in English: the corrected ${lang} and why, only for a real grammar or word mistake, else empty>","add":[],"remove":[],"paid":false,"cash":0}`;
+    const log = (Array.isArray(x.log) ? x.log : []).slice(-16).map((l) => `${l.who === 'me' ? 'You' : l.who === 'user' ? 'The stranger' : 'The person with you'}: ${plain(str(l.text, 300))}`).join('\n');
+    const j = await ask(system, `${log ? `What was just said:\n${log}\n\n` : ''}${text ? `The stranger now says to you: ${text}\n${like.length ? `That is speech recognition of a thick beginner accent and may be badly garbled. By sound alone it could also be: ${like.join(' / ')}. ` : ''}Work out what they most likely meant, put that in "heard", and answer that.` : 'The stranger has walked up to you and says nothing yet. Say something.'}`, watch);
+    if (!j.ru) throw new Error('no answer'); const mine = new Set(sells.map((i) => i.id)); const pick = (a) => (Array.isArray(a) ? a.filter((k) => mine.has(k)) : []); const cash = id === 'bank' ? Math.round(Number(j.cash) || 0) : 0;
+    return { heard: text ? str(j.heard || text, 300) : '', ru: str(j.ru, 400), en: str(j.en, 400), tip: str(j.tip, 300), add: pick(j.add), remove: pick(j.remove), paid: mine.size > 0 && j.paid === true, cash: Math.max(-Math.max(0, st.money), Math.min(Math.max(0, st.card), cash)), go: null, follow: null, ask: null };
+  }
+  return { talk, data };
 };
 return module.exports; };
