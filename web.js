@@ -5,6 +5,9 @@ window.WEB = true;
   const real = window.fetch.bind(window); const KEY = 'davai.progress'; const reply = (x, status = 200) => Promise.resolve(new Response(JSON.stringify(x), { status, headers: { 'Content-Type': 'application/json' } }));
   window.fetch = (to, o = {}) => {
     const p = String(to?.url || to); if (!p.startsWith('/api/')) return real(to, o);
+    return (window.OPEN || Promise.resolve(null)).then(() => home(p, o)); // nothing before the site is unlocked
+  };
+  const home = (p, o) => {
     if (p === '/api/modules') return real(new URL('modules.json', window.BASE || document.baseURI));
     if (p === '/api/sim') return real(new URL('sim.json', window.BASE || document.baseURI));
     if (p === '/api/progress') { if (o.method === 'POST') { try { localStorage[KEY] = o.body; } catch { /* storage is off */ } return reply({}); } let had = {}; try { had = JSON.parse(localStorage[KEY] || '{}'); } catch { /* start again */ } return reply(had); }

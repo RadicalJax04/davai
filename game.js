@@ -18,13 +18,23 @@
     }
     const l = pick(b.who, c.says[b.who] || c.says[AS[b.who]] || c.says.woman); return { ...none, ru: l.ru, en: l.en };
   }
+  // Unlocked with a key: the real people (live.js) instead of the recorded lines.
+  const level = () => { let P = {}; try { P = JSON.parse(localStorage['davai.progress'] || '{}'); } catch { /* new here */ } const n = new Set(Object.keys(P.done || {}).map((k) => k.split('.')[0])).size; return `${n < 8 ? 'A0 to A1' : n < 15 ? 'A1' : n < 22 ? 'A1 to A2' : 'A2'}; units begun: ${n}`; };
+  const live = () => (live.p ||= (window.OPEN || Promise.resolve(null)).then(async (o) => (o?.key ? window.LIVE(o, (await sim()).items, level) : null)));
+  window.OPEN?.then((o) => { const n = document.getElementById?.('webnote'); if (o?.key && n) n.textContent = 'Everyone here has a life of their own and remembers you. They talk to each other too, and about you. Press Enter to type to whoever is closest, in Russian or English. Dasha is the fairy by your head: ask her to coach you, or send her to ask someone something.'; });
+  const failed = (reply, e) => reply({ error: e.message }, 502);
+  const stream = (l, b) => new Response(new ReadableStream({ async start(c) { const line = (x) => c.enqueue(new TextEncoder().encode(JSON.stringify(x) + '\n')); try { line(await l.talk(b, (ru) => line({ early: true, ru }))); } catch (e) { line({ error: e.message }); } c.close(); } }));
+  // New lines have no recording, so the browser's own Russian voice reads them, if it has one.
+  const aloud = (text, who) => new Promise((ok) => { const S = window.speechSynthesis; const v = S?.getVoices().filter((x) => /^ru/i.test(x.lang)); if (!v?.length) return ok(false); S.cancel(); const u = new SpeechSynthesisUtterance(plain(text)); u.lang = 'ru-RU'; u.voice = v[0]; u.volume = Math.min(1, window.gameVolume?.gain ?? 1); u.pitch = 0.75 + ([...who].reduce((n, c) => n + c.charCodeAt(0), 0) % 7) * 0.1; const end = () => { clearTimeout(t); ok(true); }; const t = setTimeout(end, 3000 + text.length * 130); u.onend = u.onerror = end; S.speak(u); });
+  const quiet = () => { const n = 800; const b = new DataView(new ArrayBuffer(44 + n)); const w = (i, s) => [...s].forEach((c, k) => b.setUint8(i + k, c.charCodeAt(0))); w(0, 'RIFF'); b.setUint32(4, 36 + n, true); w(8, 'WAVEfmt '); b.setUint32(16, 16, true); b.setUint16(20, 1, true); b.setUint16(22, 1, true); b.setUint32(24, 8000, true); b.setUint32(28, 8000, true); b.setUint16(32, 1, true); b.setUint16(34, 8, true); w(36, 'data'); b.setUint32(40, n, true); for (let i = 0; i < n; i++) b.setUint8(44 + i, 128); return new Response(b.buffer, { headers: { 'Content-Type': 'audio/wav' } }); };
+  const heard = async (reply) => ((await live()) ? reply({ error: 'this page cannot hear you yet. Press Enter and type it.' }, 503) : reply({ text: '(you, out loud)', lines: [] }));
   const body = (o) => { try { return JSON.parse(o.body); } catch { return {}; } };
   window.GAME = {
     '/api/engine': (o, reply) => reply({ ok: true, voice: true }),
-    '/api/sim/saw': (o, reply) => reply({ ok: true }),
-    '/api/sim/talk': async (o, reply) => reply(await answer(body(o))),
-    '/api/sim/between': async (o, reply) => { const b = body(o); return reply({ ...(await answer({ who: b.who === 'dasha' ? 'fairy' : b.who, text: '' })), done: (b.line || 0) + 1 >= (b.last || 4) }); },
-    '/api/stt': (o, reply) => reply({ text: '(you, out loud)', lines: [] }), '/api/stt-both': (o, reply) => reply({ text: '(you, out loud)', lines: [] }),
-    '/api/tts': async (o, reply, real) => { const b = body(o); const c = await course(); const who = c.d.audio[`${b.who}|${plain(b.text)}`] ? b.who : AS[b.who] || b.who; const f = c.d.audio[`${who}|${plain(b.text)}`]; return f ? real(new URL('audio/' + f, base)) : reply({}, 503); },
+    '/api/sim/saw': async (o, reply) => { (await live())?.saw(body(o)); return reply({ ok: true }); },
+    '/api/sim/talk': async (o, reply) => { const l = await live(); return l ? stream(l, body(o)) : reply(await answer(body(o))); },
+    '/api/sim/between': async (o, reply) => { const b = body(o); const l = await live(); if (l) return l.between(b).then(reply, (e) => failed(reply, e)); return reply({ ...(await answer({ who: b.who === 'dasha' ? 'fairy' : b.who, text: '' })), done: (b.line || 0) + 1 >= (b.last || 4) }); },
+    '/api/stt': (o, reply) => heard(reply), '/api/stt-both': (o, reply) => heard(reply),
+    '/api/tts': async (o, reply, real) => { const b = body(o); const c = await course(); const who = c.d.audio[`${b.who}|${plain(b.text)}`] ? b.who : AS[b.who] || b.who; const f = c.d.audio[`${who}|${plain(b.text)}`]; if (f) return real(new URL('audio/' + f, base)); return (await live()) && (await aloud(b.text, b.who)) ? quiet() : reply({}, 503); },
   };
 }
